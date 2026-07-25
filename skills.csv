@@ -217,30 +217,65 @@ g6.geo.surface_area|6|CO|Geometry|Compute surface area|g6.geo.composite_area;g1.
 g6.geo.volume_composite|6|CO|Geometry|Compute volume of composite figures|g5.vol.volume_as_multiplication;g6.geo.composite_area||content|authored|
 g6.stat.variability|6|CO|Statistics|Describe statistical variability|g6.stat.distributions;g6.stat.mean;g6.ns.negative_numbers||content|authored|Variability is distance from center, and those distances are signed - which is why the negative-numbers edge is here
 g6.stat.distributions|6|CO|Statistics|Read and describe a distribution|g2.data.read_bar_graph;g6.stat.mean||content|authored|
-g5.coord.plot_point|5|CO|Grade 5|Plot a point on the coordinate plane|||content|stub|HIGH-TRAFFIC NODE
-g5.frac.add_unlike_denominators|5|CO|Grade 5|Add and subtract fractions with unlike denominators|||content|stub|
-g5.dec.four_operations|5|CO|Grade 5|Perform all four operations with decimals|||content|stub|
-g5.vol.volume_as_multiplication|5|CO|Grade 5|Understand volume as multiplication in three dimensions|||content|stub|
-g4.mult.multi_digit_multiplication|4|CO|Grade 4|Multiply multi-digit numbers|||content|stub|
-g4.div.multi_digit_division|4|CO|Grade 4|Divide multi-digit numbers by long division|||content|stub|
-g4.frac.equivalent_fractions|4|CO|Grade 4|Generate and recognize equivalent fractions|||content|stub|HIGH-TRAFFIC NODE
-g4.frac.compare_fractions|4|CO|Grade 4|Compare fractions|||content|stub|
-g4.geo.angle_types|4|CO|Grade 4|Identify angle types|||content|stub|
-g4.geo.classify_by_angle_side|4|CO|Grade 4|Classify shapes by angle and side properties|||content|stub|
-g3.mult.multiplication_facts|3|CO|Grade 3|Recall multiplication facts|||content|stub|
-g3.mult.division_as_inverse|3|CO|Grade 3|Understand division as the inverse of multiplication|||content|stub|HIGH-TRAFFIC NODE - inverse-operation root
-g3.frac.fraction_of_whole|3|CO|Grade 3|Understand a fraction as part of a whole|||content|stub|
-g3.area.area_as_multiplication|3|CO|Grade 3|Understand area as an extension of multiplication|||content|stub|
-g3.geo.categorize_by_attributes|3|CO|Grade 3|Categorize shapes by shared attributes|||content|stub|
-g2.mult.repeated_addition|2|CO|Grade 2|Understand multiplication as repeated addition of equal groups|||content|stub|
-g2.data.read_bar_graph|2|CO|Grade 2|Read a picture graph and bar graph|||content|stub|
-g1.geo.compose_shapes|1|CO|Grade 1|Compose 2D and 3D shapes from smaller shapes|||content|stub|
-pk.pattern.extend_repeating|-1|PO|Pre-K|Recognize and extend a simple repeating pattern|||content|stub|ROOT NODE - reasoning entry point
-g1.geo.partition_halves_fourths|1|CO|Grade 1|Partition shapes into halves and fourths|||content|stub|Named in the progression at Grade 1. Earliest form of the halfway-between idea
 g6.stat.mean|6|CO|Statistics|Compute and interpret the mean (average) as a measure of center|g3.mult.division_as_inverse;g4.div.multi_digit_division||content|authored|Added to the progression 2026-07-25 by user ruling. Anchors the midpoint-as-average resemblance. Mean is a total shared equally - division is the whole content
 g6.ratio.unit_rate|6|CO|Ratios & Proportional Reasoning|Compute and interpret a unit rate|g6.ratio.ratio_concept;g3.mult.division_as_inverse;g5.dec.four_operations||content|authored|Split out of the former combined ratio stub. This is the node slope and the constant of proportionality actually depend on
 g6.eq.one_step_equation|6|FO|Expressions & Equations|Solve a one-step equation|g6.expr.write_expression;g3.mult.division_as_inverse||content|authored|Named in the progression at Grade 6 but had no node. Its absence left G7 multi-step equations with no prerequisite at all. Solving one step IS the inverse-operation pattern from G3
-g2.pv.place_value_1000|2|CO|Grade 2|Understand place value to 1000|||content|stub|Added by the Grade 8 pass - scientific notation rests on base-ten place value
-g5.ooo.order_of_operations|5|CO|Grade 5|Apply the order of operations|||convention|stub|Introduced at Grade 5 in the progression 'as a convention, not yet as abstract structure'. Modeled as a convention with an onset point and deliberately NO consumer edges, per the skills-become-conventions rule. CLASSIFICATION NEEDS DOC'S CONFIRMATION
-g5.frac.multiply_fractions|5|CO|Grade 5|Multiply fractions|||content|stub|Added by the Grade 6 pass
-g5.frac.divide_unit_fractions|5|CO|Grade 5|Divide fractions by whole numbers and whole numbers by fractions|||content|stub|Added by the Grade 6 pass
+g5.coord.plot_point|5|CO|Coordinate Plane|Plot a point on the coordinate plane|g3.frac.fraction_on_number_line;pk.geo.positional_language||content|authored|HIGH-TRAFFIC NODE. Two number lines crossed, read with positional language. The Pre-K edge is the honest one: over-and-up is what an ordered pair means
+g5.frac.add_unlike_denominators|5|CO|Fractions|Add and subtract fractions with unlike denominators|g4.frac.add_like_denominators;g4.frac.equivalent_fractions||content|authored|Equivalence is the whole method: rewrite both as same-size pieces, then count them as in G4
+g5.dec.four_operations|5|CO|Decimals|Perform all four operations with decimals|g4.dec.decimal_notation;g4.mult.multi_digit_multiplication;g4.div.multi_digit_division||content|authored|
+g5.vol.volume_as_multiplication|5|CO|Volume|Understand volume as multiplication across three dimensions|g3.area.area_as_multiplication;g4.mult.multi_digit_multiplication||content|authored|Area extended by one dimension - the same move again, which is the point
+g5.ooo.order_of_operations|5|CO|Order of Operations|Apply the order of operations|g4.mult.multi_digit_multiplication;g4.div.multi_digit_division;g2.add.within_1000||convention|authored|CONVENTION with a Grade 5 onset - it has prerequisites of its own but deliberately no consumer edges, per the skills-become-conventions rule. The progression introduces it 'as a convention, not yet as abstract structure'. CLASSIFICATION NEEDS DOC'S CONFIRMATION
+g5.frac.multiply_fractions|5|CO|Fractions|Multiply fractions|g4.frac.equivalent_fractions;g3.area.area_as_multiplication||content|authored|The area model is what makes a fraction of a fraction visible rather than a rule about numerators
+g5.frac.divide_unit_fractions|5|CO|Fractions|Divide fractions by whole numbers and whole numbers by fractions|g5.frac.multiply_fractions;g3.mult.division_as_inverse||content|authored|
+g4.mult.multi_digit_multiplication|4|CO|Multi-Digit Operations|Multiply multi-digit numbers|g3.mult.multiplication_facts;g2.pv.place_value_1000||content|authored|
+g4.div.multi_digit_division|4|CO|Multi-Digit Operations|Divide multi-digit numbers by long division|g3.mult.division_as_inverse;g4.mult.multi_digit_multiplication;g2.pv.place_value_1000||content|authored|The framework's positive example of a simple, certain, generalizable method - and the structural ancestor of polynomial long division at G11
+g4.frac.equivalent_fractions|4|CO|Fractions|Generate and recognize equivalent fractions|g3.frac.fraction_of_whole;g3.mult.multiplication_facts||content|authored|HIGH-TRAFFIC NODE
+g4.frac.compare_fractions|4|CO|Fractions|Compare fractions|g4.frac.equivalent_fractions;g3.frac.fraction_on_number_line||content|authored|
+g4.geo.angle_types|4|CO|Geometry|Identify angle types|pk.geo.positional_language;g3.geo.categorize_by_attributes||content|authored|
+g4.geo.classify_by_angle_side|4|CO|Geometry|Classify shapes by angle and side properties|g4.geo.angle_types;g3.geo.categorize_by_attributes||content|authored|
+g4.frac.add_like_denominators|4|CO|Fractions|Add and subtract fractions with like denominators|g3.frac.fraction_of_whole;g4.frac.equivalent_fractions||content|authored|Same-size pieces can simply be counted - which is exactly why unlike denominators need G5 machinery
+g4.dec.decimal_notation|4|CO|Decimals|Understand decimal notation as an extension of fraction notation|g4.frac.equivalent_fractions;g2.pv.place_value_1000||content|authored|Place value extended rightward. The progression frames decimals as fraction notation, not as a separate number type
+g4.meas.unit_conversion|4|CO|Measurement|Convert units within a single system|g4.mult.multi_digit_multiplication;g2.meas.length_standard||content|authored|
+g3.mult.multiplication_facts|3|CO|Multiplication & Division|Recall multiplication facts|g2.mult.repeated_addition;g2.mult.arrays||content|authored|HIGH-TRAFFIC NODE
+g3.mult.division_as_inverse|3|CO|Multiplication & Division|Understand division as the inverse of multiplication|g3.mult.multiplication_facts;g2.mult.arrays||content|authored|HIGHEST-TRAFFIC NODE IN THE GRAPH. The inverse-operation root: square roots, logarithms, antiderivatives and inverse trig functions all resolve here
+g3.frac.fraction_of_whole|3|CO|Fractions|Understand a fraction as part of a whole|g1.geo.partition_halves_fourths;g3.mult.division_as_inverse||content|authored|The G1 partitioning becomes numeric. Division is what makes the parts equal rather than merely several
+g3.area.area_as_multiplication|3|CO|Area & Perimeter|Understand area as an extension of multiplication|g2.mult.arrays;g3.mult.multiplication_facts||content|authored|The array made concrete in space. This is why area is not taught as a formula to memorize
+g3.geo.categorize_by_attributes|3|CO|Geometry|Categorize shapes by shared attributes|pk.sort.one_attribute;k.geo.name_2d_shapes||content|authored|The Pre-K sorting act, now applied to defining properties rather than to surface appearance
+g3.mult.mult_div_relationship|3|CO|Multiplication & Division|Use the multiplication-division relationship (fact families)|g3.mult.division_as_inverse;g3.mult.multiplication_facts||content|authored|Named separately from division-as-inverse in the progression: knowing the relation exists is not the same as using it fluently in both directions
+g3.frac.fraction_on_number_line|3|CO|Fractions|Locate a fraction on a number line|g3.frac.fraction_of_whole;g1.add.within_20_number_line||content|authored|A fraction stops being a piece of a pie and becomes a number with a position. Claude inference: this is the step that later makes the coordinate plane possible
+g3.area.perimeter|3|CO|Area & Perimeter|Compute perimeter|g2.meas.length_standard;g2.add.within_1000||content|authored|
+g2.mult.repeated_addition|2|CO|Early Multiplication Foundations|Understand multiplication as repeated addition of equal groups|g2.add.within_100_regrouping;k.count.cardinality||content|authored|HIGH-TRAFFIC NODE - among the highest in the graph. Equal groups is the concrete anchor the whole multiplicative strand rests on
+g2.data.read_bar_graph|2|CO|Data|Read a picture graph and bar graph|g2.mult.repeated_addition;k.compare.numbers||content|authored|A picture graph is repeated equal groups drawn sideways
+g2.pv.place_value_1000|2|CO|Place Value|Understand place value to 1000|g1.pv.tens_ones||content|authored|Grouping applied a second time - ten tens become a hundred
+g2.add.within_100_regrouping|2|CO|Addition & Subtraction|Add and subtract within 100 with regrouping|g1.add.within_20_mental;g2.pv.place_value_1000||content|authored|Regrouping IS place value in action; it cannot precede the place-value understanding it manipulates
+g2.add.within_1000|2|CO|Addition & Subtraction|Add and subtract within 1000|g2.add.within_100_regrouping;g2.pv.place_value_1000||content|authored|
+g2.mult.arrays|2|CO|Early Multiplication Foundations|Represent multiplication with arrays|g2.mult.repeated_addition;g1.geo.compose_shapes||content|authored|The array is what makes multiplication two-dimensional, and is why area later reads as multiplication rather than as a separate formula
+g2.meas.length_standard|2|CO|Measurement|Measure length in standard units|g1.meas.length_units;g2.pv.place_value_1000||content|authored|
+g2.meas.money|2|CO|Measurement|Work with money|g2.add.within_100_regrouping;g2.pv.place_value_1000||content|authored|Money is base-ten place value with a decimal point the child cannot yet name - Claude inference that this is why it sits here
+g1.geo.compose_shapes|1|CO|Geometry|Compose 2D and 3D shapes from smaller shapes|k.geo.introduce_3d_shapes;k.geo.name_2d_shapes||content|authored|
+g1.geo.partition_halves_fourths|1|CO|Geometry|Partition shapes into halves and fourths|g1.geo.compose_shapes||content|authored|Composing run backward. Earliest form of the halfway-between idea, and the root the G9 axis of symmetry and G10 midpoint both draw on
+g1.pv.tens_ones|1|CO|Place Value|Understand tens and ones|k.count.to_20;k.count.cardinality||content|authored|First act of grouping - ten becomes a unit that can itself be counted
+g1.add.within_20_objects|1|CO|Addition & Subtraction|Add and subtract within 20 with concrete objects|k.ops.add_subtract_within_10_objects||content|authored|CONCRETE PHASE 1 of 3. The progression names the movement explicitly: concrete objects -> number line -> mental strategies
+g1.add.within_20_number_line|1|CO|Addition & Subtraction|Add and subtract within 20 on a number line|g1.add.within_20_objects||content|authored|PHASE 2 of 3. The objects are replaced by positions on a line - visualization standing in for the physical set
+g1.add.within_20_mental|1|CO|Addition & Subtraction|Add and subtract within 20 using mental strategies|g1.add.within_20_number_line;g1.pv.tens_ones||content|authored|ABSTRACT PHASE 3 of 3. Make-ten and near-doubles need the tens-and-ones structure, which is why place value gates this phase and not the earlier two
+g1.meas.length_units|1|CO|Measurement & Data|Measure length with nonstandard and standard units|k.meas.nonstandard_units;g1.pv.tens_ones||content|authored|
+g1.meas.tell_time|1|CO|Measurement & Data|Tell time to the hour and half-hour|g1.geo.partition_halves_fourths;k.count.to_20||content|authored|Half past is the halving idea applied to a circular scale - the partitioning edge is real, not decorative
+k.count.to_20|0|PO|Number Sense|Count to 20+ with one-to-one correspondence|pk.count.one_to_one;pk.count.rote_10||content|authored|
+k.count.cardinality|0|PO|Number Sense|State the total after counting a set (cardinality)|k.count.to_20;pk.count.subitize_4||content|authored|The last number word said IS the size of the set. Subitizing is where that identity is first felt, before it is generalized to sets too big to see at once
+k.num.write_numerals_20|0|PO|Number Sense|Write numerals 0-20|pk.num.recognize_numerals_10||content|authored|
+k.compare.numbers|0|PO|Number Sense|Compare numbers as greater, less, or equal|k.count.cardinality;pk.compare.more_less_same||content|authored|The perceptual more/less of Pre-K becomes a comparison of counted totals
+k.compose.decompose_to_10_objects|0|PO|Composing & Decomposing|Compose and decompose numbers to 10 using objects|k.count.cardinality||content|authored|CONCRETE PHASE. 5 = 2 + 3, done with objects. The abstract counterpart arrives as mental strategies in Grade 1
+k.ops.add_subtract_within_10_objects|0|PO|Early Operations|Add and subtract within 10 using objects or fingers|k.compose.decompose_to_10_objects;k.count.cardinality||content|authored|CONCRETE PHASE, named as such by the progression - 'using objects or fingers'
+k.geo.name_2d_shapes|0|PO|Geometry|Name and describe 2D shapes|pk.geo.name_basic_shapes||content|authored|
+k.geo.introduce_3d_shapes|0|PO|Geometry|Name 3D shapes: cube, sphere, cone|k.geo.name_2d_shapes;pk.geo.positional_language||content|authored|
+k.meas.nonstandard_units|0|PO|Measurement|Compare weight and length using nonstandard units|pk.meas.direct_comparison||content|authored|Direct comparison gives way to comparison via a repeated unit - the first step toward measurement proper
+pk.pattern.extend_repeating|-1|PO|Patterns|Recognize and extend a simple repeating pattern|pk.sort.one_attribute||content|authored|Earliest REASONING skill in the graph - AB and AAB patterns. Rests on sorting: an AB pattern cannot be seen without first distinguishing attribute A from B
+pk.count.rote_10|-1|PO|Number Sense|Rote count 1-10|||content|authored|ROOT. Reciting the number words in order, before they attach to quantity. Pure sequence memory
+pk.count.subitize_4|-1|PO|Number Sense|Subitize 1-4 objects without counting|||content|authored|ROOT. Perceptual, not procedural - the child sees three, does not count to three. The framework's sense-engaging experience in its purest numeric form
+pk.count.one_to_one|-1|PO|Number Sense|Match one number word to one object (one-to-one correspondence)|pk.count.rote_10||content|authored|The number words must exist before they can be assigned. This is the framework's touch-the-object step - counting physical objects while touching them
+pk.num.recognize_numerals_10|-1|PO|Number Sense|Recognize numerals 0-10|pk.count.rote_10||content|authored|Symbol recognition. Honest root is letter/symbol recognition from Stage 1, which is outside the graph's floor by ruling
+pk.compare.more_less_same|-1|PO|Comparison & Classification|Compare quantities as more, less, or same|||content|authored|ROOT. Perceptual comparison, precedes counting - a child sees which pile is bigger before being able to count either
+pk.sort.one_attribute|-1|PO|Comparison & Classification|Sort objects by one attribute|||content|authored|ROOT. Color, shape, or size. The first act of classification, and the base of all later categorization
+pk.geo.name_basic_shapes|-1|PO|Geometry & Spatial Sense|Name basic shapes: circle, square, triangle|pk.sort.one_attribute||content|authored|
+pk.geo.positional_language|-1|PO|Geometry & Spatial Sense|Use positional language: up/down, in/out, over/under|||content|authored|ROOT. Honest root is Stage 1 language development, outside the graph's floor by ruling. Recorded here rather than modeled
+pk.meas.direct_comparison|-1|PO|Measurement|Compare two objects directly by size|||content|authored|ROOT. Bigger/smaller, longer/shorter, by placing objects side by side. Measurement before units
