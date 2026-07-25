@@ -110,7 +110,7 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Initial document created: Stage 1 (birth–early childhood), Stage 2 (Pre-K–12 concrete-to-abstract), Design Philosophy.
 - **2026-07-25** — Added Vision section (four-part arc) and updated Purpose statement.
 - **2026-07-25** — Added full Linear Progression, Pre-K through Grade 12, with Piagetian stage tags per skill.
-- **2026-07-25** — Reordered document so Open Items sits at the end, after completed content, for better top-to-bottom flow.
+- **2026-07-25** — Reordered document so Open Items sits at the end, after completed content, for better top-to-bottom flow. (Open Items itself has since moved to this roadmap file.)
 - **2026-07-25** — Split `math-curriculum-framework.md` into `framework.md` (premise) and `math-curriculum.md` (development). **[reconstructed]**
 - **2026-07-25** — Created `skills.csv`, `build.py`, and the generated `prerequisite-map.md`. Grades 12–9 authored at atomic grain — 179 skills. **[reconstructed]**
 - **2026-07-25** — Split the combined irrational-numbers stub into *evaluate a perfect square root* and *approximate an irrational root*, per the output-form principle. **[reconstructed]**
