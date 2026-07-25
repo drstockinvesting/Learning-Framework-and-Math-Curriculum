@@ -3,9 +3,16 @@
 import csv, sys
 from collections import defaultdict, OrderedDict
 
-GRADE_LABEL = {0: "Pre-K", 1: "Grade 1", 2: "Grade 2", 3: "Grade 3", 4: "Grade 4",
-               5: "Grade 5", 6: "Grade 6", 7: "Grade 7", 8: "Grade 8", 9: "Grade 9",
-               10: "Grade 10", 11: "Grade 11", 12: "Grade 12"}
+GRADE_LABEL = {-1: "Pre-K", 0: "Kindergarten", 1: "Grade 1", 2: "Grade 2", 3: "Grade 3",
+               4: "Grade 4", 5: "Grade 5", 6: "Grade 6", 7: "Grade 7", 8: "Grade 8",
+               9: "Grade 9", 10: "Grade 10", 11: "Grade 11", 12: "Grade 12"}
+
+# Piagetian stages, in developmental order. Used as a MINIMUM requirement per the Key in
+# math-curriculum.md, not as an age. A prerequisite may never require a later stage than
+# the skill that depends on it.
+STAGE_ORDER = {"S": 0, "PO": 1, "CO": 2, "FO": 3, "PF": 4}
+STAGE_NAME = {"S": "Sensorimotor", "PO": "Preoperational", "CO": "Concrete Operational",
+              "FO": "Formal Operational", "PF": "Post-Formal"}
 
 nodes = OrderedDict()
 with open("skills.csv", newline="") as f:
@@ -24,6 +31,13 @@ missing = sorted({p for n in nodes.values() for p in n["prereqs"] if p not in no
 
 forward_edges = [(i, p) for i, n in nodes.items() for p in n["prereqs"]
                  if p in nodes and nodes[p]["grade"] > n["grade"]]
+
+# A prerequisite that requires a LATER developmental stage than the skill needing it is a
+# readiness contradiction: it would have to be learnable before the stage it presupposes.
+stage_violations = [(i, p) for i, n in nodes.items() for p in n["prereqs"]
+                    if p in nodes and n["stage"] in STAGE_ORDER
+                    and nodes[p]["stage"] in STAGE_ORDER
+                    and STAGE_ORDER[nodes[p]["stage"]] > STAGE_ORDER[n["stage"]]]
 
 def find_cycles():
     WHITE, GREY, BLACK = 0, 1, 2
@@ -193,7 +207,7 @@ for g in sorted({n["grade"] for n in nodes.values()}, reverse=True):
         w("")
         for sid in sids:
             n = nodes[sid]
-            w(f"**{n['skill']}**  `{sid}`")
+            w(f"**{n['skill']}**  `{sid}`  · *{STAGE_NAME.get(n['stage'], n['stage'])}*")
             pre = [p for p in n["prereqs"]]
             if pre:
                 w("- *Requires:* " + "; ".join(
@@ -257,6 +271,24 @@ if forward_edges:
 else:
     w("*None.*")
 w("")
+w("### Edges that run backward developmentally")
+w("")
+w("*A prerequisite whose Piagetian stage is **later** than that of the skill depending on "
+  "it. Stages are minimum developmental requirements, so such an edge is a readiness "
+  "contradiction: the skill would have to be learnable before the stage it presupposes. "
+  "Either the edge is wrong or one of the two stage tags is.*")
+w("")
+if stage_violations:
+    w("| Skill | Its stage | Prerequisite | Prereq stage |")
+    w("|---|---|---|---|")
+    for s, p in stage_violations:
+        w(f"| {nodes[s]['skill']} ({GRADE_LABEL[nodes[s]['grade']]}) | {nodes[s]['stage']} "
+          f"| {nodes[p]['skill']} ({GRADE_LABEL[nodes[p]['grade']]}) | {nodes[p]['stage']} |")
+else:
+    w("*None — every prerequisite sits at or below the developmental stage of the skill "
+      "that needs it.*")
+w("")
+
 w("### Circular dependencies")
 w("")
 if cycles:
@@ -415,4 +447,5 @@ print(f"nodes: {len(nodes)}  (authored: {sum(1 for n in nodes.values() if n['sta
       f"stub: {sum(1 for n in nodes.values() if n['status']=='stub')})")
 print(f"edges: {sum(len(n['prereqs']) for n in nodes.values())}")
 print(f"missing refs: {len(missing)}  backward-in-time edges: {len(forward_edges)}  cycles: {len(cycles)}")
+print(f"backward-developmental edges: {len(stage_violations)}")
 print(f"max chain depth: {max(depth(s) for s in nodes)}")

@@ -57,205 +57,205 @@
 
 #### Precalculus: Advanced Trigonometry
 
-**Verify a trigonometric identity**  `g12p.trig.verify_identities`
+**Verify a trigonometric identity**  `g12p.trig.verify_identities`  · *Formal Operational*
 - *Requires:* Apply the Pythagorean identities (Grade 11); Apply sum and difference identities (Grade 11); Simplify a rational expression by factoring (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Apply half-angle and power-reducing identities**  `g12p.trig.half_angle`
+**Apply half-angle and power-reducing identities**  `g12p.trig.half_angle`  · *Formal Operational*
 - *Requires:* Apply double-angle identities (Grade 11); Simplify a radical expression to exact simplified form (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Define inverse trig functions with restricted domains**  `g12p.trig.inverse_fns`
+**Define inverse trig functions with restricted domains**  `g12p.trig.inverse_fns`  · *Formal Operational*
 - *Requires:* Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Graph a logarithm as the inverse of an exponential (Grade 11); Identify domain and range from a graph (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 - *Note:* Inverse-with-domain-restriction is the same move as log-as-inverse
 
-**Solve a trig equation over all real numbers (general solution)**  `g12p.trig.solve_general`
+**Solve a trig equation over all real numbers (general solution)**  `g12p.trig.solve_general`  · *Formal Operational*
 - *Requires:* Solve a trig equation over a given interval (Grade 11); Find coterminal angles (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Model periodic phenomena with a sinusoid**  `g12p.trig.sinusoidal_model`
+**Model periodic phenomena with a sinusoid**  `g12p.trig.sinusoidal_model`  · *Formal Operational*
 - *Requires:* Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Interpret slope as a rate of change in context (Grade 8)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Precalculus: Polar Coordinates
 
-**Plot a point given (r, theta)**  `g12p.polar.plot_point`
+**Plot a point given (r, theta)**  `g12p.polar.plot_point`  · *Formal Operational*
 - *Requires:* Convert between degrees and radians (Grade 11); Place an angle in standard position (Grade 11); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Convert between polar and rectangular coordinates (Grade 12); Graph a polar equation (Grade 12)
 
-**Convert between polar and rectangular coordinates**  `g12p.polar.convert`
+**Convert between polar and rectangular coordinates**  `g12p.polar.convert`  · *Formal Operational*
 - *Requires:* Plot a point given (r, theta) (Grade 12); Solve for a side using a trig ratio (Grade 10); Apply the distance formula (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Graph a polar equation**  `g12p.polar.graph_equation`
+**Graph a polar equation**  `g12p.polar.graph_equation`  · *Formal Operational*
 - *Requires:* Plot a point given (r, theta) (Grade 12); Evaluate trig functions at special angles (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Precalculus: Conic Sections
 
-**Write the equation of a parabola from focus and directrix**  `g12p.conic.parabola_eq`
+**Write the equation of a parabola from focus and directrix**  `g12p.conic.parabola_eq`  · *Formal Operational*
 - *Requires:* Apply the distance formula (Grade 10); Find the vertex and axis of symmetry (Grade 9); Solve a quadratic by completing the square (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Write the equation of an ellipse or hyperbola from foci and vertices**  `g12p.conic.ellipse_hyperbola_eq`
+**Write the equation of an ellipse or hyperbola from foci and vertices**  `g12p.conic.ellipse_hyperbola_eq`  · *Formal Operational*
 - *Requires:* Apply the distance formula (Grade 10); Apply the Pythagorean theorem to find a missing side (Grade 10); Solve a quadratic by completing the square (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Identify a conic from general form and convert to standard form**  `g12p.conic.from_general_form`
+**Identify a conic from general form and convert to standard form**  `g12p.conic.from_general_form`  · *Formal Operational*
 - *Requires:* Solve a quadratic by completing the square (Grade 9); Factor out the greatest common factor (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Precalculus: Limits
 
-**Estimate a limit from a table or graph**  `g12p.lim.numeric_graphic`
+**Estimate a limit from a table or graph**  `g12p.lim.numeric_graphic`  · *Post-Formal*
 - *Requires:* Evaluate a function at a value (Grade 9); Determine end behavior from degree and leading coefficient (Grade 11)
 - *Used by:* Distinguish average from instantaneous rate of change (Grade 12); Evaluate one-sided limits (Grade 12)
 
-**Evaluate a limit by direct substitution**  `g12p.lim.direct_substitution`
+**Evaluate a limit by direct substitution**  `g12p.lim.direct_substitution`  · *Post-Formal*
 - *Requires:* Evaluate a function at a value (Grade 9); Determine continuity at a point and classify discontinuities (Grade 12)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Evaluate a limit by factoring and simplifying**  `g12p.lim.by_factoring`
+**Evaluate a limit by factoring and simplifying**  `g12p.lim.by_factoring`  · *Post-Formal*
 - *Requires:* Simplify a rational expression by factoring (Grade 11); Factor a trinomial with leading coefficient 1 (Grade 9)
 - *Used by:* State the limit definition of the derivative (Grade 12)
 
-**Evaluate one-sided limits**  `g12p.lim.one_sided`
+**Evaluate one-sided limits**  `g12p.lim.one_sided`  · *Post-Formal*
 - *Requires:* Estimate a limit from a table or graph (Grade 12); Identify vertical and horizontal asymptotes and holes (Grade 11)
 - *Used by:* Determine continuity at a point and classify discontinuities (Grade 12)
 
-**Evaluate limits at infinity / describe end behavior**  `g12p.lim.at_infinity`
+**Evaluate limits at infinity / describe end behavior**  `g12p.lim.at_infinity`  · *Post-Formal*
 - *Requires:* Determine end behavior from degree and leading coefficient (Grade 11); Identify vertical and horizontal asymptotes and holes (Grade 11)
 - *Used by:* Express a definite integral as a limit of Riemann sums (Grade 12)
 
-**Determine continuity at a point and classify discontinuities**  `g12p.lim.continuity`
+**Determine continuity at a point and classify discontinuities**  `g12p.lim.continuity`  · *Post-Formal*
 - *Requires:* Evaluate one-sided limits (Grade 12); Identify domain restrictions (Grade 11)
 - *Used by:* Evaluate a limit by direct substitution (Grade 12)
 
-**Distinguish average from instantaneous rate of change**  `g12p.lim.avg_vs_inst_rate`
+**Distinguish average from instantaneous rate of change**  `g12p.lim.avg_vs_inst_rate`  · *Post-Formal*
 - *Requires:* Compute slope from two points (Grade 8); Interpret slope as a rate of change in context (Grade 8); Estimate a limit from a table or graph (Grade 12)
 - *Used by:* Interpret a derivative as a rate in context (Grade 12); State the limit definition of the derivative (Grade 12)
 - *Note:* The conceptual hinge of the whole calculus track
 
-**State the limit definition of the derivative**  `g12p.lim.derivative_definition`
+**State the limit definition of the derivative**  `g12p.lim.derivative_definition`  · *Post-Formal*
 - *Requires:* Distinguish average from instantaneous rate of change (Grade 12); Evaluate a limit by factoring and simplifying (Grade 12); Interpret function notation in context (Grade 9)
 - *Used by:* Compute a derivative from the limit definition (Grade 12)
 
 #### Calculus: Derivatives
 
-**Compute a derivative from the limit definition**  `g12c.der.from_definition`
+**Compute a derivative from the limit definition**  `g12c.der.from_definition`  · *Post-Formal*
 - *Requires:* State the limit definition of the derivative (Grade 12); Multiply two polynomials by extending the distributive property (Grade 9)
 - *Used by:* Apply the power rule (Grade 12)
 
-**Apply the power rule**  `g12c.der.power_rule`
+**Apply the power rule**  `g12c.der.power_rule`  · *Post-Formal*
 - *Requires:* Compute a derivative from the limit definition (Grade 12); Apply the power of a power rule (Grade 9)
 - *Used by:* Apply the chain rule (Grade 12); Sketch a curve using first and second derivatives (Grade 12); Solve an optimization problem (Grade 12); Apply the product and quotient rules (Grade 12); Find an antiderivative (Grade 12)
 
-**Apply the product and quotient rules**  `g12c.der.product_quotient`
+**Apply the product and quotient rules**  `g12c.der.product_quotient`  · *Post-Formal*
 - *Requires:* Apply the power rule (Grade 12); Multiply and divide rational expressions (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Apply the chain rule**  `g12c.der.chain_rule`
+**Apply the chain rule**  `g12c.der.chain_rule`  · *Post-Formal*
 - *Requires:* Apply the power rule (Grade 12); Evaluate a function at a value (Grade 9)
 - *Used by:* Solve a related-rates problem (Grade 12); Differentiate trig, exponential, and logarithmic functions (Grade 12)
 - *Note:* Composition is the prerequisite concept; composition is thin in G9-11 as written
 
-**Differentiate trig, exponential, and logarithmic functions**  `g12c.der.transcendental`
+**Differentiate trig, exponential, and logarithmic functions**  `g12c.der.transcendental`  · *Post-Formal*
 - *Requires:* Apply the chain rule (Grade 12); Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Apply product, quotient, and power properties of logarithms (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Interpret a derivative as a rate in context**  `g12c.der.interpret_rate`
+**Interpret a derivative as a rate in context**  `g12c.der.interpret_rate`  · *Post-Formal*
 - *Requires:* Distinguish average from instantaneous rate of change (Grade 12); Interpret slope as a rate of change in context (Grade 8)
 - *Used by:* Solve a related-rates problem (Grade 12)
 
-**Solve a related-rates problem**  `g12c.der.related_rates`
+**Solve a related-rates problem**  `g12c.der.related_rates`  · *Post-Formal*
 - *Requires:* Apply the chain rule (Grade 12); Interpret a derivative as a rate in context (Grade 12); Identify the constant of proportionality (Grade 7)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Solve an optimization problem**  `g12c.der.optimization`
+**Solve an optimization problem**  `g12c.der.optimization`  · *Post-Formal*
 - *Requires:* Apply the power rule (Grade 12); Find the vertex and axis of symmetry (Grade 9); Compute surface area of prisms, cylinders, pyramids, cones, and spheres (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Sketch a curve using first and second derivatives**  `g12c.der.curve_sketching`
+**Sketch a curve using first and second derivatives**  `g12c.der.curve_sketching`  · *Post-Formal*
 - *Requires:* Apply the power rule (Grade 12); Sketch a polynomial graph from zeros and end behavior (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Calculus: Integrals
 
-**Find an antiderivative**  `g12c.int.antiderivative`
+**Find an antiderivative**  `g12c.int.antiderivative`  · *Post-Formal*
 - *Requires:* Apply the power rule (Grade 12); Understand division as the inverse of multiplication (Grade 3) `[stub]`
 - *Used by:* Apply the Fundamental Theorem of Calculus (Grade 12)
 - *Note:* Antidifferentiation is the inverse-operation pattern again
 
-**Express a definite integral as a limit of Riemann sums**  `g12c.int.riemann_sum`
+**Express a definite integral as a limit of Riemann sums**  `g12c.int.riemann_sum`  · *Post-Formal*
 - *Requires:* Evaluate limits at infinity / describe end behavior (Grade 12); Sum a finite arithmetic series (Grade 11); Understand area as an extension of multiplication (Grade 3) `[stub]`
 - *Used by:* Apply the Fundamental Theorem of Calculus (Grade 12)
 
-**Apply the Fundamental Theorem of Calculus**  `g12c.int.ftc`
+**Apply the Fundamental Theorem of Calculus**  `g12c.int.ftc`  · *Post-Formal*
 - *Requires:* Find an antiderivative (Grade 12); Express a definite integral as a limit of Riemann sums (Grade 12)
 - *Used by:* Compute area between two curves (Grade 12)
 
-**Compute area between two curves**  `g12c.int.area_between_curves`
+**Compute area between two curves**  `g12c.int.area_between_curves`  · *Post-Formal*
 - *Requires:* Apply the Fundamental Theorem of Calculus (Grade 12); Compute area of composite figures (Grade 6)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Statistics: Descriptive
 
-**Describe a distribution by shape, center, and spread**  `g12s.desc.shape_center_spread`
+**Describe a distribution by shape, center, and spread**  `g12s.desc.shape_center_spread`  · *Post-Formal*
 - *Requires:* Describe statistical variability (Grade 6); Read and describe a distribution (Grade 6)
 - *Used by:* Describe a sampling distribution and apply the Central Limit Theorem (Grade 12)
 
-**Compute and interpret mean and standard deviation**  `g12s.desc.mean_sd`
+**Compute and interpret mean and standard deviation**  `g12s.desc.mean_sd`  · *Post-Formal*
 - *Requires:* Describe statistical variability (Grade 6); Perform all four operations with decimals (Grade 5) `[stub]`; Approximate an irrational square root as a decimal (Grade 8)
 - *Used by:* Compute z-scores and use the normal model (Grade 12); Interpret r and r-squared (Grade 12)
 - *Note:* Standard deviation does not exist in Pre-K-12 content outside high-school statistics (user, 2026-07-25). Must not gate anything outside the statistics track
 
 #### Statistics: Normal Model
 
-**Compute z-scores and use the normal model**  `g12s.norm.z_scores`
+**Compute z-scores and use the normal model**  `g12s.norm.z_scores`  · *Post-Formal*
 - *Requires:* Compute and interpret mean and standard deviation (Grade 12); Set up and solve a proportion (Grade 7)
 - *Used by:* Construct and interpret a confidence interval (Grade 12); Carry out a t-test for a mean (Grade 12)
 
 #### Statistics: Sampling
 
-**Identify sampling methods and sources of bias**  `g12s.samp.methods_bias`
+**Identify sampling methods and sources of bias**  `g12s.samp.methods_bias`  · *Post-Formal*
 - *Requires:* Draw a representative sample (Grade 7); Draw an inference from a sample (Grade 7)
 - *Used by:* Describe a sampling distribution and apply the Central Limit Theorem (Grade 12)
 
-**Describe a sampling distribution and apply the Central Limit Theorem**  `g12s.samp.sampling_distribution`
+**Describe a sampling distribution and apply the Central Limit Theorem**  `g12s.samp.sampling_distribution`  · *Post-Formal*
 - *Requires:* Describe a distribution by shape, center, and spread (Grade 12); Identify sampling methods and sources of bias (Grade 12); Construct and use probability models (Grade 7)
 - *Used by:* Construct and interpret a confidence interval (Grade 12); State hypotheses and interpret a p-value (Grade 12)
 
 #### Statistics: Inference
 
-**Construct and interpret a confidence interval**  `g12s.inf.confidence_interval`
+**Construct and interpret a confidence interval**  `g12s.inf.confidence_interval`  · *Post-Formal*
 - *Requires:* Describe a sampling distribution and apply the Central Limit Theorem (Grade 12); Compute z-scores and use the normal model (Grade 12); Solve and graph inequalities (Grade 7)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**State hypotheses and interpret a p-value**  `g12s.inf.hypothesis_test_logic`
+**State hypotheses and interpret a p-value**  `g12s.inf.hypothesis_test_logic`  · *Post-Formal*
 - *Requires:* Describe a sampling distribution and apply the Central Limit Theorem (Grade 12); State a conditional and identify hypothesis and conclusion (Grade 10); Construct a counterexample to disprove a claim (Grade 10)
 - *Used by:* Carry out a t-test for a mean (Grade 12)
 - *Note:* Hypothesis testing is proof by contradiction wearing a statistics costume
 
-**Carry out a t-test for a mean**  `g12s.inf.t_test`
+**Carry out a t-test for a mean**  `g12s.inf.t_test`  · *Post-Formal*
 - *Requires:* State hypotheses and interpret a p-value (Grade 12); Compute z-scores and use the normal model (Grade 12)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Statistics: Regression
 
-**Compute and interpret a least-squares regression line**  `g12s.reg.least_squares_line`
+**Compute and interpret a least-squares regression line**  `g12s.reg.least_squares_line`  · *Post-Formal*
 - *Requires:* Compute slope from two points (Grade 8); Write an equation in slope-intercept form from a slope and a point (Grade 9); Interpret slope as a rate of change in context (Grade 8)
 - *Used by:* Interpret r and r-squared (Grade 12); Recognize the limits of extrapolation (Grade 12); Construct and read a residual plot (Grade 12)
 
-**Interpret r and r-squared**  `g12s.reg.correlation`
+**Interpret r and r-squared**  `g12s.reg.correlation`  · *Post-Formal*
 - *Requires:* Compute and interpret a least-squares regression line (Grade 12); Compute and interpret mean and standard deviation (Grade 12)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Construct and read a residual plot**  `g12s.reg.residuals`
+**Construct and read a residual plot**  `g12s.reg.residuals`  · *Post-Formal*
 - *Requires:* Compute and interpret a least-squares regression line (Grade 12); Read a picture graph and bar graph (Grade 2) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Recognize the limits of extrapolation**  `g12s.reg.extrapolation`
+**Recognize the limits of extrapolation**  `g12s.reg.extrapolation`  · *Post-Formal*
 - *Requires:* Compute and interpret a least-squares regression line (Grade 12); Construct a counterexample to disprove a claim (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
@@ -264,232 +264,232 @@
 
 #### Algebra II: Polynomial Functions
 
-**Classify a polynomial by degree and leading coefficient**  `g11.poly.classify_degree`
+**Classify a polynomial by degree and leading coefficient**  `g11.poly.classify_degree`  · *Formal Operational*
 - *Requires:* Add and subtract polynomials by combining like terms (Grade 9); Apply integer exponent rules (Grade 8)
 - *Used by:* Count roots using the Fundamental Theorem of Algebra (Grade 11); Determine end behavior from degree and leading coefficient (Grade 11)
 
-**Determine end behavior from degree and leading coefficient**  `g11.poly.end_behavior`
+**Determine end behavior from degree and leading coefficient**  `g11.poly.end_behavior`  · *Formal Operational*
 - *Requires:* Classify a polynomial by degree and leading coefficient (Grade 11); Work with negative numbers and integers (Grade 6)
 - *Used by:* Evaluate limits at infinity / describe end behavior (Grade 12); Estimate a limit from a table or graph (Grade 12); Sketch a polynomial graph from zeros and end behavior (Grade 11); Identify vertical and horizontal asymptotes and holes (Grade 11)
 
-**Find zeros of a higher-degree polynomial by factoring**  `g11.poly.zeros_by_factoring`
+**Find zeros of a higher-degree polynomial by factoring**  `g11.poly.zeros_by_factoring`  · *Formal Operational*
 - *Requires:* Factor by grouping (Grade 9); Solve a quadratic by factoring and the zero product property (Grade 9); Factor out the greatest common factor (Grade 9)
 - *Used by:* Determine multiplicity and its effect on the graph (Grade 11)
 
-**Divide polynomials by long division**  `g11.poly.long_division`
+**Divide polynomials by long division**  `g11.poly.long_division`  · *Formal Operational*
 - *Requires:* Divide multi-digit numbers by long division (Grade 4) `[stub]`; Multiply two polynomials by extending the distributive property (Grade 9); Add and subtract polynomials by combining like terms (Grade 9)
 - *Used by:* Apply the remainder and factor theorems (Grade 11); Divide by a linear factor using synthetic division (Grade 11)
 - *Note:* Direct structural extension of numeric long division
 
-**Divide by a linear factor using synthetic division**  `g11.poly.synthetic_division`
+**Divide by a linear factor using synthetic division**  `g11.poly.synthetic_division`  · *Formal Operational*
 - *Requires:* Divide polynomials by long division (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 - *Note:* FILTER FLAG - see flags section
 
-**Apply the remainder and factor theorems**  `g11.poly.remainder_factor_theorem`
+**Apply the remainder and factor theorems**  `g11.poly.remainder_factor_theorem`  · *Formal Operational*
 - *Requires:* Divide polynomials by long division (Grade 11); Evaluate a function at a value (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Determine multiplicity and its effect on the graph**  `g11.poly.multiplicity`
+**Determine multiplicity and its effect on the graph**  `g11.poly.multiplicity`  · *Formal Operational*
 - *Requires:* Find zeros of a higher-degree polynomial by factoring (Grade 11); Graph a parabola from standard or vertex form (Grade 9)
 - *Used by:* Count roots using the Fundamental Theorem of Algebra (Grade 11); Sketch a polynomial graph from zeros and end behavior (Grade 11)
 
-**Sketch a polynomial graph from zeros and end behavior**  `g11.poly.sketch_from_zeros`
+**Sketch a polynomial graph from zeros and end behavior**  `g11.poly.sketch_from_zeros`  · *Formal Operational*
 - *Requires:* Determine end behavior from degree and leading coefficient (Grade 11); Determine multiplicity and its effect on the graph (Grade 11); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Sketch a curve using first and second derivatives (Grade 12)
 
-**Count roots using the Fundamental Theorem of Algebra**  `g11.poly.count_roots`
+**Count roots using the Fundamental Theorem of Algebra**  `g11.poly.count_roots`  · *Formal Operational*
 - *Requires:* Classify a polynomial by degree and leading coefficient (Grade 11); Determine multiplicity and its effect on the graph (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra II: Rational Functions
 
-**Simplify a rational expression by factoring**  `g11.rat.simplify_by_factoring`
+**Simplify a rational expression by factoring**  `g11.rat.simplify_by_factoring`  · *Formal Operational*
 - *Requires:* Factor a trinomial with leading coefficient 1 (Grade 9); Factor out the greatest common factor (Grade 9); Generate and recognize equivalent fractions (Grade 4) `[stub]`
 - *Used by:* Evaluate a limit by factoring and simplifying (Grade 12); Verify a trigonometric identity (Grade 12); Add and subtract rational expressions using a common denominator (Grade 11); Identify domain restrictions (Grade 11); Multiply and divide rational expressions (Grade 11)
 - *Note:* Same operation as reducing a numeric fraction
 
-**Multiply and divide rational expressions**  `g11.rat.multiply_divide`
+**Multiply and divide rational expressions**  `g11.rat.multiply_divide`  · *Formal Operational*
 - *Requires:* Simplify a rational expression by factoring (Grade 11); Divide a fraction by a fraction (Grade 6)
 - *Used by:* Apply the product and quotient rules (Grade 12)
 
-**Add and subtract rational expressions using a common denominator**  `g11.rat.add_subtract_lcd`
+**Add and subtract rational expressions using a common denominator**  `g11.rat.add_subtract_lcd`  · *Formal Operational*
 - *Requires:* Add and subtract fractions with unlike denominators (Grade 5) `[stub]`; Simplify a rational expression by factoring (Grade 11)
 - *Used by:* Solve a rational equation and check for extraneous solutions (Grade 11)
 
-**Identify domain restrictions**  `g11.rat.domain_restrictions`
+**Identify domain restrictions**  `g11.rat.domain_restrictions`  · *Formal Operational*
 - *Requires:* Simplify a rational expression by factoring (Grade 11); Identify domain and range from a graph (Grade 9); Solve a quadratic by factoring and the zero product property (Grade 9)
 - *Used by:* Determine continuity at a point and classify discontinuities (Grade 12); Identify vertical and horizontal asymptotes and holes (Grade 11); Solve a rational equation and check for extraneous solutions (Grade 11)
 
-**Identify vertical and horizontal asymptotes and holes**  `g11.rat.asymptotes_holes`
+**Identify vertical and horizontal asymptotes and holes**  `g11.rat.asymptotes_holes`  · *Formal Operational*
 - *Requires:* Identify domain restrictions (Grade 11); Determine end behavior from degree and leading coefficient (Grade 11)
 - *Used by:* Evaluate limits at infinity / describe end behavior (Grade 12); Evaluate one-sided limits (Grade 12); Graph the tangent function (Grade 11)
 
-**Solve a rational equation and check for extraneous solutions**  `g11.rat.solve_equation_extraneous`
+**Solve a rational equation and check for extraneous solutions**  `g11.rat.solve_equation_extraneous`  · *Formal Operational*
 - *Requires:* Add and subtract rational expressions using a common denominator (Grade 11); Identify domain restrictions (Grade 11); Set up and solve a proportion (Grade 7)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra II: Radical Functions
 
-**Simplify a radical expression to exact simplified form**  `g11.rad.simplify_radical`
+**Simplify a radical expression to exact simplified form**  `g11.rad.simplify_radical`  · *Formal Operational*
 - *Requires:* Recognize a number as irrational (Grade 8); Evaluate the square root of a perfect square (Grade 8); Factor out the greatest common factor (Grade 9)
 - *Used by:* Apply half-angle and power-reducing identities (Grade 12); Convert between radical and rational-exponent form (Grade 11); Rationalize a denominator (Grade 11); Solve a radical equation and check for extraneous solutions (Grade 11)
 - *Note:* REPRESENTATION REFINEMENT, not an answer gate. Converts sqrt(50) to 5*sqrt(2) - a simplified but still exact form. Nothing that merely produces a radical output depends on this
 
-**Rationalize a denominator**  `g11.rad.rationalize_denominator`
+**Rationalize a denominator**  `g11.rad.rationalize_denominator`  · *Formal Operational*
 - *Requires:* Simplify a radical expression to exact simplified form (Grade 11); Multiply two polynomials by extending the distributive property (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Convert between radical and rational-exponent form**  `g11.rad.rational_exponents`
+**Convert between radical and rational-exponent form**  `g11.rad.rational_exponents`  · *Formal Operational*
 - *Requires:* Simplify a radical expression to exact simplified form (Grade 11); Apply the power of a power rule (Grade 9); Apply integer exponent rules (Grade 8)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Solve a radical equation and check for extraneous solutions**  `g11.rad.solve_equation_extraneous`
+**Solve a radical equation and check for extraneous solutions**  `g11.rad.solve_equation_extraneous`  · *Formal Operational*
 - *Requires:* Simplify a radical expression to exact simplified form (Grade 11); Solve a quadratic by taking square roots (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra II: Exponential & Logarithmic
 
-**Evaluate an exponential function**  `g11.explog.evaluate_exponential`
+**Evaluate an exponential function**  `g11.explog.evaluate_exponential`  · *Formal Operational*
 - *Requires:* Apply integer exponent rules (Grade 8); Evaluate a function at a value (Grade 9)
 - *Used by:* Convert between exponential and logarithmic form (Grade 11); Graph exponential growth and decay including the asymptote (Grade 11); Write an explicit formula for a geometric sequence (Grade 11)
 
-**Graph exponential growth and decay including the asymptote**  `g11.explog.graph_exponential`
+**Graph exponential growth and decay including the asymptote**  `g11.explog.graph_exponential`  · *Formal Operational*
 - *Requires:* Evaluate an exponential function (Grade 11); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Graph a logarithm as the inverse of an exponential (Grade 11); Identify growth versus decay from the base (Grade 11)
 
-**Identify growth versus decay from the base**  `g11.explog.growth_vs_decay`
+**Identify growth versus decay from the base**  `g11.explog.growth_vs_decay`  · *Formal Operational*
 - *Requires:* Graph exponential growth and decay including the asymptote (Grade 11); Compare fractions (Grade 4) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Convert between exponential and logarithmic form**  `g11.explog.convert_exp_log_form`
+**Convert between exponential and logarithmic form**  `g11.explog.convert_exp_log_form`  · *Formal Operational*
 - *Requires:* Understand division as the inverse of multiplication (Grade 3) `[stub]`; Evaluate an exponential function (Grade 11)
 - *Used by:* Evaluate a logarithm (Grade 11); Graph a logarithm as the inverse of an exponential (Grade 11); Solve a logarithmic equation and check the domain (Grade 11)
 - *Note:* Load-bearing: this IS the inverse-operation concept from G3
 
-**Evaluate a logarithm**  `g11.explog.evaluate_log`
+**Evaluate a logarithm**  `g11.explog.evaluate_log`  · *Formal Operational*
 - *Requires:* Convert between exponential and logarithmic form (Grade 11)
 - *Used by:* Apply product, quotient, and power properties of logarithms (Grade 11)
 
-**Apply product, quotient, and power properties of logarithms**  `g11.explog.log_properties`
+**Apply product, quotient, and power properties of logarithms**  `g11.explog.log_properties`  · *Formal Operational*
 - *Requires:* Evaluate a logarithm (Grade 11); Apply integer exponent rules (Grade 8)
 - *Used by:* Differentiate trig, exponential, and logarithmic functions (Grade 12); Solve an exponential equation using logarithms (Grade 11); Solve a logarithmic equation and check the domain (Grade 11)
 
-**Solve an exponential equation using logarithms**  `g11.explog.solve_exponential_eq`
+**Solve an exponential equation using logarithms**  `g11.explog.solve_exponential_eq`  · *Formal Operational*
 - *Requires:* Apply product, quotient, and power properties of logarithms (Grade 11); Solve a linear equation with the variable on both sides (Grade 9)
 - *Used by:* Model compound interest and half-life (Grade 11)
 
-**Solve a logarithmic equation and check the domain**  `g11.explog.solve_log_eq`
+**Solve a logarithmic equation and check the domain**  `g11.explog.solve_log_eq`  · *Formal Operational*
 - *Requires:* Apply product, quotient, and power properties of logarithms (Grade 11); Convert between exponential and logarithmic form (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Graph a logarithm as the inverse of an exponential**  `g11.explog.graph_log_as_inverse`
+**Graph a logarithm as the inverse of an exponential**  `g11.explog.graph_log_as_inverse`  · *Formal Operational*
 - *Requires:* Convert between exponential and logarithmic form (Grade 11); Graph exponential growth and decay including the asymptote (Grade 11)
 - *Used by:* Define inverse trig functions with restricted domains (Grade 12)
 
-**Model compound interest and half-life**  `g11.explog.model_growth_decay`
+**Model compound interest and half-life**  `g11.explog.model_growth_decay`  · *Formal Operational*
 - *Requires:* Solve an exponential equation using logarithms (Grade 11); Solve percent problems proportionally (Grade 7)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra II: Sequences & Series
 
-**Identify a sequence as arithmetic, geometric, or neither**  `g11.seq.identify_type`
+**Identify a sequence as arithmetic, geometric, or neither**  `g11.seq.identify_type`  · *Formal Operational*
 - *Requires:* Recognize and extend a simple repeating pattern (Pre-K) `[stub]`; Understand multiplication as repeated addition of equal groups (Grade 2) `[stub]`; Recall multiplication facts (Grade 3) `[stub]`
 - *Used by:* Write an explicit formula for an arithmetic sequence (Grade 11); Write an explicit formula for a geometric sequence (Grade 11); Write a recursive formula (Grade 11)
 - *Note:* Root is Pre-K pattern extension
 
-**Write an explicit formula for an arithmetic sequence**  `g11.seq.explicit_arithmetic`
+**Write an explicit formula for an arithmetic sequence**  `g11.seq.explicit_arithmetic`  · *Formal Operational*
 - *Requires:* Identify a sequence as arithmetic, geometric, or neither (Grade 11); Compute slope from two points (Grade 8); Write an equation in slope-intercept form from a slope and a point (Grade 9)
 - *Used by:* Find the nth term of a sequence (Grade 11); Sum a finite arithmetic series (Grade 11)
 - *Note:* Arithmetic sequence is a discrete linear function
 
-**Write a recursive formula**  `g11.seq.recursive_formula`
+**Write a recursive formula**  `g11.seq.recursive_formula`  · *Formal Operational*
 - *Requires:* Identify a sequence as arithmetic, geometric, or neither (Grade 11); Interpret function notation in context (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Write an explicit formula for a geometric sequence**  `g11.seq.explicit_geometric`
+**Write an explicit formula for a geometric sequence**  `g11.seq.explicit_geometric`  · *Formal Operational*
 - *Requires:* Identify a sequence as arithmetic, geometric, or neither (Grade 11); Evaluate an exponential function (Grade 11)
 - *Used by:* Find the nth term of a sequence (Grade 11); Sum a finite geometric series (Grade 11)
 - *Note:* Geometric sequence is a discrete exponential function
 
-**Find the nth term of a sequence**  `g11.seq.nth_term`
+**Find the nth term of a sequence**  `g11.seq.nth_term`  · *Formal Operational*
 - *Requires:* Write an explicit formula for an arithmetic sequence (Grade 11); Write an explicit formula for a geometric sequence (Grade 11)
 - *Used by:* Read and write sigma notation (Grade 11)
 
-**Sum a finite arithmetic series**  `g11.seq.sum_finite_arithmetic`
+**Sum a finite arithmetic series**  `g11.seq.sum_finite_arithmetic`  · *Formal Operational*
 - *Requires:* Write an explicit formula for an arithmetic sequence (Grade 11); Understand multiplication as repeated addition of equal groups (Grade 2) `[stub]`
 - *Used by:* Express a definite integral as a limit of Riemann sums (Grade 12)
 
-**Sum a finite geometric series**  `g11.seq.sum_finite_geometric`
+**Sum a finite geometric series**  `g11.seq.sum_finite_geometric`  · *Formal Operational*
 - *Requires:* Write an explicit formula for a geometric sequence (Grade 11); Factor out the greatest common factor (Grade 9)
 - *Used by:* Evaluate an infinite geometric series when the ratio is less than one (Grade 11)
 
-**Evaluate an infinite geometric series when the ratio is less than one**  `g11.seq.infinite_geometric`
+**Evaluate an infinite geometric series when the ratio is less than one**  `g11.seq.infinite_geometric`  · *Formal Operational*
 - *Requires:* Sum a finite geometric series (Grade 11); Compare fractions (Grade 4) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 - *Note:* Informal limit concept - precedes G12 limits
 
-**Read and write sigma notation**  `g11.seq.sigma_notation`
+**Read and write sigma notation**  `g11.seq.sigma_notation`  · *Formal Operational*
 - *Requires:* Find the nth term of a sequence (Grade 11); Evaluate an algebraic expression (Grade 6)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra II: Trigonometric Functions
 
-**Convert between degrees and radians**  `g11.trig.radian_conversion`
+**Convert between degrees and radians**  `g11.trig.radian_conversion`  · *Formal Operational*
 - *Requires:* Compute circumference of a circle (Grade 7); Set up and solve a proportion (Grade 7)
 - *Used by:* Plot a point given (r, theta) (Grade 12); Place an angle in standard position (Grade 11)
 
-**Place an angle in standard position**  `g11.trig.standard_position`
+**Place an angle in standard position**  `g11.trig.standard_position`  · *Formal Operational*
 - *Requires:* Convert between degrees and radians (Grade 11); Plot a point on the coordinate plane (Grade 5) `[stub]`; Identify angle types (Grade 4) `[stub]`
 - *Used by:* Plot a point given (r, theta) (Grade 12); Find coterminal angles (Grade 11); Define the trig functions on the unit circle (Grade 11)
 
-**Find coterminal angles**  `g11.trig.coterminal_angles`
+**Find coterminal angles**  `g11.trig.coterminal_angles`  · *Formal Operational*
 - *Requires:* Place an angle in standard position (Grade 11)
 - *Used by:* Solve a trig equation over all real numbers (general solution) (Grade 12)
 
-**Define the trig functions on the unit circle**  `g11.trig.unit_circle_definition`
+**Define the trig functions on the unit circle**  `g11.trig.unit_circle_definition`  · *Formal Operational*
 - *Requires:* Define sine, cosine, and tangent as side ratios (Grade 10); Apply AA, SSS, and SAS similarity criteria (Grade 10); Apply the Pythagorean theorem to find a missing side (Grade 10); Place an angle in standard position (Grade 11)
 - *Used by:* Evaluate trig functions at special angles (Grade 11); Apply the Pythagorean identities (Grade 11); Use quadrant signs and reference angles (Grade 11); Apply sum and difference identities (Grade 11)
 - *Note:* Similarity is the justification that ratios are size-independent
 
-**Evaluate trig functions at special angles**  `g11.trig.evaluate_special_angles`
+**Evaluate trig functions at special angles**  `g11.trig.evaluate_special_angles`  · *Formal Operational*
 - *Requires:* Define the trig functions on the unit circle (Grade 11); Apply 45-45-90 and 30-60-90 relationships (Grade 10)
 - *Used by:* Graph a polar equation (Grade 12); Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11)
 
-**Use quadrant signs and reference angles**  `g11.trig.reference_angles`
+**Use quadrant signs and reference angles**  `g11.trig.reference_angles`  · *Formal Operational*
 - *Requires:* Define the trig functions on the unit circle (Grade 11); Work with negative numbers and integers (Grade 6)
 - *Used by:* Solve a trig equation over a given interval (Grade 11)
 
-**Graph sine and cosine with amplitude, period, phase shift, and midline**  `g11.trig.graph_sine_cosine`
+**Graph sine and cosine with amplitude, period, phase shift, and midline**  `g11.trig.graph_sine_cosine`  · *Formal Operational*
 - *Requires:* Evaluate trig functions at special angles (Grade 11); Perform and describe rigid motions: translation, reflection, rotation (Grade 8); Perform and describe a dilation and its scale factor (Grade 8); Graph a line from slope-intercept form (Grade 9)
 - *Used by:* Differentiate trig, exponential, and logarithmic functions (Grade 12); Define inverse trig functions with restricted domains (Grade 12); Model periodic phenomena with a sinusoid (Grade 12); Graph the tangent function (Grade 11)
 - *Note:* Transformations of graphs trace to G8 geometric transformations: phase shift and midline are translations, amplitude and period are dilations
 
-**Graph the tangent function**  `g11.trig.graph_tangent`
+**Graph the tangent function**  `g11.trig.graph_tangent`  · *Formal Operational*
 - *Requires:* Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Identify vertical and horizontal asymptotes and holes (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Apply the Pythagorean identities**  `g11.trig.pythag_identities`
+**Apply the Pythagorean identities**  `g11.trig.pythag_identities`  · *Formal Operational*
 - *Requires:* Define the trig functions on the unit circle (Grade 11); Apply the Pythagorean theorem to find a missing side (Grade 10)
 - *Used by:* Verify a trigonometric identity (Grade 12); Solve a trig equation over a given interval (Grade 11)
 
-**Apply sum and difference identities**  `g11.trig.sum_diff_identities`
+**Apply sum and difference identities**  `g11.trig.sum_diff_identities`  · *Formal Operational*
 - *Requires:* Define the trig functions on the unit circle (Grade 11); Multiply two polynomials by extending the distributive property (Grade 9)
 - *Used by:* Verify a trigonometric identity (Grade 12); Apply double-angle identities (Grade 11)
 
-**Apply double-angle identities**  `g11.trig.double_angle`
+**Apply double-angle identities**  `g11.trig.double_angle`  · *Formal Operational*
 - *Requires:* Apply sum and difference identities (Grade 11)
 - *Used by:* Apply half-angle and power-reducing identities (Grade 12)
 
-**Solve a trig equation over a given interval**  `g11.trig.solve_over_interval`
+**Solve a trig equation over a given interval**  `g11.trig.solve_over_interval`  · *Formal Operational*
 - *Requires:* Use quadrant signs and reference angles (Grade 11); Solve a quadratic by factoring and the zero product property (Grade 9); Apply the Pythagorean identities (Grade 11)
 - *Used by:* Solve a trig equation over all real numbers (general solution) (Grade 12)
 
-**Apply the Law of Sines**  `g11.trig.law_of_sines`
+**Apply the Law of Sines**  `g11.trig.law_of_sines`  · *Formal Operational*
 - *Requires:* Define sine, cosine, and tangent as side ratios (Grade 10); Apply the triangle angle sum (Grade 10); Set up and solve a proportion (Grade 7)
 - *Used by:* Apply the Law of Cosines (Grade 11)
 
-**Apply the Law of Cosines**  `g11.trig.law_of_cosines`
+**Apply the Law of Cosines**  `g11.trig.law_of_cosines`  · *Formal Operational*
 - *Requires:* Apply the Law of Sines (Grade 11); Apply the Pythagorean theorem to find a missing side (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 - *Note:* Generalization of the Pythagorean theorem
@@ -499,193 +499,193 @@
 
 #### Geometry: Logic & Proof
 
-**State a conditional and identify hypothesis and conclusion**  `g10.logic.conditional_statements`
+**State a conditional and identify hypothesis and conclusion**  `g10.logic.conditional_statements`  · *Formal Operational*
 - *Requires:* Write an algebraic expression (Grade 6)
 - *Used by:* State hypotheses and interpret a p-value (Grade 12); Form the converse, inverse, and contrapositive (Grade 10); Construct a counterexample to disprove a claim (Grade 10); Apply the law of detachment (Grade 10)
 - *Note:* Weak numeric prerequisite - this is a language skill, roots in Stage 1 language development
 
-**Form the converse, inverse, and contrapositive**  `g10.logic.converse_inverse_contrapositive`
+**Form the converse, inverse, and contrapositive**  `g10.logic.converse_inverse_contrapositive`  · *Formal Operational*
 - *Requires:* State a conditional and identify hypothesis and conclusion (Grade 10)
 - *Used by:* Apply the converse of the Pythagorean theorem (Grade 10)
 
-**Apply the law of detachment**  `g10.logic.law_of_detachment`
+**Apply the law of detachment**  `g10.logic.law_of_detachment`  · *Formal Operational*
 - *Requires:* State a conditional and identify hypothesis and conclusion (Grade 10)
 - *Used by:* Justify a step by citing a definition, postulate, or theorem (Grade 10); Apply the law of syllogism (Grade 10)
 
-**Apply the law of syllogism**  `g10.logic.law_of_syllogism`
+**Apply the law of syllogism**  `g10.logic.law_of_syllogism`  · *Formal Operational*
 - *Requires:* Apply the law of detachment (Grade 10)
 - *Used by:* Distinguish inductive from deductive reasoning (Grade 10); Write a two-column proof (Grade 10)
 
-**Construct a counterexample to disprove a claim**  `g10.logic.counterexample`
+**Construct a counterexample to disprove a claim**  `g10.logic.counterexample`  · *Formal Operational*
 - *Requires:* State a conditional and identify hypothesis and conclusion (Grade 10)
 - *Used by:* State hypotheses and interpret a p-value (Grade 12); Recognize the limits of extrapolation (Grade 12); Apply the triangle inequality (Grade 10); Distinguish inductive from deductive reasoning (Grade 10)
 
-**Distinguish inductive from deductive reasoning**  `g10.logic.inductive_vs_deductive`
+**Distinguish inductive from deductive reasoning**  `g10.logic.inductive_vs_deductive`  · *Formal Operational*
 - *Requires:* Construct a counterexample to disprove a claim (Grade 10); Apply the law of syllogism (Grade 10); Recognize and extend a simple repeating pattern (Pre-K) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 - *Note:* This is the framework's conscious-awareness milestone - see flags
 
-**Justify a step by citing a definition, postulate, or theorem**  `g10.logic.justify_step`
+**Justify a step by citing a definition, postulate, or theorem**  `g10.logic.justify_step`  · *Formal Operational*
 - *Requires:* Apply the law of detachment (Grade 10)
 - *Used by:* Identify centroid, incenter, circumcenter, and orthocenter (Grade 10); Apply SSS, SAS, ASA, AAS, and HL (Grade 10); Apply the triangle angle sum (Grade 10); Write a two-column proof (Grade 10)
 
-**Write a two-column proof**  `g10.logic.two_column_proof`
+**Write a two-column proof**  `g10.logic.two_column_proof`  · *Formal Operational*
 - *Requires:* Justify a step by citing a definition, postulate, or theorem (Grade 10); Apply the law of syllogism (Grade 10)
 - *Used by:* Prove properties of figures using coordinates (Grade 10); Apply CPCTC (Grade 10); Write a paragraph or flow proof (Grade 10)
 
-**Write a paragraph or flow proof**  `g10.logic.paragraph_flow_proof`
+**Write a paragraph or flow proof**  `g10.logic.paragraph_flow_proof`  · *Formal Operational*
 - *Requires:* Write a two-column proof (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Geometry: Congruence & Similarity
 
-**Apply SSS, SAS, ASA, AAS, and HL**  `g10.geo.congruence_criteria`
+**Apply SSS, SAS, ASA, AAS, and HL**  `g10.geo.congruence_criteria`  · *Formal Operational*
 - *Requires:* Determine congruence via transformations (Grade 8); Justify a step by citing a definition, postulate, or theorem (Grade 10)
 - *Used by:* Write congruence statements with correct correspondence (Grade 10); Apply isosceles triangle theorems (Grade 10); Apply properties of parallelograms, rectangles, rhombi, and trapezoids (Grade 10); Apply AA, SSS, and SAS similarity criteria (Grade 10)
 
-**Write congruence statements with correct correspondence**  `g10.geo.congruence_statements`
+**Write congruence statements with correct correspondence**  `g10.geo.congruence_statements`  · *Formal Operational*
 - *Requires:* Apply SSS, SAS, ASA, AAS, and HL (Grade 10)
 - *Used by:* Apply CPCTC (Grade 10)
 
-**Apply CPCTC**  `g10.geo.cpctc`
+**Apply CPCTC**  `g10.geo.cpctc`  · *Formal Operational*
 - *Requires:* Write congruence statements with correct correspondence (Grade 10); Write a two-column proof (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Apply AA, SSS, and SAS similarity criteria**  `g10.geo.similarity_aa`
+**Apply AA, SSS, and SAS similarity criteria**  `g10.geo.similarity_aa`  · *Formal Operational*
 - *Requires:* Determine similarity via transformations (Grade 8); Apply SSS, SAS, ASA, AAS, and HL (Grade 10)
 - *Used by:* Define the trig functions on the unit circle (Grade 11); Apply the midsegment theorem (Grade 10); Set up and solve a proportion from similar figures (Grade 10); Define sine, cosine, and tangent as side ratios (Grade 10)
 
-**Set up and solve a proportion from similar figures**  `g10.geo.similar_proportion`
+**Set up and solve a proportion from similar figures**  `g10.geo.similar_proportion`  · *Formal Operational*
 - *Requires:* Apply AA, SSS, and SAS similarity criteria (Grade 10); Set up and solve a proportion (Grade 7)
 - *Used by:* Apply chord, tangent, and secant relationships (Grade 10); Apply scale factor to length, area, and volume ratios (Grade 10)
 
-**Apply scale factor to length, area, and volume ratios**  `g10.geo.scale_factor_ratios`
+**Apply scale factor to length, area, and volume ratios**  `g10.geo.scale_factor_ratios`  · *Formal Operational*
 - *Requires:* Set up and solve a proportion from similar figures (Grade 10); Work with scale drawings (Grade 7); Understand volume as multiplication in three dimensions (Grade 5) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Geometry: Triangles & Polygons
 
-**Apply the triangle angle sum**  `g10.geo.triangle_angle_sum`
+**Apply the triangle angle sum**  `g10.geo.triangle_angle_sum`  · *Formal Operational*
 - *Requires:* Apply angle relationships (Grade 7); Justify a step by citing a definition, postulate, or theorem (Grade 10)
 - *Used by:* Apply the Law of Sines (Grade 11); Apply central and inscribed angle theorems (Grade 10); Apply the exterior angle theorem (Grade 10); Apply isosceles triangle theorems (Grade 10); Compute interior and exterior angle sums of polygons (Grade 10)
 
-**Apply the exterior angle theorem**  `g10.geo.exterior_angle`
+**Apply the exterior angle theorem**  `g10.geo.exterior_angle`  · *Formal Operational*
 - *Requires:* Apply the triangle angle sum (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Apply the triangle inequality**  `g10.geo.triangle_inequality`
+**Apply the triangle inequality**  `g10.geo.triangle_inequality`  · *Formal Operational*
 - *Requires:* Solve and graph inequalities (Grade 7); Construct a counterexample to disprove a claim (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Apply isosceles triangle theorems**  `g10.geo.isosceles_theorems`
+**Apply isosceles triangle theorems**  `g10.geo.isosceles_theorems`  · *Formal Operational*
 - *Requires:* Apply SSS, SAS, ASA, AAS, and HL (Grade 10); Apply the triangle angle sum (Grade 10)
 - *Used by:* Apply 45-45-90 and 30-60-90 relationships (Grade 10)
 
-**Apply the midsegment theorem**  `g10.geo.midsegment`
+**Apply the midsegment theorem**  `g10.geo.midsegment`  · *Formal Operational*
 - *Requires:* Apply AA, SSS, and SAS similarity criteria (Grade 10); Apply the midpoint formula (Grade 10)
 - *Used by:* Identify centroid, incenter, circumcenter, and orthocenter (Grade 10)
 
-**Identify centroid, incenter, circumcenter, and orthocenter**  `g10.geo.concurrency_points`
+**Identify centroid, incenter, circumcenter, and orthocenter**  `g10.geo.concurrency_points`  · *Formal Operational*
 - *Requires:* Apply the midsegment theorem (Grade 10); Justify a step by citing a definition, postulate, or theorem (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Compute interior and exterior angle sums of polygons**  `g10.geo.polygon_angle_sums`
+**Compute interior and exterior angle sums of polygons**  `g10.geo.polygon_angle_sums`  · *Formal Operational*
 - *Requires:* Apply the triangle angle sum (Grade 10); Categorize shapes by shared attributes (Grade 3) `[stub]`
 - *Used by:* Compute area of triangles, quadrilaterals, and regular polygons (Grade 10); Apply properties of parallelograms, rectangles, rhombi, and trapezoids (Grade 10)
 
-**Apply properties of parallelograms, rectangles, rhombi, and trapezoids**  `g10.geo.quadrilateral_properties`
+**Apply properties of parallelograms, rectangles, rhombi, and trapezoids**  `g10.geo.quadrilateral_properties`  · *Formal Operational*
 - *Requires:* Apply SSS, SAS, ASA, AAS, and HL (Grade 10); Compute interior and exterior angle sums of polygons (Grade 10); Classify shapes by angle and side properties (Grade 4) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Geometry: Circles
 
-**Apply central and inscribed angle theorems**  `g10.geo.circle_angles`
+**Apply central and inscribed angle theorems**  `g10.geo.circle_angles`  · *Formal Operational*
 - *Requires:* Compute circumference of a circle (Grade 7); Apply the triangle angle sum (Grade 10)
 - *Used by:* Apply chord, tangent, and secant relationships (Grade 10)
 
-**Apply chord, tangent, and secant relationships**  `g10.geo.chord_tangent_secant`
+**Apply chord, tangent, and secant relationships**  `g10.geo.chord_tangent_secant`  · *Formal Operational*
 - *Requires:* Apply central and inscribed angle theorems (Grade 10); Set up and solve a proportion from similar figures (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Compute arc length and sector area**  `g10.geo.arc_sector`
+**Compute arc length and sector area**  `g10.geo.arc_sector`  · *Formal Operational*
 - *Requires:* Compute area of a circle (Grade 7); Set up and solve a proportion (Grade 7); Understand a fraction as part of a whole (Grade 3) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Geometry: Right Triangle Trigonometry
 
-**Apply the Pythagorean theorem to find a missing side**  `g10.trig.pythagorean_theorem`
+**Apply the Pythagorean theorem to find a missing side**  `g10.trig.pythagorean_theorem`  · *Formal Operational*
 - *Requires:* Apply the Pythagorean theorem (Grade 8); Evaluate the square root of a perfect square (Grade 8); Approximate an irrational square root as a decimal (Grade 8)
 - *Used by:* Write the equation of an ellipse or hyperbola from foci and vertices (Grade 12); Apply the Law of Cosines (Grade 11); Apply the Pythagorean identities (Grade 11); Define the trig functions on the unit circle (Grade 11); Apply the converse of the Pythagorean theorem (Grade 10); Apply 45-45-90 and 30-60-90 relationships (Grade 10)
 - *Note:* Answer may be left as an exact radical, an integer, or a decimal approximation - does NOT require radical simplification (user correction 2026-07-25)
 
-**Apply the converse of the Pythagorean theorem**  `g10.trig.pythagorean_converse`
+**Apply the converse of the Pythagorean theorem**  `g10.trig.pythagorean_converse`  · *Formal Operational*
 - *Requires:* Apply the Pythagorean theorem to find a missing side (Grade 10); Form the converse, inverse, and contrapositive (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Apply 45-45-90 and 30-60-90 relationships**  `g10.trig.special_right_triangles`
+**Apply 45-45-90 and 30-60-90 relationships**  `g10.trig.special_right_triangles`  · *Formal Operational*
 - *Requires:* Apply the Pythagorean theorem to find a missing side (Grade 10); Apply isosceles triangle theorems (Grade 10)
 - *Used by:* Evaluate trig functions at special angles (Grade 11); Compute area of triangles, quadrilaterals, and regular polygons (Grade 10)
 
-**Define sine, cosine, and tangent as side ratios**  `g10.trig.define_ratios`
+**Define sine, cosine, and tangent as side ratios**  `g10.trig.define_ratios`  · *Formal Operational*
 - *Requires:* Apply AA, SSS, and SAS similarity criteria (Grade 10); Understand ratio as a multiplicative comparison (Grade 6)
 - *Used by:* Apply the Law of Sines (Grade 11); Define the trig functions on the unit circle (Grade 11); Solve for a side using a trig ratio (Grade 10)
 
-**Solve for a side using a trig ratio**  `g10.trig.side_from_ratio`
+**Solve for a side using a trig ratio**  `g10.trig.side_from_ratio`  · *Formal Operational*
 - *Requires:* Define sine, cosine, and tangent as side ratios (Grade 10); Solve a literal equation for a specified variable (Grade 9)
 - *Used by:* Convert between polar and rectangular coordinates (Grade 12); Solve for an angle using an inverse trig function (Grade 10); Solve applied angle-of-elevation and depression problems (Grade 10)
 
-**Solve for an angle using an inverse trig function**  `g10.trig.angle_from_inverse`
+**Solve for an angle using an inverse trig function**  `g10.trig.angle_from_inverse`  · *Formal Operational*
 - *Requires:* Solve for a side using a trig ratio (Grade 10); Understand division as the inverse of multiplication (Grade 3) `[stub]`
 - *Used by:* Solve applied angle-of-elevation and depression problems (Grade 10)
 
-**Solve applied angle-of-elevation and depression problems**  `g10.trig.elevation_depression`
+**Solve applied angle-of-elevation and depression problems**  `g10.trig.elevation_depression`  · *Formal Operational*
 - *Requires:* Solve for a side using a trig ratio (Grade 10); Solve for an angle using an inverse trig function (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Geometry: Coordinate Geometry
 
-**Apply the distance formula**  `g10.coord.distance_formula`
+**Apply the distance formula**  `g10.coord.distance_formula`  · *Formal Operational*
 - *Requires:* Apply the Pythagorean theorem (Grade 8); Plot a point on the coordinate plane (Grade 5) `[stub]`; Evaluate an algebraic expression (Grade 6); Evaluate the square root of a perfect square (Grade 8); Approximate an irrational square root as a decimal (Grade 8)
 - *Used by:* Write the equation of an ellipse or hyperbola from foci and vertices (Grade 12); Write the equation of a parabola from focus and directrix (Grade 12); Convert between polar and rectangular coordinates (Grade 12); Write the equation of a circle from center and radius (Grade 10); Prove properties of figures using coordinates (Grade 10)
 - *Note:* Distance formula is the Pythagorean theorem, not a separate fact. Real demands are: recognize the task as diagonal distance, symbolize, substitute. Output form may be exact radical, integer, or decimal (user correction 2026-07-25)
 
-**Apply the midpoint formula**  `g10.coord.midpoint_formula`
+**Apply the midpoint formula**  `g10.coord.midpoint_formula`  · *Formal Operational*
 - *Requires:* Plot a point on the coordinate plane (Grade 5) `[stub]`; Partition shapes into halves and fourths (Grade 1) `[stub]`
 - *Used by:* Prove properties of figures using coordinates (Grade 10); Partition a segment in a given ratio (Grade 10); Apply the midsegment theorem (Grade 10)
 - *Related to (not a dependency):* Compute and interpret the mean (average) as a measure of center (Grade 6)
 - *Note:* Geometric/measurement sense: halfway between. Roots in G1 partitioning into halves. At higher grades, after mean is taught (G6), midpoint is EXPLAINED as the average of two values - a resemblance used instructionally, not a gate (user, 2026-07-25)
 
-**Write the equation of a circle from center and radius**  `g10.coord.circle_equation`
+**Write the equation of a circle from center and radius**  `g10.coord.circle_equation`  · *Formal Operational*
 - *Requires:* Apply the distance formula (Grade 10); Solve a quadratic by completing the square (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Prove properties of figures using coordinates**  `g10.coord.coordinate_proof`
+**Prove properties of figures using coordinates**  `g10.coord.coordinate_proof`  · *Formal Operational*
 - *Requires:* Apply the distance formula (Grade 10); Apply the midpoint formula (Grade 10); Determine parallel and perpendicular relationships from slopes (Grade 9); Write a two-column proof (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Partition a segment in a given ratio**  `g10.coord.partition_segment`
+**Partition a segment in a given ratio**  `g10.coord.partition_segment`  · *Formal Operational*
 - *Requires:* Apply the midpoint formula (Grade 10); Understand ratio as a multiplicative comparison (Grade 6)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Geometry: Area & Volume
 
-**Compute area of triangles, quadrilaterals, and regular polygons**  `g10.area.polygon_area`
+**Compute area of triangles, quadrilaterals, and regular polygons**  `g10.area.polygon_area`  · *Formal Operational*
 - *Requires:* Compute area of composite figures (Grade 6); Compute interior and exterior angle sums of polygons (Grade 10); Apply 45-45-90 and 30-60-90 relationships (Grade 10)
 - *Used by:* Compute surface area of prisms, cylinders, pyramids, cones, and spheres (Grade 10); Compute volume of prisms, cylinders, pyramids, cones, and spheres (Grade 10)
 
-**Compute surface area of prisms, cylinders, pyramids, cones, and spheres**  `g10.area.surface_area_solids`
+**Compute surface area of prisms, cylinders, pyramids, cones, and spheres**  `g10.area.surface_area_solids`  · *Formal Operational*
 - *Requires:* Compute surface area (Grade 6); Compute area of triangles, quadrilaterals, and regular polygons (Grade 10)
 - *Used by:* Solve an optimization problem (Grade 12); Compute surface area and volume of composite solids (Grade 10)
 
-**Compute volume of prisms, cylinders, pyramids, cones, and spheres**  `g10.area.volume_solids`
+**Compute volume of prisms, cylinders, pyramids, cones, and spheres**  `g10.area.volume_solids`  · *Formal Operational*
 - *Requires:* Compute volume of composite figures (Grade 6); Compute area of triangles, quadrilaterals, and regular polygons (Grade 10)
 - *Used by:* Compute surface area and volume of composite solids (Grade 10); Identify cross sections of solids (Grade 10)
 
-**Compute surface area and volume of composite solids**  `g10.area.composite_solids`
+**Compute surface area and volume of composite solids**  `g10.area.composite_solids`  · *Formal Operational*
 - *Requires:* Compute volume of prisms, cylinders, pyramids, cones, and spheres (Grade 10); Compute surface area of prisms, cylinders, pyramids, cones, and spheres (Grade 10)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Identify cross sections of solids**  `g10.area.cross_sections`
+**Identify cross sections of solids**  `g10.area.cross_sections`  · *Formal Operational*
 - *Requires:* Compute volume of prisms, cylinders, pyramids, cones, and spheres (Grade 10); Compose 2D and 3D shapes from smaller shapes (Grade 1) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 
@@ -694,184 +694,184 @@
 
 #### Algebra I: Linear Equations
 
-**Solve a linear equation with the variable on both sides**  `g9.lin.solve_both_sides`
+**Solve a linear equation with the variable on both sides**  `g9.lin.solve_both_sides`  · *Formal Operational*
 - *Requires:* Solve multi-step equations (Grade 7)
 - *Used by:* Solve an exponential equation using logarithms (Grade 11); Find x- and y-intercepts algebraically (Grade 9); Solve a linear equation requiring distribution (Grade 9); Solve a quadratic by factoring and the zero product property (Grade 9)
 
-**Solve a linear equation requiring distribution**  `g9.lin.solve_with_distribution`
+**Solve a linear equation requiring distribution**  `g9.lin.solve_with_distribution`  · *Formal Operational*
 - *Requires:* Solve a linear equation with the variable on both sides (Grade 9); Write an algebraic expression (Grade 6)
 - *Used by:* Solve a literal equation for a specified variable (Grade 9)
 
-**Solve a literal equation for a specified variable**  `g9.lin.solve_literal_equation`
+**Solve a literal equation for a specified variable**  `g9.lin.solve_literal_equation`  · *Formal Operational*
 - *Requires:* Solve a linear equation requiring distribution (Grade 9); Identify the constant of proportionality (Grade 7)
 - *Used by:* Solve for a side using a trig ratio (Grade 10); Convert among slope-intercept, point-slope, and standard form (Grade 9); Apply the quadratic formula (Grade 9); Solve a two-variable system by substitution (Grade 9)
 
 #### Algebra I: Linear Functions
 
-**Write an equation in slope-intercept form from a slope and a point**  `g9.lin.slope_intercept_from_point`
+**Write an equation in slope-intercept form from a slope and a point**  `g9.lin.slope_intercept_from_point`  · *Formal Operational*
 - *Requires:* Compute slope from two points (Grade 8); Solve a linear equation in one variable (Grade 8)
 - *Used by:* Compute and interpret a least-squares regression line (Grade 12); Write an explicit formula for an arithmetic sequence (Grade 11); Write an equation in point-slope form (Grade 9)
 
-**Write an equation in point-slope form**  `g9.lin.point_slope_form`
+**Write an equation in point-slope form**  `g9.lin.point_slope_form`  · *Formal Operational*
 - *Requires:* Write an equation in slope-intercept form from a slope and a point (Grade 9)
 - *Used by:* Convert among slope-intercept, point-slope, and standard form (Grade 9)
 
-**Convert among slope-intercept, point-slope, and standard form**  `g9.lin.convert_forms`
+**Convert among slope-intercept, point-slope, and standard form**  `g9.lin.convert_forms`  · *Formal Operational*
 - *Requires:* Write an equation in point-slope form (Grade 9); Solve a literal equation for a specified variable (Grade 9)
 - *Used by:* Solve a two-variable system by elimination (Grade 9)
 
-**Graph a line from slope-intercept form**  `g9.lin.graph_from_slope_intercept`
+**Graph a line from slope-intercept form**  `g9.lin.graph_from_slope_intercept`  · *Formal Operational*
 - *Requires:* Graph a linear function (Grade 8); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Graph a two-variable linear inequality (Grade 9); Find x- and y-intercepts algebraically (Grade 9); Solve a two-variable system by graphing (Grade 9)
 
-**Find x- and y-intercepts algebraically**  `g9.lin.intercepts_algebraically`
+**Find x- and y-intercepts algebraically**  `g9.lin.intercepts_algebraically`  · *Formal Operational*
 - *Requires:* Solve a linear equation with the variable on both sides (Grade 9); Graph a line from slope-intercept form (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Determine parallel and perpendicular relationships from slopes**  `g9.lin.parallel_perpendicular_slopes`
+**Determine parallel and perpendicular relationships from slopes**  `g9.lin.parallel_perpendicular_slopes`  · *Formal Operational*
 - *Requires:* Compute slope from two points (Grade 8); Work with negative numbers and integers (Grade 6); Divide a fraction by a fraction (Grade 6)
 - *Used by:* Prove properties of figures using coordinates (Grade 10); Classify a system as having one, none, or infinitely many solutions (Grade 9)
 
 #### Algebra I: Systems
 
-**Solve a two-variable system by graphing**  `g9.sys.solve_by_graphing`
+**Solve a two-variable system by graphing**  `g9.sys.solve_by_graphing`  · *Formal Operational*
 - *Requires:* Solve a two-variable system of equations (Grade 8); Graph a line from slope-intercept form (Grade 9)
 - *Used by:* Graph a system of linear inequalities (Grade 9); Classify a system as having one, none, or infinitely many solutions (Grade 9)
 
-**Solve a two-variable system by substitution**  `g9.sys.solve_by_substitution`
+**Solve a two-variable system by substitution**  `g9.sys.solve_by_substitution`  · *Formal Operational*
 - *Requires:* Solve a two-variable system of equations (Grade 8); Solve a literal equation for a specified variable (Grade 9)
 - *Used by:* Solve a two-variable system by elimination (Grade 9)
 
-**Solve a two-variable system by elimination**  `g9.sys.solve_by_elimination`
+**Solve a two-variable system by elimination**  `g9.sys.solve_by_elimination`  · *Formal Operational*
 - *Requires:* Solve a two-variable system by substitution (Grade 9); Convert among slope-intercept, point-slope, and standard form (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Classify a system as having one, none, or infinitely many solutions**  `g9.sys.classify_solutions`
+**Classify a system as having one, none, or infinitely many solutions**  `g9.sys.classify_solutions`  · *Formal Operational*
 - *Requires:* Solve a two-variable system by graphing (Grade 9); Determine parallel and perpendicular relationships from slopes (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra I: Inequalities
 
-**Graph a two-variable linear inequality**  `g9.ineq.graph_two_variable`
+**Graph a two-variable linear inequality**  `g9.ineq.graph_two_variable`  · *Formal Operational*
 - *Requires:* Solve and graph inequalities (Grade 7); Graph a line from slope-intercept form (Grade 9)
 - *Used by:* Graph a system of linear inequalities (Grade 9)
 
-**Graph a system of linear inequalities**  `g9.ineq.graph_system`
+**Graph a system of linear inequalities**  `g9.ineq.graph_system`  · *Formal Operational*
 - *Requires:* Graph a two-variable linear inequality (Grade 9); Solve a two-variable system by graphing (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra I: Exponents
 
-**Apply the product of powers rule**  `g9.exp.product_of_powers`
+**Apply the product of powers rule**  `g9.exp.product_of_powers`  · *Formal Operational*
 - *Requires:* Apply integer exponent rules (Grade 8); Understand multiplication as repeated addition of equal groups (Grade 2) `[stub]`
 - *Used by:* Apply the power of a power rule (Grade 9); Apply the quotient of powers rule (Grade 9); Multiply a monomial by a polynomial using the distributive property (Grade 9)
 
-**Apply the quotient of powers rule**  `g9.exp.quotient_of_powers`
+**Apply the quotient of powers rule**  `g9.exp.quotient_of_powers`  · *Formal Operational*
 - *Requires:* Apply the product of powers rule (Grade 9); Understand division as the inverse of multiplication (Grade 3) `[stub]`
 - *Used by:* Apply zero and negative exponent rules (Grade 9)
 
-**Apply the power of a power rule**  `g9.exp.power_of_power`
+**Apply the power of a power rule**  `g9.exp.power_of_power`  · *Formal Operational*
 - *Requires:* Apply the product of powers rule (Grade 9); Recall multiplication facts (Grade 3) `[stub]`
 - *Used by:* Apply the power rule (Grade 12); Convert between radical and rational-exponent form (Grade 11); Identify a quadratic in standard form (Grade 9)
 
-**Apply zero and negative exponent rules**  `g9.exp.zero_negative_exponents`
+**Apply zero and negative exponent rules**  `g9.exp.zero_negative_exponents`  · *Formal Operational*
 - *Requires:* Apply the quotient of powers rule (Grade 9); Work with negative numbers and integers (Grade 6)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra I: Polynomials
 
-**Add and subtract polynomials by combining like terms**  `g9.poly.add_subtract`
+**Add and subtract polynomials by combining like terms**  `g9.poly.add_subtract`  · *Formal Operational*
 - *Requires:* Evaluate an algebraic expression (Grade 6); Operate on rational numbers including negatives (Grade 7)
 - *Used by:* Classify a polynomial by degree and leading coefficient (Grade 11); Divide polynomials by long division (Grade 11); Identify a quadratic in standard form (Grade 9)
 
-**Multiply a monomial by a polynomial using the distributive property**  `g9.poly.multiply_mono_poly`
+**Multiply a monomial by a polynomial using the distributive property**  `g9.poly.multiply_mono_poly`  · *Formal Operational*
 - *Requires:* Write an algebraic expression (Grade 6); Apply the product of powers rule (Grade 9); Multiply multi-digit numbers (Grade 4) `[stub]`
 - *Used by:* Factor out the greatest common factor (Grade 9); Multiply two polynomials by extending the distributive property (Grade 9)
 - *Note:* Distributive property - the generalizable root the framework prefers over FOIL
 
-**Multiply two polynomials by extending the distributive property**  `g9.poly.multiply_poly_poly`
+**Multiply two polynomials by extending the distributive property**  `g9.poly.multiply_poly_poly`  · *Formal Operational*
 - *Requires:* Multiply a monomial by a polynomial using the distributive property (Grade 9)
 - *Used by:* Compute a derivative from the limit definition (Grade 12); Divide polynomials by long division (Grade 11); Rationalize a denominator (Grade 11); Apply sum and difference identities (Grade 11); Factor a difference of squares (Grade 9); Factor a trinomial with leading coefficient 1 (Grade 9)
 - *Note:* Framework explicitly rejects FOIL here
 
 #### Algebra I: Factoring
 
-**Factor out the greatest common factor**  `g9.poly.factor_gcf`
+**Factor out the greatest common factor**  `g9.poly.factor_gcf`  · *Formal Operational*
 - *Requires:* Multiply a monomial by a polynomial using the distributive property (Grade 9); Generate and recognize equivalent fractions (Grade 4) `[stub]`
 - *Used by:* Identify a conic from general form and convert to standard form (Grade 12); Find zeros of a higher-degree polynomial by factoring (Grade 11); Simplify a radical expression to exact simplified form (Grade 11); Simplify a rational expression by factoring (Grade 11); Sum a finite geometric series (Grade 11); Factor by grouping (Grade 9); Factor a trinomial with leading coefficient 1 (Grade 9)
 
-**Factor a trinomial with leading coefficient 1**  `g9.poly.factor_trinomial_a1`
+**Factor a trinomial with leading coefficient 1**  `g9.poly.factor_trinomial_a1`  · *Formal Operational*
 - *Requires:* Multiply two polynomials by extending the distributive property (Grade 9); Factor out the greatest common factor (Grade 9)
 - *Used by:* Evaluate a limit by factoring and simplifying (Grade 12); Simplify a rational expression by factoring (Grade 11); Factor a difference of squares (Grade 9); Factor a trinomial with leading coefficient not 1 (Grade 9); Solve a quadratic by completing the square (Grade 9)
 
-**Factor a trinomial with leading coefficient not 1**  `g9.poly.factor_trinomial_a_not_1`
+**Factor a trinomial with leading coefficient not 1**  `g9.poly.factor_trinomial_a_not_1`  · *Formal Operational*
 - *Requires:* Factor a trinomial with leading coefficient 1 (Grade 9)
 - *Used by:* Factor by grouping (Grade 9); Solve a quadratic by factoring and the zero product property (Grade 9)
 
-**Factor a difference of squares**  `g9.poly.factor_difference_squares`
+**Factor a difference of squares**  `g9.poly.factor_difference_squares`  · *Formal Operational*
 - *Requires:* Factor a trinomial with leading coefficient 1 (Grade 9); Multiply two polynomials by extending the distributive property (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Factor by grouping**  `g9.poly.factor_by_grouping`
+**Factor by grouping**  `g9.poly.factor_by_grouping`  · *Formal Operational*
 - *Requires:* Factor out the greatest common factor (Grade 9); Factor a trinomial with leading coefficient not 1 (Grade 9)
 - *Used by:* Find zeros of a higher-degree polynomial by factoring (Grade 11)
 
 #### Algebra I: Quadratic Functions
 
-**Identify a quadratic in standard form**  `g9.quad.identify_standard_form`
+**Identify a quadratic in standard form**  `g9.quad.identify_standard_form`  · *Formal Operational*
 - *Requires:* Add and subtract polynomials by combining like terms (Grade 9); Apply the power of a power rule (Grade 9)
 - *Used by:* Solve a quadratic by taking square roots (Grade 9)
 
-**Solve a quadratic by factoring and the zero product property**  `g9.quad.solve_by_factoring`
+**Solve a quadratic by factoring and the zero product property**  `g9.quad.solve_by_factoring`  · *Formal Operational*
 - *Requires:* Factor a trinomial with leading coefficient not 1 (Grade 9); Solve a linear equation with the variable on both sides (Grade 9)
 - *Used by:* Find zeros of a higher-degree polynomial by factoring (Grade 11); Identify domain restrictions (Grade 11); Solve a trig equation over a given interval (Grade 11); Graph a parabola from standard or vertex form (Grade 9)
 
-**Solve a quadratic by taking square roots**  `g9.quad.solve_by_square_roots`
+**Solve a quadratic by taking square roots**  `g9.quad.solve_by_square_roots`  · *Formal Operational*
 - *Requires:* Recognize a number as irrational (Grade 8); Identify a quadratic in standard form (Grade 9)
 - *Used by:* Solve a radical equation and check for extraneous solutions (Grade 11); Solve a quadratic by completing the square (Grade 9)
 
-**Solve a quadratic by completing the square**  `g9.quad.complete_square`
+**Solve a quadratic by completing the square**  `g9.quad.complete_square`  · *Formal Operational*
 - *Requires:* Solve a quadratic by taking square roots (Grade 9); Factor a trinomial with leading coefficient 1 (Grade 9); Generate and recognize equivalent fractions (Grade 4) `[stub]`
 - *Used by:* Write the equation of an ellipse or hyperbola from foci and vertices (Grade 12); Identify a conic from general form and convert to standard form (Grade 12); Write the equation of a parabola from focus and directrix (Grade 12); Write the equation of a circle from center and radius (Grade 10); Convert standard form to vertex form (Grade 9); Apply the quadratic formula (Grade 9); Find the vertex and axis of symmetry (Grade 9)
 
-**Apply the quadratic formula**  `g9.quad.quadratic_formula`
+**Apply the quadratic formula**  `g9.quad.quadratic_formula`  · *Formal Operational*
 - *Requires:* Solve a quadratic by completing the square (Grade 9); Solve a literal equation for a specified variable (Grade 9)
 - *Used by:* Compute and interpret the discriminant (Grade 9)
 - *Note:* Derived FROM completing the square - see flags
 
-**Compute and interpret the discriminant**  `g9.quad.discriminant`
+**Compute and interpret the discriminant**  `g9.quad.discriminant`  · *Formal Operational*
 - *Requires:* Apply the quadratic formula (Grade 9); Work with negative numbers and integers (Grade 6)
 - *Used by:* nothing downstream in framework (terminal skill)
 
-**Find the vertex and axis of symmetry**  `g9.quad.vertex_axis`
+**Find the vertex and axis of symmetry**  `g9.quad.vertex_axis`  · *Formal Operational*
 - *Requires:* Solve a quadratic by completing the square (Grade 9); Partition shapes into halves and fourths (Grade 1) `[stub]`
 - *Used by:* Solve an optimization problem (Grade 12); Write the equation of a parabola from focus and directrix (Grade 12); Convert standard form to vertex form (Grade 9); Graph a parabola from standard or vertex form (Grade 9)
 - *Related to (not a dependency):* Apply the midpoint formula (Grade 10)
 - *Note:* Axis of symmetry sits halfway between the two roots - draws on the early geometric halving sense, not the G10 coordinate formula. Claude inference from user ruling on midpoint
 
-**Graph a parabola from standard or vertex form**  `g9.quad.graph_parabola`
+**Graph a parabola from standard or vertex form**  `g9.quad.graph_parabola`  · *Formal Operational*
 - *Requires:* Find the vertex and axis of symmetry (Grade 9); Solve a quadratic by factoring and the zero product property (Grade 9); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Determine multiplicity and its effect on the graph (Grade 11)
 
-**Convert standard form to vertex form**  `g9.quad.convert_to_vertex_form`
+**Convert standard form to vertex form**  `g9.quad.convert_to_vertex_form`  · *Formal Operational*
 - *Requires:* Solve a quadratic by completing the square (Grade 9); Find the vertex and axis of symmetry (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 #### Algebra I: Function Notation
 
-**Determine whether a relation is a function**  `g9.fn.is_relation_a_function`
+**Determine whether a relation is a function**  `g9.fn.is_relation_a_function`  · *Formal Operational*
 - *Requires:* Understand the formal concept of a function (Grade 8)
 - *Used by:* Identify domain and range from a graph (Grade 9)
 
-**Evaluate a function at a value**  `g9.fn.evaluate_function`
+**Evaluate a function at a value**  `g9.fn.evaluate_function`  · *Formal Operational*
 - *Requires:* Understand the formal concept of a function (Grade 8); Evaluate an algebraic expression (Grade 6)
 - *Used by:* Apply the chain rule (Grade 12); Evaluate a limit by direct substitution (Grade 12); Estimate a limit from a table or graph (Grade 12); Evaluate an exponential function (Grade 11); Apply the remainder and factor theorems (Grade 11); Interpret function notation in context (Grade 9)
 
-**Identify domain and range from a graph**  `g9.fn.domain_range_from_graph`
+**Identify domain and range from a graph**  `g9.fn.domain_range_from_graph`  · *Formal Operational*
 - *Requires:* Determine whether a relation is a function (Grade 9); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Define inverse trig functions with restricted domains (Grade 12); Identify domain restrictions (Grade 11)
 
-**Interpret function notation in context**  `g9.fn.function_notation_in_context`
+**Interpret function notation in context**  `g9.fn.function_notation_in_context`  · *Formal Operational*
 - *Requires:* Evaluate a function at a value (Grade 9); Interpret slope as a rate of change in context (Grade 8)
 - *Used by:* State the limit definition of the derivative (Grade 12); Write a recursive formula (Grade 11)
 
@@ -880,86 +880,86 @@
 
 #### Linear Equations & Functions
 
-**Solve a linear equation in one variable**  `g8.lin.solve_linear_equation`
+**Solve a linear equation in one variable**  `g8.lin.solve_linear_equation`  · *Formal Operational*
 - *Requires:* Solve multi-step equations (Grade 7); Write an algebraic expression (Grade 6)
 - *Used by:* Write an equation in slope-intercept form from a slope and a point (Grade 9); Solve a two-variable system of equations (Grade 8)
 - *Note:* G8 formalizes what G7 does procedurally: the equation is an object with a solution set, not just a sequence of moves
 
-**Compute slope from two points**  `g8.lin.slope_from_two_points`
+**Compute slope from two points**  `g8.lin.slope_from_two_points`  · *Formal Operational*
 - *Requires:* Compute and interpret a unit rate (Grade 6); Identify the constant of proportionality (Grade 7); Plot a point on the coordinate plane (Grade 5) `[stub]`; Work with negative numbers and integers (Grade 6)
 - *Used by:* Distinguish average from instantaneous rate of change (Grade 12); Compute and interpret a least-squares regression line (Grade 12); Write an explicit formula for an arithmetic sequence (Grade 11); Determine parallel and perpendicular relationships from slopes (Grade 9); Write an equation in slope-intercept form from a slope and a point (Grade 9); Graph a linear function (Grade 8); Interpret slope as a rate of change in context (Grade 8)
 - *Note:* Slope IS a unit rate - rise per one unit of run. Claude inference: the G6 unit-rate node is the honest root, not a separate 'slope formula' fact
 
-**Interpret slope as a rate of change in context**  `g8.lin.interpret_rate_in_context`
+**Interpret slope as a rate of change in context**  `g8.lin.interpret_rate_in_context`  · *Formal Operational*
 - *Requires:* Compute slope from two points (Grade 8); Identify the constant of proportionality (Grade 7)
 - *Used by:* Interpret a derivative as a rate in context (Grade 12); Distinguish average from instantaneous rate of change (Grade 12); Model periodic phenomena with a sinusoid (Grade 12); Compute and interpret a least-squares regression line (Grade 12); Interpret function notation in context (Grade 9)
 
-**Graph a linear function**  `g8.lin.graph_linear_function`
+**Graph a linear function**  `g8.lin.graph_linear_function`  · *Formal Operational*
 - *Requires:* Compute slope from two points (Grade 8); Understand the formal concept of a function (Grade 8); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Graph a line from slope-intercept form (Grade 9); Solve a two-variable system of equations (Grade 8)
 
-**Understand the formal concept of a function**  `g8.fn.function_concept`
+**Understand the formal concept of a function**  `g8.fn.function_concept`  · *Formal Operational*
 - *Requires:* Evaluate an algebraic expression (Grade 6); Identify the constant of proportionality (Grade 7)
 - *Used by:* Evaluate a function at a value (Grade 9); Determine whether a relation is a function (Grade 9); Graph a linear function (Grade 8)
 - *Note:* One input, exactly one output. Claude inference: the proportional-relationship table is where the single-valued idea first becomes visible
 
 #### Systems of Equations
 
-**Solve a two-variable system of equations**  `g8.sys.two_variable_systems`
+**Solve a two-variable system of equations**  `g8.sys.two_variable_systems`  · *Formal Operational*
 - *Requires:* Graph a linear function (Grade 8); Solve a linear equation in one variable (Grade 8)
 - *Used by:* Solve a two-variable system by graphing (Grade 9); Solve a two-variable system by substitution (Grade 9)
 - *Note:* G8 introduces; G9 splits into graphing, substitution, and elimination as separate methods
 
 #### Geometry
 
-**Apply the Pythagorean theorem**  `g8.geo.pythagorean_theorem`
+**Apply the Pythagorean theorem**  `g8.geo.pythagorean_theorem`  · *Formal Operational*
 - *Requires:* Evaluate the square root of a perfect square (Grade 8); Understand area as an extension of multiplication (Grade 3) `[stub]`; Apply angle relationships (Grade 7)
 - *Used by:* Apply the distance formula (Grade 10); Apply the Pythagorean theorem to find a missing side (Grade 10)
 - *Note:* Area root is deliberate - the standard proof is an area argument, so area-as-multiplication is the concrete anchor
 
-**Perform and describe rigid motions: translation, reflection, rotation**  `g8.geo.transformations`
+**Perform and describe rigid motions: translation, reflection, rotation**  `g8.geo.transformations`  · *Formal Operational*
 - *Requires:* Plot a point on the coordinate plane (Grade 5) `[stub]`; Identify angle types (Grade 4) `[stub]`; Compose 2D and 3D shapes from smaller shapes (Grade 1) `[stub]`
 - *Used by:* Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Determine congruence via transformations (Grade 8); Perform and describe a dilation and its scale factor (Grade 8)
 - *Note:* Scope narrowed from the former combined transformations stub; dilation split out to g8.geo.dilation so congruence and similarity can depend on different motions
 
-**Determine congruence via transformations**  `g8.geo.congruence`
+**Determine congruence via transformations**  `g8.geo.congruence`  · *Formal Operational*
 - *Requires:* Perform and describe rigid motions: translation, reflection, rotation (Grade 8); Categorize shapes by shared attributes (Grade 3) `[stub]`
 - *Used by:* Apply SSS, SAS, ASA, AAS, and HL (Grade 10); Determine similarity via transformations (Grade 8)
 - *Note:* Congruence rests on rigid motions only - this is why the dilation split matters
 
-**Determine similarity via transformations**  `g8.geo.similarity`
+**Determine similarity via transformations**  `g8.geo.similarity`  · *Formal Operational*
 - *Requires:* Perform and describe a dilation and its scale factor (Grade 8); Determine congruence via transformations (Grade 8); Set up and solve a proportion (Grade 7)
 - *Used by:* Apply AA, SSS, and SAS similarity criteria (Grade 10)
 - *Note:* Similarity is congruence plus a dilation; the proportion edge is what makes scale factor usable
 
-**Perform and describe a dilation and its scale factor**  `g8.geo.dilation`
+**Perform and describe a dilation and its scale factor**  `g8.geo.dilation`  · *Formal Operational*
 - *Requires:* Perform and describe rigid motions: translation, reflection, rotation (Grade 8); Understand ratio as a multiplicative comparison (Grade 6); Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Determine similarity via transformations (Grade 8)
 - *Note:* Split out of the former transformations stub. The non-rigid motion, and the one similarity needs
 
 #### Number System
 
-**Recognize a number as irrational**  `g8.num.irrational_numbers`
+**Recognize a number as irrational**  `g8.num.irrational_numbers`  · *Formal Operational*
 - *Requires:* Operate on rational numbers including negatives (Grade 7); Perform all four operations with decimals (Grade 5) `[stub]`; Evaluate the square root of a perfect square (Grade 8)
 - *Used by:* Simplify a radical expression to exact simplified form (Grade 11); Solve a quadratic by taking square roots (Grade 9); Approximate an irrational square root as a decimal (Grade 8)
 - *Note:* Irrational is defined by exclusion from the rationals, so the rational-number node is the real prerequisite; the decimal edge carries terminating-vs-repeating
 
-**Evaluate the square root of a perfect square**  `g8.num.evaluate_perfect_square_root`
+**Evaluate the square root of a perfect square**  `g8.num.evaluate_perfect_square_root`  · *Formal Operational*
 - *Requires:* Recall multiplication facts (Grade 3) `[stub]`; Understand division as the inverse of multiplication (Grade 3) `[stub]`
 - *Used by:* Simplify a radical expression to exact simplified form (Grade 11); Apply the distance formula (Grade 10); Apply the Pythagorean theorem to find a missing side (Grade 10); Apply the Pythagorean theorem (Grade 8); Approximate an irrational square root as a decimal (Grade 8); Recognize a number as irrational (Grade 8)
 - *Note:* Split out from the former combined irrational-numbers stub. Square root is the inverse-operation pattern from G3 applied to squaring
 
-**Approximate an irrational square root as a decimal**  `g8.num.approximate_irrational_root`
+**Approximate an irrational square root as a decimal**  `g8.num.approximate_irrational_root`  · *Formal Operational*
 - *Requires:* Recognize a number as irrational (Grade 8); Evaluate the square root of a perfect square (Grade 8); Perform all four operations with decimals (Grade 5) `[stub]`
 - *Used by:* Compute and interpret mean and standard deviation (Grade 12); Apply the distance formula (Grade 10); Apply the Pythagorean theorem to find a missing side (Grade 10)
 - *Note:* Split out from the former combined irrational-numbers stub. Method is bracketing between perfect squares, then refining
 
-**Apply integer exponent rules**  `g8.exp.integer_exponent_rules`
+**Apply integer exponent rules**  `g8.exp.integer_exponent_rules`  · *Formal Operational*
 - *Requires:* Recall multiplication facts (Grade 3) `[stub]`; Understand division as the inverse of multiplication (Grade 3) `[stub]`; Work with negative numbers and integers (Grade 6)
 - *Used by:* Evaluate an exponential function (Grade 11); Apply product, quotient, and power properties of logarithms (Grade 11); Classify a polynomial by degree and leading coefficient (Grade 11); Convert between radical and rational-exponent form (Grade 11); Apply the product of powers rule (Grade 9); Express and operate on numbers in scientific notation (Grade 8)
 - *Note:* HIGH-TRAFFIC NODE. Scientific notation split out to g8.exp.scientific_notation - it is a separate topic joined by 'and' in the progression, with different prerequisites and no shared consumers
 
-**Express and operate on numbers in scientific notation**  `g8.exp.scientific_notation`
+**Express and operate on numbers in scientific notation**  `g8.exp.scientific_notation`  · *Formal Operational*
 - *Requires:* Apply integer exponent rules (Grade 8); Perform all four operations with decimals (Grade 5) `[stub]`; Understand place value to 1000 (Grade 2) `[stub]`
 - *Used by:* nothing downstream in framework (terminal skill)
 - *Note:* Split out of the former combined exponent stub. No authored consumer in G9-12 - kept because the progression names it
@@ -969,72 +969,72 @@
 
 #### Ratios & Proportions
 
-**Identify the constant of proportionality**  `g7.prop.constant_of_proportionality`
+**Identify the constant of proportionality**  `g7.prop.constant_of_proportionality`  · *Formal Operational*
 - *Requires:* Compute and interpret a unit rate (Grade 6); Write an algebraic expression (Grade 6)
 - *Used by:* Solve a related-rates problem (Grade 12); Solve a literal equation for a specified variable (Grade 9); Understand the formal concept of a function (Grade 8); Interpret slope as a rate of change in context (Grade 8); Compute slope from two points (Grade 8); Set up and solve a proportion (Grade 7)
 - *Note:* The constant of proportionality IS the unit rate, named and symbolized. Claude inference: this is a symbolization step over G6 content, not new arithmetic
 
-**Set up and solve a proportion**  `g7.prop.solve_proportion`
+**Set up and solve a proportion**  `g7.prop.solve_proportion`  · *Formal Operational*
 - *Requires:* Identify the constant of proportionality (Grade 7); Solve a one-step equation (Grade 6); Generate and recognize equivalent fractions (Grade 4) `[stub]`
 - *Used by:* Compute z-scores and use the normal model (Grade 12); Solve a rational equation and check for extraneous solutions (Grade 11); Apply the Law of Sines (Grade 11); Convert between degrees and radians (Grade 11); Compute arc length and sector area (Grade 10); Set up and solve a proportion from similar figures (Grade 10); Determine similarity via transformations (Grade 8); Work with scale drawings (Grade 7); Construct and use probability models (Grade 7); Solve percent problems proportionally (Grade 7)
 - *Note:* HIGH-TRAFFIC NODE. Equivalent fractions is the concrete root - a proportion is a statement that two ratios are equivalent
 
-**Solve percent problems proportionally**  `g7.prop.percent_problems`
+**Solve percent problems proportionally**  `g7.prop.percent_problems`  · *Formal Operational*
 - *Requires:* Set up and solve a proportion (Grade 7); Perform all four operations with decimals (Grade 5) `[stub]`; Generate and recognize equivalent fractions (Grade 4) `[stub]`
 - *Used by:* Model compound interest and half-life (Grade 11)
 - *Note:* Modeled as proportional reasoning rather than as three separate percent formulas - the generalizable route
 
 #### Rational Numbers
 
-**Operate on rational numbers including negatives**  `g7.rat.operations_with_negatives`
+**Operate on rational numbers including negatives**  `g7.rat.operations_with_negatives`  · *Formal Operational*
 - *Requires:* Work with negative numbers and integers (Grade 6); Divide a fraction by a fraction (Grade 6); Perform all four operations with decimals (Grade 5) `[stub]`; Add and subtract fractions with unlike denominators (Grade 5) `[stub]`
 - *Used by:* Add and subtract polynomials by combining like terms (Grade 9); Recognize a number as irrational (Grade 8); Solve multi-step equations (Grade 7)
 - *Note:* Kept as one node rather than split by operation: the progression names 'all four operations with rational numbers' as a single scope, not as separate topics
 
 #### Expressions & Equations
 
-**Solve multi-step equations**  `g7.eq.multi_step_equations`
+**Solve multi-step equations**  `g7.eq.multi_step_equations`  · *Formal Operational*
 - *Requires:* Solve a one-step equation (Grade 6); Operate on rational numbers including negatives (Grade 7); Write an algebraic expression (Grade 6)
 - *Used by:* Solve a linear equation with the variable on both sides (Grade 9); Solve a linear equation in one variable (Grade 8); Solve and graph inequalities (Grade 7)
 - *Note:* Previously had no prerequisite at all - the G6 one-step node added by this pass is what it was missing
 
-**Solve and graph inequalities**  `g7.eq.solve_inequality`
+**Solve and graph inequalities**  `g7.eq.solve_inequality`  · *Formal Operational*
 - *Requires:* Solve multi-step equations (Grade 7); Work with negative numbers and integers (Grade 6)
 - *Used by:* Construct and interpret a confidence interval (Grade 12); Apply the triangle inequality (Grade 10); Graph a two-variable linear inequality (Grade 9)
 - *Note:* Identical procedure to equation solving except for the sign flip on multiplying or dividing by a negative - which is why the negative-numbers edge is load-bearing here and not decorative
 
 #### Geometry
 
-**Work with scale drawings**  `g7.geo.scale_drawings`
+**Work with scale drawings**  `g7.geo.scale_drawings`  · *Formal Operational*
 - *Requires:* Set up and solve a proportion (Grade 7); Understand ratio as a multiplicative comparison (Grade 6); Compute area of composite figures (Grade 6)
 - *Used by:* Apply scale factor to length, area, and volume ratios (Grade 10)
 
-**Apply angle relationships**  `g7.geo.angle_relationships`
+**Apply angle relationships**  `g7.geo.angle_relationships`  · *Formal Operational*
 - *Requires:* Identify angle types (Grade 4) `[stub]`; Solve a one-step equation (Grade 6)
 - *Used by:* Apply the triangle angle sum (Grade 10); Apply the Pythagorean theorem (Grade 8)
 - *Note:* Complementary, supplementary, vertical, adjacent. The equation edge is real: G7 angle work is where an unknown angle first gets solved for algebraically
 
-**Compute circumference of a circle**  `g7.geo.circle_circumference`
+**Compute circumference of a circle**  `g7.geo.circle_circumference`  · *Formal Operational*
 - *Requires:* Understand ratio as a multiplicative comparison (Grade 6); Perform all four operations with decimals (Grade 5) `[stub]`
 - *Used by:* Convert between degrees and radians (Grade 11); Apply central and inscribed angle theorems (Grade 10); Compute area of a circle (Grade 7)
 - *Note:* Pi is a ratio - circumference to diameter. Rooting this in ratio rather than treating pi as a given constant is the generalizable choice
 
-**Compute area of a circle**  `g7.geo.circle_area`
+**Compute area of a circle**  `g7.geo.circle_area`  · *Formal Operational*
 - *Requires:* Compute circumference of a circle (Grade 7); Understand area as an extension of multiplication (Grade 3) `[stub]`
 - *Used by:* Compute arc length and sector area (Grade 10)
 
 #### Probability & Statistics
 
-**Construct and use probability models**  `g7.prob.probability_models`
+**Construct and use probability models**  `g7.prob.probability_models`  · *Formal Operational*
 - *Requires:* Understand a fraction as part of a whole (Grade 3) `[stub]`; Compare fractions (Grade 4) `[stub]`; Set up and solve a proportion (Grade 7)
 - *Used by:* Describe a sampling distribution and apply the Central Limit Theorem (Grade 12); Draw a representative sample (Grade 7)
 - *Note:* Probability is a fraction of a whole before it is anything else
 
-**Draw a representative sample**  `g7.stat.sampling`
+**Draw a representative sample**  `g7.stat.sampling`  · *Formal Operational*
 - *Requires:* Read and describe a distribution (Grade 6); Construct and use probability models (Grade 7)
 - *Used by:* Identify sampling methods and sources of bias (Grade 12); Draw an inference from a sample (Grade 7)
 
-**Draw an inference from a sample**  `g7.stat.inference_from_sample`
+**Draw an inference from a sample**  `g7.stat.inference_from_sample`  · *Formal Operational*
 - *Requires:* Draw a representative sample (Grade 7); Compute and interpret the mean (average) as a measure of center (Grade 6); Describe statistical variability (Grade 6)
 - *Used by:* Identify sampling methods and sources of bias (Grade 12)
 - *Note:* Claude inference: inference from a sample is where statistics first becomes an argument rather than a computation
@@ -1044,72 +1044,72 @@
 
 #### Ratios & Proportional Reasoning
 
-**Understand ratio as a multiplicative comparison**  `g6.ratio.ratio_concept`
+**Understand ratio as a multiplicative comparison**  `g6.ratio.ratio_concept`  · *Concrete Operational*
 - *Requires:* Recall multiplication facts (Grade 3) `[stub]`; Generate and recognize equivalent fractions (Grade 4) `[stub]`; Understand multiplication as repeated addition of equal groups (Grade 2) `[stub]`
 - *Used by:* Partition a segment in a given ratio (Grade 10); Define sine, cosine, and tangent as side ratios (Grade 10); Perform and describe a dilation and its scale factor (Grade 8); Compute circumference of a circle (Grade 7); Work with scale drawings (Grade 7); Compute and interpret a unit rate (Grade 6)
 - *Note:* HIGH-TRAFFIC NODE. Unit rate split out to g6.ratio.unit_rate - the progression names 'ratio concepts and unit rates' as two things, and slope depends on the rate, not on the comparison
 
-**Compute and interpret a unit rate**  `g6.ratio.unit_rate`
+**Compute and interpret a unit rate**  `g6.ratio.unit_rate`  · *Concrete Operational*
 - *Requires:* Understand ratio as a multiplicative comparison (Grade 6); Understand division as the inverse of multiplication (Grade 3) `[stub]`; Perform all four operations with decimals (Grade 5) `[stub]`
 - *Used by:* Compute slope from two points (Grade 8); Identify the constant of proportionality (Grade 7)
 - *Note:* Split out of the former combined ratio stub. This is the node slope and the constant of proportionality actually depend on
 
 #### Number System
 
-**Work with negative numbers and integers**  `g6.ns.negative_numbers`
+**Work with negative numbers and integers**  `g6.ns.negative_numbers`  · *Concrete Operational*
 - *Requires:* Compare fractions (Grade 4) `[stub]`; Plot a point on the coordinate plane (Grade 5) `[stub]`
 - *Used by:* Determine end behavior from degree and leading coefficient (Grade 11); Use quadrant signs and reference angles (Grade 11); Apply zero and negative exponent rules (Grade 9); Determine parallel and perpendicular relationships from slopes (Grade 9); Compute and interpret the discriminant (Grade 9); Apply integer exponent rules (Grade 8); Compute slope from two points (Grade 8); Solve and graph inequalities (Grade 7); Operate on rational numbers including negatives (Grade 7); Describe statistical variability (Grade 6)
 - *Note:* HIGH-TRAFFIC NODE. The number line extends left of zero; the coordinate plane's quadrants are where that becomes concrete rather than asserted
 
-**Divide a fraction by a fraction**  `g6.ns.divide_fraction_by_fraction`
+**Divide a fraction by a fraction**  `g6.ns.divide_fraction_by_fraction`  · *Concrete Operational*
 - *Requires:* Divide fractions by whole numbers and whole numbers by fractions (Grade 5) `[stub]`; Multiply fractions (Grade 5) `[stub]`; Understand division as the inverse of multiplication (Grade 3) `[stub]`
 - *Used by:* Multiply and divide rational expressions (Grade 11); Determine parallel and perpendicular relationships from slopes (Grade 9); Operate on rational numbers including negatives (Grade 7)
 - *Note:* Invert-and-multiply is a rule to be justified, not memorized - the division-as-inverse edge is what justifies it
 
 #### Expressions & Equations
 
-**Write an algebraic expression**  `g6.expr.write_expression`
+**Write an algebraic expression**  `g6.expr.write_expression`  · *Formal Operational*
 - *Requires:* Understand multiplication as repeated addition of equal groups (Grade 2) `[stub]`; Understand division as the inverse of multiplication (Grade 3) `[stub]`
 - *Used by:* State a conditional and identify hypothesis and conclusion (Grade 10); Solve a linear equation requiring distribution (Grade 9); Multiply a monomial by a polynomial using the distributive property (Grade 9); Solve a linear equation in one variable (Grade 8); Solve multi-step equations (Grade 7); Identify the constant of proportionality (Grade 7); Solve a one-step equation (Grade 6); Evaluate an algebraic expression (Grade 6)
 - *Note:* HIGHEST-TRAFFIC NODE in the graph. The real move is symbolizing an unknown quantity, and no earlier node names 'letter as unknown' - flagged for the Grades 5-3 pass. The recorded edges cover only the operation sense needed to choose the right symbol
 
-**Evaluate an algebraic expression**  `g6.expr.evaluate_expression`
+**Evaluate an algebraic expression**  `g6.expr.evaluate_expression`  · *Formal Operational*
 - *Requires:* Write an algebraic expression (Grade 6); Perform all four operations with decimals (Grade 5) `[stub]`
 - *Used by:* Read and write sigma notation (Grade 11); Apply the distance formula (Grade 10); Evaluate a function at a value (Grade 9); Add and subtract polynomials by combining like terms (Grade 9); Understand the formal concept of a function (Grade 8)
 - *Note:* Order of operations is in force here as a Grade 5 convention with an onset point (section 4b), deliberately NOT modeled as a prerequisite edge
 
-**Solve a one-step equation**  `g6.eq.one_step_equation`
+**Solve a one-step equation**  `g6.eq.one_step_equation`  · *Formal Operational*
 - *Requires:* Write an algebraic expression (Grade 6); Understand division as the inverse of multiplication (Grade 3) `[stub]`
 - *Used by:* Solve multi-step equations (Grade 7); Apply angle relationships (Grade 7); Set up and solve a proportion (Grade 7)
 - *Note:* Named in the progression at Grade 6 but had no node. Its absence left G7 multi-step equations with no prerequisite at all. Solving one step IS the inverse-operation pattern from G3
 
 #### Geometry
 
-**Compute area of composite figures**  `g6.geo.composite_area`
+**Compute area of composite figures**  `g6.geo.composite_area`  · *Concrete Operational*
 - *Requires:* Understand area as an extension of multiplication (Grade 3) `[stub]`; Compose 2D and 3D shapes from smaller shapes (Grade 1) `[stub]`; Classify shapes by angle and side properties (Grade 4) `[stub]`
 - *Used by:* Compute area between two curves (Grade 12); Compute area of triangles, quadrilaterals, and regular polygons (Grade 10); Work with scale drawings (Grade 7); Compute surface area (Grade 6); Compute volume of composite figures (Grade 6)
 - *Note:* Decomposing a figure into known pieces is the G1 compose-shapes move run backward
 
-**Compute surface area**  `g6.geo.surface_area`
+**Compute surface area**  `g6.geo.surface_area`  · *Concrete Operational*
 - *Requires:* Compute area of composite figures (Grade 6); Compose 2D and 3D shapes from smaller shapes (Grade 1) `[stub]`
 - *Used by:* Compute surface area of prisms, cylinders, pyramids, cones, and spheres (Grade 10)
 
-**Compute volume of composite figures**  `g6.geo.volume_composite`
+**Compute volume of composite figures**  `g6.geo.volume_composite`  · *Concrete Operational*
 - *Requires:* Understand volume as multiplication in three dimensions (Grade 5) `[stub]`; Compute area of composite figures (Grade 6)
 - *Used by:* Compute volume of prisms, cylinders, pyramids, cones, and spheres (Grade 10)
 
 #### Statistics
 
-**Describe statistical variability**  `g6.stat.variability`
+**Describe statistical variability**  `g6.stat.variability`  · *Concrete Operational*
 - *Requires:* Read and describe a distribution (Grade 6); Compute and interpret the mean (average) as a measure of center (Grade 6); Work with negative numbers and integers (Grade 6)
 - *Used by:* Compute and interpret mean and standard deviation (Grade 12); Describe a distribution by shape, center, and spread (Grade 12); Draw an inference from a sample (Grade 7)
 - *Note:* Variability is distance from center, and those distances are signed - which is why the negative-numbers edge is here
 
-**Read and describe a distribution**  `g6.stat.distributions`
+**Read and describe a distribution**  `g6.stat.distributions`  · *Concrete Operational*
 - *Requires:* Read a picture graph and bar graph (Grade 2) `[stub]`; Compute and interpret the mean (average) as a measure of center (Grade 6)
 - *Used by:* Describe a distribution by shape, center, and spread (Grade 12); Draw a representative sample (Grade 7); Describe statistical variability (Grade 6)
 
-**Compute and interpret the mean (average) as a measure of center**  `g6.stat.mean`
+**Compute and interpret the mean (average) as a measure of center**  `g6.stat.mean`  · *Concrete Operational*
 - *Requires:* Understand division as the inverse of multiplication (Grade 3) `[stub]`; Divide multi-digit numbers by long division (Grade 4) `[stub]`
 - *Used by:* Draw an inference from a sample (Grade 7); Read and describe a distribution (Grade 6); Describe statistical variability (Grade 6)
 - *Note:* Added to the progression 2026-07-25 by user ruling. Anchors the midpoint-as-average resemblance. Mean is a total shared equally - division is the whole content
@@ -22866,6 +22866,12 @@
 *A prerequisite in a **later** grade than the skill that needs it. Each one means the edge is conceptual rather than sequential — the idea is related but is not actually taught first. These are the edges most likely to be wrong, or to indicate the progression itself has an ordering problem. User review required.*
 
 *None.*
+
+### Edges that run backward developmentally
+
+*A prerequisite whose Piagetian stage is **later** than that of the skill depending on it. Stages are minimum developmental requirements, so such an edge is a readiness contradiction: the skill would have to be learnable before the stage it presupposes. Either the edge is wrong or one of the two stage tags is.*
+
+*None — every prerequisite sits at or below the developmental stage of the skill that needs it.*
 
 ### Circular dependencies
 
