@@ -38,7 +38,7 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 ## Active Work
 *What's currently being built or decided right now.*
 
-- **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 280 skills, 595 edges, max chain depth 30. No stubs remain.
+- **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 280 skills, 596 edges, max chain depth 30. No stubs remain.
 - **Integrity:** zero unresolved references, zero cycles, zero backward-in-time edges, zero backward-developmental edges.
 - **Next pass:** the simple/certain/generalizable filter, method by method, starting at the top of §1's direct-uses ranking. No authoring or rulings outstanding.
 - **Blocked queue: cleared 2026-07-25.** All six items ruled.
