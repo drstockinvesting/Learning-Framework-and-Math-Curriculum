@@ -40,8 +40,8 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 
 - **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 280 skills, 595 edges, max chain depth 30. No stubs remain.
 - **Integrity:** zero unresolved references, zero cycles, zero backward-in-time edges, zero backward-developmental edges.
-- **Next pass:** no authoring outstanding. The work now shifts from building the graph to ruling on what it surfaced — see the Blocked rows below.
-- **Waiting on Doc:** the four §4b convention/content rulings; confirmation that order of operations is a Grade 5 convention; and the orphaned measurement strand.
+- **Next pass:** the simple/certain/generalizable filter, method by method, starting at the top of §1's direct-uses ranking. No authoring or rulings outstanding.
+- **Blocked queue: cleared 2026-07-25.** All six items ruled.
 
 ---
 
@@ -57,11 +57,12 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 | Decompose Grades 5–3 to atomic grain | Done — 2026-07-25 |
 | Decompose Grades 2–Kindergarten–Pre-K to atomic grain | Done — 2026-07-25, including the Kindergarten band, which had no grade slot until this pass |
 | Resolve the 2 conceptual-vs-sequential edges (midpoint ↔ mean, vertex/axis ↔ midpoint) | Done — 2026-07-25, encoded as `related_to` |
-| Rule on the 4 skills ambiguous between convention and content (`prerequisite-map.md` §4b) | Blocked — needs Doc's ruling; deferred 2026-07-25, all four stay modeled as content meanwhile |
-| Confirm order of operations as a Grade 5 convention | Blocked — needs Doc's confirmation; entered as `kind=convention` with a Grade 5 onset and no consumer edges |
-| Assign onset points to any further conventions named in the progression | Not Started |
+| Rule on the 4 skills ambiguous between convention and content (`prerequisite-map.md` §4b) | Done — 2026-07-25. Three ruled content; convert-linear-forms ruled a convention with a Grade 9 onset, dropping its edge into solve-by-elimination |
+| Confirm order of operations as a Grade 5 convention | Done — 2026-07-25. Ruled content at introduction, convention thereafter; this refined the model for every convention, not just this one |
+| Assign onset points to any further conventions named in the progression | Not Started — four carry onsets now: order of operations (G5), convert linear forms (G9), simplify a radical (G11), rationalize a denominator (G11) |
 | Name a node for "letter as unknown" below Grade 6 | Not Started — surfaced by the G6 pass; *write an algebraic expression* still has no earlier anchor for its actual move, even now that Pre-K–5 is authored |
-| Rule on the orphaned measurement strand | Blocked — needs Doc's ruling. Unit conversion (G4), perimeter (G3), money (G2) and telling time (G1) are the only orphaned skills below Grade 6, and all four are measurement/time/money. Either genuinely peripheral, or the progression under-connects them |
+| Rule on the orphaned measurement strand | Done — 2026-07-25. Ruled under-connected; three edges added. Telling time did not hold up and stays terminal |
+| Decide whether telling time (G1) earns its place | Not Started — the last orphaned skill below Grade 6, and the honest test case for the necessity question. For the filter pass |
 | Decide whether scientific notation (G8) earns its place | Not Started — authored because the progression names it, but it is terminal: nothing in Grades 9–12 uses it |
 | Apply the simple/certain/generalizable filter to the Linear Progression | Not Started — Doc's call; methods brought one at a time, not pre-filtered |
 | Rule on the §5 filter flags raised so far (synthetic division, special right triangles, quadratic formula ordering, long division) | Not Started — Doc's call |
@@ -110,6 +111,11 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Added a Piagetian `stage` column and a matching integrity check: a prerequisite may never require a later developmental stage than the skill depending on it. Where the progression hedges ("CO transitioning to FO", "FO/PF"), the **minimum** stage named is recorded, per the Key's definition of the tag as a minimum requirement.
 - **2026-07-25** — Rank load-bearing skills by *direct uses* rather than total downstream. Completing the graph made total-downstream count measure proximity to the root instead of importance; both rankings are now generated, with the caveat stating which answers which question.
 
+- **2026-07-25** — Conventions are **two-phase**: content at the grade they are introduced, where they are ordinary skills with prerequisites, and a convention from the following grade, where they become a standing expectation rather than a gate. `kind` could not express this — it forced a node to be one or the other for its whole life — so conventions are now `kind=content` plus an `onset` column. This generalizes Doc's order-of-operations ruling to every convention in the graph.
+- **2026-07-25** — Ruled the four §4b form-transformation skills. Simplify a rational expression, radical ↔ rational-exponent conversion, and standard → vertex form are content. Converting among linear forms is a convention with a Grade 9 onset, so its edge into solve-by-elimination comes out.
+- **2026-07-25** — The orphaned measurement skills were under-connected rather than peripheral. Circumference rests on perimeter (circumference *is* perimeter generalized to a curve), decimal notation on money (a child's first two-place decimal), scale drawings on unit conversion. Telling time had no link that held up and remains terminal, deliberately, rather than being given a rationalized edge.
+- **2026-07-25** — Removed the edge from half-angle identities to simplify-a-radical. Half-angle *produces* a radical rather than consuming a simplified one, so the edge violated the output-form principle — the same error the √50 / distance-formula ruling corrected. Caught by the new after-onset half of the convention audit.
+
 ---
 
 ## Changelog
@@ -130,3 +136,4 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Added Kindergarten to the grade encoding (Pre-K → -1, K → 0) and a `stage` column to `skills.csv`, with a `build.py` check for edges that run backward developmentally. The check came up clean across all 497 existing edges.
 - **2026-07-25** — Authored Pre-K through Grade 5 to atomic grain. 24 stubs authored in place plus 35 new nodes, including the entire Kindergarten band. Graph went 245 → 280 nodes, 221 → 280 authored, 497 → 595 edges, chain depth 14 → 30. **No stubs remain — the graph is complete.**
 - **2026-07-25** — Reworked §1 to rank by direct uses as well as total downstream, and excluded conventions from the terminal-skills list since they are terminal by construction rather than orphaned.
+- **2026-07-25** — Cleared the blocked queue. Added the `onset` column and rewrote §4b around the two-phase model, stating for each skill the grade it is content and the grade from which it is a convention. The audit now checks both phases; its new after-onset half immediately caught a real violation (half-angle → simplify a radical), which was removed. Added three measurement edges, dropped the convert-linear-forms edge, and rewrote §5's orphan observation now that one skill rather than four is affected. Graph: 595 → 596 edges; `kind=convention` and `kind=ambiguous` no longer appear in the schema.

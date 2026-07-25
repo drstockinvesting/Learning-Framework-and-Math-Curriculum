@@ -23,6 +23,11 @@ with open("skills.csv", newline="") as f:
         # prereqs deliberately so it never enters the closure, the traffic counts, or
         # the backward-in-time check. See the output-form principle in framework.md.
         row["related_to"] = [r for r in row.get("related_to", "").split(";") if r]
+        # onset = the grade from which this skill also becomes a standing expectation.
+        # Doc's ruling 2026-07-25: a convention is CONTENT at its introduction and a
+        # CONVENTION once taught. kind stays "content" for every node; onset carries the
+        # second phase, and is what forbids consumer edges after that grade.
+        row["onset"] = int(row["onset"]) if row.get("onset", "").strip() else None
         nodes[row["id"]] = row
 
 # ---- integrity checks -------------------------------------------------
@@ -345,10 +350,10 @@ w("")
 w("*Either genuinely terminal, or a signal the skill is orphaned and worth questioning on "
   "necessity grounds — which is the framework's stated goal of stripping out the non-essential.*")
 w("")
-# Conventions are terminal by construction - they carry an onset, not consumer edges -
-# so listing them here as possible orphans is noise.
+# Skills with an onset are terminal by construction after that grade - they carry an
+# expectation, not consumer edges - so listing them here as possible orphans is noise.
 term = [s for s in nodes if not direct_children[s] and nodes[s]["status"] == "authored"
-        and nodes[s]["kind"] != "convention"]
+        and nodes[s]["onset"] is None]
 for g in sorted({nodes[s]["grade"] for s in term}, reverse=True):
     names = [nodes[s]["skill"] for s in term if nodes[s]["grade"] == g]
     w(f"- **{GRADE_LABEL[g]}:** " + "; ".join(names))
@@ -378,57 +383,71 @@ w("")
 # Section 4b: conventions and their onset points
 w("## 4b. Conventions and Their Onset Points")
 w("")
-w("*A **convention** is a skill that, once taught, becomes an expectation applied to all "
-  "subsequent work rather than a prerequisite of any particular skill. Before its onset, an "
-  "unconverted answer is complete and correct. After onset, the same answer is still correct "
-  "arithmetically but reveals a gap in the convention. Conventions therefore carry an onset "
-  "grade, not consumer edges — otherwise each would need an edge to every downstream skill "
-  "that could ever produce that output form.*")
+w("*A skill of this kind lives in **two phases**. At its onset grade it is ordinary "
+  "**content**: a real skill being taught, with prerequisites of its own, and it can be "
+  "depended on like any other. From the following grade it is a **convention** — a "
+  "standing expectation applied to all subsequent work rather than a gate on any "
+  "particular skill. Before onset an unconverted answer is complete and correct; after "
+  "onset the same answer is still arithmetically right but reveals a gap in the "
+  "convention.*")
 w("")
-w("*Rule established by user 2026-07-25, generalizing the sqrt(50) / distance-formula case.*")
+w("*This is why a convention carries an onset grade rather than consumer edges: modeling "
+  "the second phase as a prerequisite would need an edge to every downstream skill that "
+  "could ever produce that output form.*")
+w("")
+w("*Rule established by user 2026-07-25, generalizing the sqrt(50) / distance-formula "
+  "case. Two-phase refinement ruled by user 2026-07-25: \"content if it is the "
+  "introduction, convention if it has already been taught.\"*")
 w("")
 
-conventions = [s for s in nodes if nodes[s]["kind"] == "convention"]
+conventions = [s for s in nodes if nodes[s]["onset"] is not None]
 if conventions:
-    for sid in sorted(conventions, key=lambda s: (nodes[s]["grade"], s)):
-        onset = nodes[sid]["grade"]
+    for sid in sorted(conventions, key=lambda s: (nodes[s]["onset"], s)):
+        onset = nodes[sid]["onset"]
         before = [s for s in authored_ids if nodes[s]["grade"] < onset]
         after = [s for s in authored_ids if nodes[s]["grade"] > onset]
-        # A convention must not gate anything that precedes its own onset.
-        violations = [s for s in before if sid in nodes[s]["prereqs"]]
+        # Phase 1 violation: nothing before onset may depend on it, since it is not yet
+        # taught. Phase 2 violation: nothing after onset may depend on it either, since
+        # from there it is an expectation rather than a gate.
+        early = [s for s in before if sid in nodes[s]["prereqs"]]
+        late = [s for s in after if sid in nodes[s]["prereqs"]]
         w(f"### {nodes[sid]['skill']}")
         w("")
-        w(f"- **Onset:** {GRADE_LABEL[onset]}")
+        w(f"- **Content at:** {GRADE_LABEL[onset]} — taught here as a skill in its own right"
+          + (f", resting on {len(nodes[sid]['prereqs'])} prerequisite(s)" if nodes[sid]["prereqs"] else ""))
+        w(f"- **Convention from:** {GRADE_LABEL[onset + 1]} onward")
         w(f"- **Not expected of:** {len(before)} authored skills in earlier grades")
         w(f"- **In force for:** {len(after)} authored skills in later grades")
-        if violations:
-            w(f"- **Audit: VIOLATION** — {len(violations)} skill(s) before onset list this as a "
-              "prerequisite: " + "; ".join(label(v) for v in violations))
+        if early:
+            w(f"- **Audit: VIOLATION (before onset)** — {len(early)} skill(s) depend on it "
+              "before it is taught: " + "; ".join(label(v) for v in early))
+        elif late:
+            w(f"- **Audit: VIOLATION (after onset)** — {len(late)} skill(s) take it as a "
+              "prerequisite after onset, where it should be an expectation rather than a "
+              "gate: " + "; ".join(label(v) for v in late))
         else:
-            w("- **Audit:** clean — no skill before onset depends on it")
+            w("- **Audit:** clean — nothing depends on it in either phase")
         if nodes[sid]["note"].strip():
             w(f"- *Note:* {nodes[sid]['note'].strip()}")
         w("")
 else:
-    w("*No skills classified as conventions.*")
+    w("*No skills carry an onset.*")
     w("")
 
 w("")
 w("### Ambiguous: convention or content?")
 w("")
-w("*Form-transformation skills that could not be classified. Each is currently modeled as "
-  "**content** (carrying prerequisite edges). If any is actually a convention, its consumer "
-  "edges come out and it gets an onset instead. User ruling needed.*")
-w("")
-ambiguous = [s for s in nodes if nodes[s]["kind"] == "ambiguous"]
-if ambiguous:
-    for sid in sorted(ambiguous, key=lambda s: (-nodes[s]["grade"], s)):
+_amb = [s for s in nodes if nodes[s]["kind"] == "ambiguous"]
+if _amb:
+    w("*Form-transformation skills not yet classified. Each is currently modeled as "
+      "**content**. User ruling needed.*")
+    w("")
+    for sid in sorted(_amb, key=lambda s: (-nodes[s]["grade"], s)):
         kids = sorted(direct_children[sid], key=lambda x: (-nodes[x]["grade"], x))
-        gates = "; ".join(label(k) for k in kids) if kids else "none"
         w(f"- **{nodes[sid]['skill']}** ({GRADE_LABEL[nodes[sid]['grade']]}) — currently gates "
-          f"{len(kids)} skill(s): {gates}")
+          f"{len(kids)} skill(s): " + ("; ".join(label(k) for k in kids) if kids else "none"))
 else:
-    w("*None outstanding.*")
+    w("*None outstanding — all four form-transformation skills were ruled on 2026-07-25.*")
 w("")
 
 w("---")
@@ -473,17 +492,25 @@ w("**AMBIGUOUS — Long division as a load-bearing node (G4).** The framework's 
 w("")
 _low_term = [s for s in term if nodes[s]["grade"] < 6]
 if _low_term:
-    w("**Structural observation, not a method flag — the orphaned measurement strand.** "
-      f"{len(_low_term)} authored skill(s) below Grade 6 have nothing downstream depending "
-      "on them: " + "; ".join(f"{nodes[s]['skill']} ({GRADE_LABEL[nodes[s]['grade']]})"
-                              for s in sorted(_low_term, key=lambda x: -nodes[x]["grade"])) +
-      ". Every one belongs to the measurement, time, and money strand. Nothing else in the "
-      "elementary bands is orphaned, so this is not scattered noise — it is a whole topic "
-      "area sitting outside the reasoning spine the rest of the graph forms. Two readings, "
-      "and the framework's stated goal of stripping out the non-essential makes the choice "
-      "matter: either these are genuinely peripheral to mathematical reasoning and are "
-      "carried for practical life-skill reasons the graph cannot see, or the progression "
-      "under-connects them and later work should be resting on them. Doc's call.")
+    _names = "; ".join(f"{nodes[s]['skill']} ({GRADE_LABEL[nodes[s]['grade']]})"
+                       for s in sorted(_low_term, key=lambda x: -nodes[x]["grade"]))
+    if len(_low_term) > 1:
+        w("**Structural observation, not a method flag — orphaned elementary skills.** "
+          f"{len(_low_term)} authored skills below Grade 6 have nothing downstream depending "
+          f"on them: {_names}. Worth checking whether the graph under-connects them or "
+          "whether they are genuinely peripheral to mathematical reasoning — the framework's "
+          "stated goal of stripping out the non-essential makes the difference matter.")
+    else:
+        w("**Structural observation, not a method flag — the last orphaned elementary skill.** "
+          f"{_names} is now the only authored skill below Grade 6 with nothing downstream "
+          "depending on it. Unit conversion, perimeter, and money were orphaned alongside it "
+          "until 2026-07-25, when each was found to have a genuine consumer — circumference "
+          "*is* perimeter generalized to a curve, money is a child's first two-place decimal, "
+          "a scale drawing is a unit conversion done geometrically. No comparable link holds "
+          "up here: the candidates (rates, unit rate) are rationalisations rather than real "
+          "dependencies. So this is the honest test case for the necessity question — it is "
+          "either genuinely peripheral to mathematical reasoning and carried for practical "
+          "life-skill reasons the graph cannot see, or it does not earn its place. Doc's call.")
     w("")
 
 w("**Structural observation, not a method flag — Grade 10 logic block.** "

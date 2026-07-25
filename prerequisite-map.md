@@ -34,7 +34,7 @@
 | 9 | Understand place value to 1000 | Grade 2 | 8 | 249 |
 | 10 | Write an algebraic expression | Grade 6 | 8 | 190 |
 | 11 | Compute slope from two points | Grade 8 | 7 | 45 |
-| 12 | Factor out the greatest common factor | Grade 9 | 7 | 54 |
+| 12 | Factor out the greatest common factor | Grade 9 | 7 | 53 |
 | 13 | Solve a quadratic by completing the square | Grade 9 | 7 | 14 |
 | 14 | Compose 2D and 3D shapes from smaller shapes | Grade 1 | 6 | 244 |
 | 15 | Understand area as an extension of multiplication | Grade 3 | 6 | 129 |
@@ -98,8 +98,9 @@
 - *Used by:* nothing downstream in framework (terminal skill)
 
 **Apply half-angle and power-reducing identities**  `g12p.trig.half_angle`  · *Formal Operational*
-- *Requires:* Apply double-angle identities (Grade 11); Simplify a radical expression to exact simplified form (Grade 11)
+- *Requires:* Apply double-angle identities (Grade 11)
 - *Used by:* nothing downstream in framework (terminal skill)
+- *Note:* Half-angle PRODUCES a radical; it does not consume a simplified one. The edge to simplify-a-radical was removed 2026-07-25 under the output-form principle - the same error the sqrt(50) / distance-formula ruling corrected. Caught by the two-phase convention audit
 
 **Define inverse trig functions with restricted domains**  `g12p.trig.inverse_fns`  · *Formal Operational*
 - *Requires:* Graph sine and cosine with amplitude, period, phase shift, and midline (Grade 11); Graph a logarithm as the inverse of an exponential (Grade 11); Identify domain and range from a graph (Grade 9)
@@ -369,7 +370,7 @@
 
 **Simplify a radical expression to exact simplified form**  `g11.rad.simplify_radical`  · *Formal Operational*
 - *Requires:* Recognize a number as irrational (Grade 8); Evaluate the square root of a perfect square (Grade 8); Factor out the greatest common factor (Grade 9)
-- *Used by:* Apply half-angle and power-reducing identities (Grade 12); Convert between radical and rational-exponent form (Grade 11); Rationalize a denominator (Grade 11); Solve a radical equation and check for extraneous solutions (Grade 11)
+- *Used by:* Convert between radical and rational-exponent form (Grade 11); Rationalize a denominator (Grade 11); Solve a radical equation and check for extraneous solutions (Grade 11)
 - *Note:* REPRESENTATION REFINEMENT, not an answer gate. Converts sqrt(50) to 5*sqrt(2) - a simplified but still exact form. Nothing that merely produces a radical output depends on this
 
 **Rationalize a denominator**  `g11.rad.rationalize_denominator`  · *Formal Operational*
@@ -754,7 +755,7 @@
 
 **Convert among slope-intercept, point-slope, and standard form**  `g9.lin.convert_forms`  · *Formal Operational*
 - *Requires:* Write an equation in point-slope form (Grade 9); Solve a literal equation for a specified variable (Grade 9)
-- *Used by:* Solve a two-variable system by elimination (Grade 9)
+- *Used by:* nothing downstream in framework (terminal skill)
 
 **Graph a line from slope-intercept form**  `g9.lin.graph_from_slope_intercept`  · *Formal Operational*
 - *Requires:* Graph a linear function (Grade 8); Plot a point on the coordinate plane (Grade 5)
@@ -779,7 +780,7 @@
 - *Used by:* Solve a two-variable system by elimination (Grade 9)
 
 **Solve a two-variable system by elimination**  `g9.sys.solve_by_elimination`  · *Formal Operational*
-- *Requires:* Solve a two-variable system by substitution (Grade 9); Convert among slope-intercept, point-slope, and standard form (Grade 9)
+- *Requires:* Solve a two-variable system by substitution (Grade 9)
 - *Used by:* nothing downstream in framework (terminal skill)
 
 **Classify a system as having one, none, or infinitely many solutions**  `g9.sys.classify_solutions`  · *Formal Operational*
@@ -1042,7 +1043,7 @@
 #### Geometry
 
 **Work with scale drawings**  `g7.geo.scale_drawings`  · *Formal Operational*
-- *Requires:* Set up and solve a proportion (Grade 7); Understand ratio as a multiplicative comparison (Grade 6); Compute area of composite figures (Grade 6)
+- *Requires:* Set up and solve a proportion (Grade 7); Understand ratio as a multiplicative comparison (Grade 6); Compute area of composite figures (Grade 6); Convert units within a single system (Grade 4)
 - *Used by:* Apply scale factor to length, area, and volume ratios (Grade 10)
 
 **Apply angle relationships**  `g7.geo.angle_relationships`  · *Formal Operational*
@@ -1051,7 +1052,7 @@
 - *Note:* Complementary, supplementary, vertical, adjacent. The equation edge is real: G7 angle work is where an unknown angle first gets solved for algebraically
 
 **Compute circumference of a circle**  `g7.geo.circle_circumference`  · *Formal Operational*
-- *Requires:* Understand ratio as a multiplicative comparison (Grade 6); Perform all four operations with decimals (Grade 5)
+- *Requires:* Understand ratio as a multiplicative comparison (Grade 6); Perform all four operations with decimals (Grade 5); Compute perimeter (Grade 3)
 - *Used by:* Convert between degrees and radians (Grade 11); Apply central and inscribed angle theorems (Grade 10); Compute area of a circle (Grade 7)
 - *Note:* Pi is a ratio - circumference to diameter. Rooting this in ratio rather than treating pi as a given constant is the generalizable choice
 
@@ -1239,7 +1240,7 @@
 #### Decimals
 
 **Understand decimal notation as an extension of fraction notation**  `g4.dec.decimal_notation`  · *Concrete Operational*
-- *Requires:* Generate and recognize equivalent fractions (Grade 4); Understand place value to 1000 (Grade 2)
+- *Requires:* Generate and recognize equivalent fractions (Grade 4); Understand place value to 1000 (Grade 2); Work with money (Grade 2)
 - *Used by:* Perform all four operations with decimals (Grade 5)
 - *Note:* Place value extended rightward. The progression frames decimals as fraction notation, not as a separate number type
 
@@ -1247,7 +1248,7 @@
 
 **Convert units within a single system**  `g4.meas.unit_conversion`  · *Concrete Operational*
 - *Requires:* Multiply multi-digit numbers (Grade 4); Measure length in standard units (Grade 2)
-- *Used by:* nothing downstream in framework (terminal skill)
+- *Used by:* Work with scale drawings (Grade 7)
 
 
 ### Grade 3
@@ -1290,7 +1291,7 @@
 
 **Compute perimeter**  `g3.area.perimeter`  · *Concrete Operational*
 - *Requires:* Measure length in standard units (Grade 2); Add and subtract within 1000 (Grade 2)
-- *Used by:* nothing downstream in framework (terminal skill)
+- *Used by:* Compute circumference of a circle (Grade 7)
 
 #### Geometry
 
@@ -1347,7 +1348,7 @@
 
 **Work with money**  `g2.meas.money`  · *Concrete Operational*
 - *Requires:* Add and subtract within 100 with regrouping (Grade 2); Understand place value to 1000 (Grade 2)
-- *Used by:* nothing downstream in framework (terminal skill)
+- *Used by:* Understand decimal notation as an extension of fraction notation (Grade 4)
 - *Note:* Money is base-ten place value with a decimal point the child cannot yet name - Claude inference that this is why it sits here
 
 
@@ -1524,7 +1525,7 @@
 
 ### Grade 12
 
-**Verify a trigonometric identity** — chain depth 26, 81 total prerequisite skills
+**Verify a trigonometric identity** — chain depth 26, 88 total prerequisite skills
 
 - Apply the Pythagorean identities — *Grade 11*
   - Define the trig functions on the unit circle — *Grade 11*
@@ -1572,6 +1573,7 @@
               - Compute and interpret a unit rate — *Grade 6*
                 - Perform all four operations with decimals — *Grade 5*
                   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                    - Work with money — *Grade 2*
                   - Multiply multi-digit numbers — *Grade 4*
                   - Divide multi-digit numbers by long division — *Grade 4*
                     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -1599,6 +1601,12 @@
     - Place an angle in standard position — *Grade 11*
       - Convert between degrees and radians — *Grade 11*
         - Compute circumference of a circle — *Grade 7*
+          - Compute perimeter — *Grade 3*
+            - Measure length in standard units — *Grade 2*
+              - Measure length with nonstandard and standard units — *Grade 1*
+                - Compare weight and length using nonstandard units — *Kindergarten*
+                  - Compare two objects directly by size — *Pre-K*
+            - Add and subtract within 1000 — *Grade 2*
 - Apply sum and difference identities — *Grade 11*
   - Multiply two polynomials by extending the distributive property — *Grade 9*
     - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
@@ -1608,7 +1616,7 @@
   - Factor a trinomial with leading coefficient 1 — *Grade 9*
     - Factor out the greatest common factor — *Grade 9*
 
-**Apply half-angle and power-reducing identities** — chain depth 27, 80 total prerequisite skills
+**Apply half-angle and power-reducing identities** — chain depth 27, 85 total prerequisite skills
 
 - Apply double-angle identities — *Grade 11*
   - Apply sum and difference identities — *Grade 11*
@@ -1657,6 +1665,7 @@
                 - Compute and interpret a unit rate — *Grade 6*
                   - Perform all four operations with decimals — *Grade 5*
                     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                      - Work with money — *Grade 2*
                     - Multiply multi-digit numbers — *Grade 4*
                     - Divide multi-digit numbers by long division — *Grade 4*
                       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -1684,14 +1693,18 @@
       - Place an angle in standard position — *Grade 11*
         - Convert between degrees and radians — *Grade 11*
           - Compute circumference of a circle — *Grade 7*
+            - Compute perimeter — *Grade 3*
+              - Measure length in standard units — *Grade 2*
+                - Measure length with nonstandard and standard units — *Grade 1*
+                  - Compare weight and length using nonstandard units — *Kindergarten*
+                    - Compare two objects directly by size — *Pre-K*
+              - Add and subtract within 1000 — *Grade 2*
     - Multiply two polynomials by extending the distributive property — *Grade 9*
       - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
         - Apply the product of powers rule — *Grade 9*
           - Apply integer exponent rules — *Grade 8*
-- Simplify a radical expression to exact simplified form — *Grade 11*
-  - Factor out the greatest common factor — *Grade 9*
 
-**Define inverse trig functions with restricted domains** — chain depth 27, 90 total prerequisite skills
+**Define inverse trig functions with restricted domains** — chain depth 27, 97 total prerequisite skills
 
 - Graph sine and cosine with amplitude, period, phase shift, and midline — *Grade 11*
   - Evaluate trig functions at special angles — *Grade 11*
@@ -1740,6 +1753,7 @@
                 - Compute and interpret a unit rate — *Grade 6*
                   - Perform all four operations with decimals — *Grade 5*
                     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                      - Work with money — *Grade 2*
                     - Multiply multi-digit numbers — *Grade 4*
                     - Divide multi-digit numbers by long division — *Grade 4*
                       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -1767,6 +1781,12 @@
       - Place an angle in standard position — *Grade 11*
         - Convert between degrees and radians — *Grade 11*
           - Compute circumference of a circle — *Grade 7*
+            - Compute perimeter — *Grade 3*
+              - Measure length in standard units — *Grade 2*
+                - Measure length with nonstandard and standard units — *Grade 1*
+                  - Compare weight and length using nonstandard units — *Kindergarten*
+                    - Compare two objects directly by size — *Pre-K*
+              - Add and subtract within 1000 — *Grade 2*
     - Apply 45-45-90 and 30-60-90 relationships — *Grade 10*
       - Apply isosceles triangle theorems — *Grade 10*
         - Apply the triangle angle sum — *Grade 10*
@@ -1784,7 +1804,7 @@
 - Identify domain and range from a graph — *Grade 9*
   - Determine whether a relation is a function — *Grade 9*
 
-**Solve a trig equation over all real numbers (general solution)** — chain depth 27, 86 total prerequisite skills
+**Solve a trig equation over all real numbers (general solution)** — chain depth 27, 93 total prerequisite skills
 
 - Solve a trig equation over a given interval — *Grade 11*
   - Use quadrant signs and reference angles — *Grade 11*
@@ -1833,6 +1853,7 @@
                 - Compute and interpret a unit rate — *Grade 6*
                   - Perform all four operations with decimals — *Grade 5*
                     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                      - Work with money — *Grade 2*
                     - Multiply multi-digit numbers — *Grade 4*
                     - Divide multi-digit numbers by long division — *Grade 4*
                       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -1860,6 +1881,12 @@
       - Place an angle in standard position — *Grade 11*
         - Convert between degrees and radians — *Grade 11*
           - Compute circumference of a circle — *Grade 7*
+            - Compute perimeter — *Grade 3*
+              - Measure length in standard units — *Grade 2*
+                - Measure length with nonstandard and standard units — *Grade 1*
+                  - Compare weight and length using nonstandard units — *Kindergarten*
+                    - Compare two objects directly by size — *Pre-K*
+              - Add and subtract within 1000 — *Grade 2*
   - Solve a quadratic by factoring and the zero product property — *Grade 9*
     - Factor a trinomial with leading coefficient not 1 — *Grade 9*
       - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -1873,7 +1900,7 @@
   - Apply the Pythagorean identities — *Grade 11*
 - Find coterminal angles — *Grade 11*
 
-**Model periodic phenomena with a sinusoid** — chain depth 27, 83 total prerequisite skills
+**Model periodic phenomena with a sinusoid** — chain depth 27, 90 total prerequisite skills
 
 - Graph sine and cosine with amplitude, period, phase shift, and midline — *Grade 11*
   - Evaluate trig functions at special angles — *Grade 11*
@@ -1922,6 +1949,7 @@
                 - Compute and interpret a unit rate — *Grade 6*
                   - Perform all four operations with decimals — *Grade 5*
                     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                      - Work with money — *Grade 2*
                     - Multiply multi-digit numbers — *Grade 4*
                     - Divide multi-digit numbers by long division — *Grade 4*
                       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -1949,6 +1977,12 @@
       - Place an angle in standard position — *Grade 11*
         - Convert between degrees and radians — *Grade 11*
           - Compute circumference of a circle — *Grade 7*
+            - Compute perimeter — *Grade 3*
+              - Measure length in standard units — *Grade 2*
+                - Measure length with nonstandard and standard units — *Grade 1*
+                  - Compare weight and length using nonstandard units — *Kindergarten*
+                    - Compare two objects directly by size — *Pre-K*
+              - Add and subtract within 1000 — *Grade 2*
     - Apply 45-45-90 and 30-60-90 relationships — *Grade 10*
       - Apply isosceles triangle theorems — *Grade 10*
         - Apply the triangle angle sum — *Grade 10*
@@ -1959,7 +1993,7 @@
         - Evaluate an algebraic expression — *Grade 6*
 - Interpret slope as a rate of change in context — *Grade 8*
 
-**Plot a point given (r, theta)** — chain depth 23, 46 total prerequisite skills
+**Plot a point given (r, theta)** — chain depth 23, 53 total prerequisite skills
 
 - Convert between degrees and radians — *Grade 11*
   - Compute circumference of a circle — *Grade 7*
@@ -1994,9 +2028,16 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
+    - Compute perimeter — *Grade 3*
+      - Measure length in standard units — *Grade 2*
+        - Measure length with nonstandard and standard units — *Grade 1*
+          - Compare weight and length using nonstandard units — *Kindergarten*
+            - Compare two objects directly by size — *Pre-K*
+      - Add and subtract within 1000 — *Grade 2*
   - Set up and solve a proportion — *Grade 7*
     - Identify the constant of proportionality — *Grade 7*
       - Compute and interpret a unit rate — *Grade 6*
@@ -2008,7 +2049,7 @@
   - Identify angle types — *Grade 4*
     - Categorize shapes by shared attributes — *Grade 3*
 
-**Convert between polar and rectangular coordinates** — chain depth 25, 78 total prerequisite skills
+**Convert between polar and rectangular coordinates** — chain depth 25, 85 total prerequisite skills
 
 - Plot a point given (r, theta) — *Grade 12*
   - Convert between degrees and radians — *Grade 11*
@@ -2044,9 +2085,16 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
+      - Compute perimeter — *Grade 3*
+        - Measure length in standard units — *Grade 2*
+          - Measure length with nonstandard and standard units — *Grade 1*
+            - Compare weight and length using nonstandard units — *Kindergarten*
+              - Compare two objects directly by size — *Pre-K*
+        - Add and subtract within 1000 — *Grade 2*
     - Set up and solve a proportion — *Grade 7*
       - Identify the constant of proportionality — *Grade 7*
         - Compute and interpret a unit rate — *Grade 6*
@@ -2089,7 +2137,7 @@
   - Approximate an irrational square root as a decimal — *Grade 8*
     - Recognize a number as irrational — *Grade 8*
 
-**Graph a polar equation** — chain depth 26, 77 total prerequisite skills
+**Graph a polar equation** — chain depth 26, 84 total prerequisite skills
 
 - Plot a point given (r, theta) — *Grade 12*
   - Convert between degrees and radians — *Grade 11*
@@ -2125,9 +2173,16 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
+      - Compute perimeter — *Grade 3*
+        - Measure length in standard units — *Grade 2*
+          - Measure length with nonstandard and standard units — *Grade 1*
+            - Compare weight and length using nonstandard units — *Kindergarten*
+              - Compare two objects directly by size — *Pre-K*
+        - Add and subtract within 1000 — *Grade 2*
     - Set up and solve a proportion — *Grade 7*
       - Identify the constant of proportionality — *Grade 7*
         - Compute and interpret a unit rate — *Grade 6*
@@ -2169,7 +2224,7 @@
     - Apply isosceles triangle theorems — *Grade 10*
       - Apply the triangle angle sum — *Grade 10*
 
-**Write the equation of a parabola from focus and directrix** — chain depth 25, 67 total prerequisite skills
+**Write the equation of a parabola from focus and directrix** — chain depth 25, 68 total prerequisite skills
 
 - Apply the distance formula — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*
@@ -2213,6 +2268,7 @@
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
         - Generate and recognize equivalent fractions — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2239,7 +2295,7 @@
         - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
       - Factor out the greatest common factor — *Grade 9*
 
-**Write the equation of an ellipse or hyperbola from foci and vertices** — chain depth 24, 67 total prerequisite skills
+**Write the equation of an ellipse or hyperbola from foci and vertices** — chain depth 24, 68 total prerequisite skills
 
 - Apply the distance formula — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*
@@ -2283,6 +2339,7 @@
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
         - Generate and recognize equivalent fractions — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2309,7 +2366,7 @@
       - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
     - Factor out the greatest common factor — *Grade 9*
 
-**Identify a conic from general form and convert to standard form** — chain depth 24, 59 total prerequisite skills
+**Identify a conic from general form and convert to standard form** — chain depth 24, 60 total prerequisite skills
 
 - Solve a quadratic by completing the square — *Grade 9*
   - Solve a quadratic by taking square roots — *Grade 9*
@@ -2353,6 +2410,7 @@
               - Understand area as an extension of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2371,7 +2429,7 @@
       - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
     - Factor out the greatest common factor — *Grade 9*
 
-**Estimate a limit from a table or graph** — chain depth 23, 55 total prerequisite skills
+**Estimate a limit from a table or graph** — chain depth 23, 56 total prerequisite skills
 
 - Evaluate a function at a value — *Grade 9*
   - Understand the formal concept of a function — *Grade 8*
@@ -2407,6 +2465,7 @@
           - Generate and recognize equivalent fractions — *Grade 4*
             - Understand a fraction as part of a whole — *Grade 3*
               - Partition shapes into halves and fourths — *Grade 1*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2429,7 +2488,7 @@
           - Add and subtract fractions with like denominators — *Grade 4*
     - Apply integer exponent rules — *Grade 8*
 
-**Evaluate a limit by direct substitution** — chain depth 29, 73 total prerequisite skills
+**Evaluate a limit by direct substitution** — chain depth 29, 74 total prerequisite skills
 
 - Evaluate a function at a value — *Grade 9*
   - Understand the formal concept of a function — *Grade 8*
@@ -2465,6 +2524,7 @@
           - Generate and recognize equivalent fractions — *Grade 4*
             - Understand a fraction as part of a whole — *Grade 3*
               - Partition shapes into halves and fourths — *Grade 1*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2549,7 +2609,7 @@
         - Multiply multi-digit numbers — *Grade 4*
     - Factor out the greatest common factor — *Grade 9*
 
-**Evaluate one-sided limits** — chain depth 27, 71 total prerequisite skills
+**Evaluate one-sided limits** — chain depth 27, 72 total prerequisite skills
 
 - Estimate a limit from a table or graph — *Grade 12*
   - Evaluate a function at a value — *Grade 9*
@@ -2586,6 +2646,7 @@
             - Generate and recognize equivalent fractions — *Grade 4*
               - Understand a fraction as part of a whole — *Grade 3*
                 - Partition shapes into halves and fourths — *Grade 1*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2623,7 +2684,7 @@
         - Solve multi-step equations — *Grade 7*
           - Solve a one-step equation — *Grade 6*
 
-**Evaluate limits at infinity / describe end behavior** — chain depth 27, 69 total prerequisite skills
+**Evaluate limits at infinity / describe end behavior** — chain depth 27, 70 total prerequisite skills
 
 - Determine end behavior from degree and leading coefficient — *Grade 11*
   - Classify a polynomial by degree and leading coefficient — *Grade 11*
@@ -2660,6 +2721,7 @@
             - Generate and recognize equivalent fractions — *Grade 4*
               - Understand a fraction as part of a whole — *Grade 3*
                 - Partition shapes into halves and fourths — *Grade 1*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2695,7 +2757,7 @@
         - Solve multi-step equations — *Grade 7*
           - Solve a one-step equation — *Grade 6*
 
-**Determine continuity at a point and classify discontinuities** — chain depth 28, 72 total prerequisite skills
+**Determine continuity at a point and classify discontinuities** — chain depth 28, 73 total prerequisite skills
 
 - Evaluate one-sided limits — *Grade 12*
   - Estimate a limit from a table or graph — *Grade 12*
@@ -2733,6 +2795,7 @@
               - Generate and recognize equivalent fractions — *Grade 4*
                 - Understand a fraction as part of a whole — *Grade 3*
                   - Partition shapes into halves and fourths — *Grade 1*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2770,7 +2833,7 @@
           - Solve multi-step equations — *Grade 7*
             - Solve a one-step equation — *Grade 6*
 
-**Distinguish average from instantaneous rate of change** — chain depth 24, 58 total prerequisite skills
+**Distinguish average from instantaneous rate of change** — chain depth 24, 59 total prerequisite skills
 
 - Compute slope from two points — *Grade 8*
   - Compute and interpret a unit rate — *Grade 6*
@@ -2805,6 +2868,7 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2831,7 +2895,7 @@
             - Add and subtract fractions with like denominators — *Grade 4*
       - Apply integer exponent rules — *Grade 8*
 
-**State the limit definition of the derivative** — chain depth 25, 67 total prerequisite skills
+**State the limit definition of the derivative** — chain depth 25, 68 total prerequisite skills
 
 - Distinguish average from instantaneous rate of change — *Grade 12*
   - Compute slope from two points — *Grade 8*
@@ -2867,6 +2931,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2901,7 +2966,7 @@
       - Factor out the greatest common factor — *Grade 9*
 - Interpret function notation in context — *Grade 9*
 
-**Compute a derivative from the limit definition** — chain depth 26, 68 total prerequisite skills
+**Compute a derivative from the limit definition** — chain depth 26, 69 total prerequisite skills
 
 - State the limit definition of the derivative — *Grade 12*
   - Distinguish average from instantaneous rate of change — *Grade 12*
@@ -2938,6 +3003,7 @@
               - Understand division as the inverse of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -2972,7 +3038,7 @@
         - Factor out the greatest common factor — *Grade 9*
   - Interpret function notation in context — *Grade 9*
 
-**Apply the power rule** — chain depth 27, 70 total prerequisite skills
+**Apply the power rule** — chain depth 27, 71 total prerequisite skills
 
 - Compute a derivative from the limit definition — *Grade 12*
   - State the limit definition of the derivative — *Grade 12*
@@ -3010,6 +3076,7 @@
                 - Understand division as the inverse of multiplication — *Grade 3*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3045,7 +3112,7 @@
     - Interpret function notation in context — *Grade 9*
 - Apply the power of a power rule — *Grade 9*
 
-**Apply the product and quotient rules** — chain depth 28, 72 total prerequisite skills
+**Apply the product and quotient rules** — chain depth 28, 73 total prerequisite skills
 
 - Apply the power rule — *Grade 12*
   - Compute a derivative from the limit definition — *Grade 12*
@@ -3084,6 +3151,7 @@
                   - Understand division as the inverse of multiplication — *Grade 3*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3120,7 +3188,7 @@
   - Apply the power of a power rule — *Grade 9*
 - Multiply and divide rational expressions — *Grade 11*
 
-**Apply the chain rule** — chain depth 28, 71 total prerequisite skills
+**Apply the chain rule** — chain depth 28, 72 total prerequisite skills
 
 - Apply the power rule — *Grade 12*
   - Compute a derivative from the limit definition — *Grade 12*
@@ -3159,6 +3227,7 @@
                   - Understand division as the inverse of multiplication — *Grade 3*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3194,7 +3263,7 @@
       - Interpret function notation in context — *Grade 9*
   - Apply the power of a power rule — *Grade 9*
 
-**Differentiate trig, exponential, and logarithmic functions** — chain depth 29, 107 total prerequisite skills
+**Differentiate trig, exponential, and logarithmic functions** — chain depth 29, 114 total prerequisite skills
 
 - Apply the chain rule — *Grade 12*
   - Apply the power rule — *Grade 12*
@@ -3234,6 +3303,7 @@
                     - Understand division as the inverse of multiplication — *Grade 3*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3294,6 +3364,12 @@
       - Place an angle in standard position — *Grade 11*
         - Convert between degrees and radians — *Grade 11*
           - Compute circumference of a circle — *Grade 7*
+            - Compute perimeter — *Grade 3*
+              - Measure length in standard units — *Grade 2*
+                - Measure length with nonstandard and standard units — *Grade 1*
+                  - Compare weight and length using nonstandard units — *Kindergarten*
+                    - Compare two objects directly by size — *Pre-K*
+              - Add and subtract within 1000 — *Grade 2*
     - Apply 45-45-90 and 30-60-90 relationships — *Grade 10*
       - Apply isosceles triangle theorems — *Grade 10*
         - Apply the triangle angle sum — *Grade 10*
@@ -3304,7 +3380,7 @@
     - Convert between exponential and logarithmic form — *Grade 11*
       - Evaluate an exponential function — *Grade 11*
 
-**Interpret a derivative as a rate in context** — chain depth 25, 59 total prerequisite skills
+**Interpret a derivative as a rate in context** — chain depth 25, 60 total prerequisite skills
 
 - Distinguish average from instantaneous rate of change — *Grade 12*
   - Compute slope from two points — *Grade 8*
@@ -3340,6 +3416,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3366,7 +3443,7 @@
               - Add and subtract fractions with like denominators — *Grade 4*
         - Apply integer exponent rules — *Grade 8*
 
-**Solve a related-rates problem** — chain depth 29, 73 total prerequisite skills
+**Solve a related-rates problem** — chain depth 29, 74 total prerequisite skills
 
 - Apply the chain rule — *Grade 12*
   - Apply the power rule — *Grade 12*
@@ -3406,6 +3483,7 @@
                     - Understand division as the inverse of multiplication — *Grade 3*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3442,7 +3520,7 @@
     - Apply the power of a power rule — *Grade 9*
 - Interpret a derivative as a rate in context — *Grade 12*
 
-**Solve an optimization problem** — chain depth 28, 99 total prerequisite skills
+**Solve an optimization problem** — chain depth 28, 100 total prerequisite skills
 
 - Apply the power rule — *Grade 12*
   - Compute a derivative from the limit definition — *Grade 12*
@@ -3481,6 +3559,7 @@
                   - Understand division as the inverse of multiplication — *Grade 3*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3544,7 +3623,7 @@
           - Determine congruence via transformations — *Grade 8*
             - Perform and describe rigid motions: translation, reflection, rotation — *Grade 8*
 
-**Sketch a curve using first and second derivatives** — chain depth 28, 87 total prerequisite skills
+**Sketch a curve using first and second derivatives** — chain depth 28, 88 total prerequisite skills
 
 - Apply the power rule — *Grade 12*
   - Compute a derivative from the limit definition — *Grade 12*
@@ -3583,6 +3662,7 @@
                   - Understand division as the inverse of multiplication — *Grade 3*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3634,7 +3714,7 @@
               - Evaluate the square root of a perfect square — *Grade 8*
             - Identify a quadratic in standard form — *Grade 9*
 
-**Find an antiderivative** — chain depth 28, 71 total prerequisite skills
+**Find an antiderivative** — chain depth 28, 72 total prerequisite skills
 
 - Apply the power rule — *Grade 12*
   - Compute a derivative from the limit definition — *Grade 12*
@@ -3673,6 +3753,7 @@
                   - Understand division as the inverse of multiplication — *Grade 3*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3708,7 +3789,7 @@
       - Interpret function notation in context — *Grade 9*
   - Apply the power of a power rule — *Grade 9*
 
-**Express a definite integral as a limit of Riemann sums** — chain depth 28, 77 total prerequisite skills
+**Express a definite integral as a limit of Riemann sums** — chain depth 28, 78 total prerequisite skills
 
 - Evaluate limits at infinity / describe end behavior — *Grade 12*
   - Determine end behavior from degree and leading coefficient — *Grade 11*
@@ -3746,6 +3827,7 @@
               - Generate and recognize equivalent fractions — *Grade 4*
                 - Understand a fraction as part of a whole — *Grade 3*
                   - Partition shapes into halves and fourths — *Grade 1*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3788,7 +3870,7 @@
     - Write an equation in slope-intercept form from a slope and a point — *Grade 9*
       - Solve a linear equation in one variable — *Grade 8*
 
-**Apply the Fundamental Theorem of Calculus** — chain depth 29, 89 total prerequisite skills
+**Apply the Fundamental Theorem of Calculus** — chain depth 29, 90 total prerequisite skills
 
 - Find an antiderivative — *Grade 12*
   - Apply the power rule — *Grade 12*
@@ -3828,6 +3910,7 @@
                     - Understand division as the inverse of multiplication — *Grade 3*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -3880,7 +3963,7 @@
       - Write an equation in slope-intercept form from a slope and a point — *Grade 9*
         - Solve a linear equation in one variable — *Grade 8*
 
-**Compute area between two curves** — chain depth 30, 94 total prerequisite skills
+**Compute area between two curves** — chain depth 30, 95 total prerequisite skills
 
 - Apply the Fundamental Theorem of Calculus — *Grade 12*
   - Find an antiderivative — *Grade 12*
@@ -3921,6 +4004,7 @@
                       - Understand division as the inverse of multiplication — *Grade 3*
                 - Perform all four operations with decimals — *Grade 5*
                   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                    - Work with money — *Grade 2*
                   - Multiply multi-digit numbers — *Grade 4*
                   - Divide multi-digit numbers by long division — *Grade 4*
                     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4021,7 +4105,7 @@
       - Locate a fraction on a number line — *Grade 3*
     - Plot a point on the coordinate plane — *Grade 5*
 
-**Compute and interpret mean and standard deviation** — chain depth 22, 53 total prerequisite skills
+**Compute and interpret mean and standard deviation** — chain depth 22, 54 total prerequisite skills
 
 - Describe statistical variability — *Grade 6*
   - Read and describe a distribution — *Grade 6*
@@ -4066,6 +4150,7 @@
     - Plot a point on the coordinate plane — *Grade 5*
 - Perform all four operations with decimals — *Grade 5*
   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+    - Work with money — *Grade 2*
 - Approximate an irrational square root as a decimal — *Grade 8*
   - Recognize a number as irrational — *Grade 8*
     - Operate on rational numbers including negatives — *Grade 7*
@@ -4077,7 +4162,7 @@
         - Add and subtract fractions with like denominators — *Grade 4*
     - Evaluate the square root of a perfect square — *Grade 8*
 
-**Compute z-scores and use the normal model** — chain depth 23, 60 total prerequisite skills
+**Compute z-scores and use the normal model** — chain depth 23, 61 total prerequisite skills
 
 - Compute and interpret mean and standard deviation — *Grade 12*
   - Describe statistical variability — *Grade 6*
@@ -4123,6 +4208,7 @@
       - Plot a point on the coordinate plane — *Grade 5*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
   - Approximate an irrational square root as a decimal — *Grade 8*
     - Recognize a number as irrational — *Grade 8*
       - Operate on rational numbers including negatives — *Grade 7*
@@ -4140,7 +4226,7 @@
     - Write an algebraic expression — *Grade 6*
   - Solve a one-step equation — *Grade 6*
 
-**Identify sampling methods and sources of bias** — chain depth 24, 52 total prerequisite skills
+**Identify sampling methods and sources of bias** — chain depth 24, 53 total prerequisite skills
 
 - Draw a representative sample — *Grade 7*
   - Read and describe a distribution — *Grade 6*
@@ -4188,6 +4274,7 @@
           - Understand ratio as a multiplicative comparison — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
         - Write an algebraic expression — *Grade 6*
       - Solve a one-step equation — *Grade 6*
 - Draw an inference from a sample — *Grade 7*
@@ -4195,7 +4282,7 @@
     - Work with negative numbers and integers — *Grade 6*
       - Plot a point on the coordinate plane — *Grade 5*
 
-**Describe a sampling distribution and apply the Central Limit Theorem** — chain depth 25, 54 total prerequisite skills
+**Describe a sampling distribution and apply the Central Limit Theorem** — chain depth 25, 55 total prerequisite skills
 
 - Describe a distribution by shape, center, and spread — *Grade 12*
   - Describe statistical variability — *Grade 6*
@@ -4248,11 +4335,12 @@
             - Understand ratio as a multiplicative comparison — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
           - Write an algebraic expression — *Grade 6*
         - Solve a one-step equation — *Grade 6*
   - Draw an inference from a sample — *Grade 7*
 
-**Construct and interpret a confidence interval** — chain depth 26, 69 total prerequisite skills
+**Construct and interpret a confidence interval** — chain depth 26, 70 total prerequisite skills
 
 - Describe a sampling distribution and apply the Central Limit Theorem — *Grade 12*
   - Describe a distribution by shape, center, and spread — *Grade 12*
@@ -4306,6 +4394,7 @@
               - Understand ratio as a multiplicative comparison — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
             - Write an algebraic expression — *Grade 6*
           - Solve a one-step equation — *Grade 6*
     - Draw an inference from a sample — *Grade 7*
@@ -4324,7 +4413,7 @@
 - Solve and graph inequalities — *Grade 7*
   - Solve multi-step equations — *Grade 7*
 
-**State hypotheses and interpret a p-value** — chain depth 26, 57 total prerequisite skills
+**State hypotheses and interpret a p-value** — chain depth 26, 58 total prerequisite skills
 
 - Describe a sampling distribution and apply the Central Limit Theorem — *Grade 12*
   - Describe a distribution by shape, center, and spread — *Grade 12*
@@ -4378,13 +4467,14 @@
               - Understand ratio as a multiplicative comparison — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
             - Write an algebraic expression — *Grade 6*
           - Solve a one-step equation — *Grade 6*
     - Draw an inference from a sample — *Grade 7*
 - State a conditional and identify hypothesis and conclusion — *Grade 10*
 - Construct a counterexample to disprove a claim — *Grade 10*
 
-**Carry out a t-test for a mean** — chain depth 27, 70 total prerequisite skills
+**Carry out a t-test for a mean** — chain depth 27, 71 total prerequisite skills
 
 - State hypotheses and interpret a p-value — *Grade 12*
   - Describe a sampling distribution and apply the Central Limit Theorem — *Grade 12*
@@ -4439,6 +4529,7 @@
                 - Understand ratio as a multiplicative comparison — *Grade 6*
                 - Perform all four operations with decimals — *Grade 5*
                   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                    - Work with money — *Grade 2*
               - Write an algebraic expression — *Grade 6*
             - Solve a one-step equation — *Grade 6*
       - Draw an inference from a sample — *Grade 7*
@@ -4457,7 +4548,7 @@
             - Add and subtract fractions with like denominators — *Grade 4*
         - Evaluate the square root of a perfect square — *Grade 8*
 
-**Compute and interpret a least-squares regression line** — chain depth 23, 54 total prerequisite skills
+**Compute and interpret a least-squares regression line** — chain depth 23, 55 total prerequisite skills
 
 - Compute slope from two points — *Grade 8*
   - Compute and interpret a unit rate — *Grade 6*
@@ -4492,6 +4583,7 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4514,7 +4606,7 @@
           - Add and subtract fractions with like denominators — *Grade 4*
 - Interpret slope as a rate of change in context — *Grade 8*
 
-**Interpret r and r-squared** — chain depth 24, 65 total prerequisite skills
+**Interpret r and r-squared** — chain depth 24, 66 total prerequisite skills
 
 - Compute and interpret a least-squares regression line — *Grade 12*
   - Compute slope from two points — *Grade 8*
@@ -4550,6 +4642,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4582,7 +4675,7 @@
     - Recognize a number as irrational — *Grade 8*
       - Evaluate the square root of a perfect square — *Grade 8*
 
-**Construct and read a residual plot** — chain depth 24, 58 total prerequisite skills
+**Construct and read a residual plot** — chain depth 24, 59 total prerequisite skills
 
 - Compute and interpret a least-squares regression line — *Grade 12*
   - Compute slope from two points — *Grade 8*
@@ -4618,6 +4711,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4643,7 +4737,7 @@
   - Compare numbers as greater, less, or equal — *Kindergarten*
     - Compare quantities as more, less, or same — *Pre-K*
 
-**Recognize the limits of extrapolation** — chain depth 24, 57 total prerequisite skills
+**Recognize the limits of extrapolation** — chain depth 24, 58 total prerequisite skills
 
 - Compute and interpret a least-squares regression line — *Grade 12*
   - Compute slope from two points — *Grade 8*
@@ -4679,6 +4773,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4706,7 +4801,7 @@
 
 ### Grade 11
 
-**Classify a polynomial by degree and leading coefficient** — chain depth 21, 48 total prerequisite skills
+**Classify a polynomial by degree and leading coefficient** — chain depth 21, 49 total prerequisite skills
 
 - Add and subtract polynomials by combining like terms — *Grade 9*
   - Evaluate an algebraic expression — *Grade 6*
@@ -4741,6 +4836,7 @@
         - Generate and recognize equivalent fractions — *Grade 4*
           - Understand a fraction as part of a whole — *Grade 3*
             - Partition shapes into halves and fourths — *Grade 1*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4757,7 +4853,7 @@
       - Add and subtract fractions with like denominators — *Grade 4*
 - Apply integer exponent rules — *Grade 8*
 
-**Determine end behavior from degree and leading coefficient** — chain depth 22, 49 total prerequisite skills
+**Determine end behavior from degree and leading coefficient** — chain depth 22, 50 total prerequisite skills
 
 - Classify a polynomial by degree and leading coefficient — *Grade 11*
   - Add and subtract polynomials by combining like terms — *Grade 9*
@@ -4793,6 +4889,7 @@
           - Generate and recognize equivalent fractions — *Grade 4*
             - Understand a fraction as part of a whole — *Grade 3*
               - Partition shapes into halves and fourths — *Grade 1*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4809,7 +4906,7 @@
         - Add and subtract fractions with like denominators — *Grade 4*
   - Apply integer exponent rules — *Grade 8*
 
-**Find zeros of a higher-degree polynomial by factoring** — chain depth 25, 57 total prerequisite skills
+**Find zeros of a higher-degree polynomial by factoring** — chain depth 25, 58 total prerequisite skills
 
 - Factor by grouping — *Grade 9*
   - Factor out the greatest common factor — *Grade 9*
@@ -4864,12 +4961,13 @@
               - Understand area as an extension of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
         - Add and subtract fractions with unlike denominators — *Grade 5*
           - Add and subtract fractions with like denominators — *Grade 4*
 
-**Divide polynomials by long division** — chain depth 22, 51 total prerequisite skills
+**Divide polynomials by long division** — chain depth 22, 52 total prerequisite skills
 
 - Divide multi-digit numbers by long division — *Grade 4*
   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -4915,6 +5013,7 @@
   - Evaluate an algebraic expression — *Grade 6*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
   - Operate on rational numbers including negatives — *Grade 7*
     - Divide a fraction by a fraction — *Grade 6*
       - Divide fractions by whole numbers and whole numbers by fractions — *Grade 5*
@@ -4923,7 +5022,7 @@
     - Add and subtract fractions with unlike denominators — *Grade 5*
       - Add and subtract fractions with like denominators — *Grade 4*
 
-**Divide by a linear factor using synthetic division** — chain depth 23, 52 total prerequisite skills
+**Divide by a linear factor using synthetic division** — chain depth 23, 53 total prerequisite skills
 
 - Divide polynomials by long division — *Grade 11*
   - Divide multi-digit numbers by long division — *Grade 4*
@@ -4970,6 +5069,7 @@
     - Evaluate an algebraic expression — *Grade 6*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
     - Operate on rational numbers including negatives — *Grade 7*
       - Divide a fraction by a fraction — *Grade 6*
         - Divide fractions by whole numbers and whole numbers by fractions — *Grade 5*
@@ -4978,7 +5078,7 @@
       - Add and subtract fractions with unlike denominators — *Grade 5*
         - Add and subtract fractions with like denominators — *Grade 4*
 
-**Apply the remainder and factor theorems** — chain depth 23, 57 total prerequisite skills
+**Apply the remainder and factor theorems** — chain depth 23, 58 total prerequisite skills
 
 - Divide polynomials by long division — *Grade 11*
   - Divide multi-digit numbers by long division — *Grade 4*
@@ -5025,6 +5125,7 @@
     - Evaluate an algebraic expression — *Grade 6*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
     - Operate on rational numbers including negatives — *Grade 7*
       - Divide a fraction by a fraction — *Grade 6*
         - Divide fractions by whole numbers and whole numbers by fractions — *Grade 5*
@@ -5038,7 +5139,7 @@
       - Compute and interpret a unit rate — *Grade 6*
         - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Determine multiplicity and its effect on the graph** — chain depth 26, 68 total prerequisite skills
+**Determine multiplicity and its effect on the graph** — chain depth 26, 69 total prerequisite skills
 
 - Find zeros of a higher-degree polynomial by factoring — *Grade 11*
   - Factor by grouping — *Grade 9*
@@ -5094,6 +5195,7 @@
                 - Understand area as an extension of multiplication — *Grade 3*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
           - Add and subtract fractions with unlike denominators — *Grade 5*
@@ -5109,7 +5211,7 @@
             - Evaluate an algebraic expression — *Grade 6*
           - Apply the power of a power rule — *Grade 9*
 
-**Sketch a polynomial graph from zeros and end behavior** — chain depth 27, 71 total prerequisite skills
+**Sketch a polynomial graph from zeros and end behavior** — chain depth 27, 72 total prerequisite skills
 
 - Determine end behavior from degree and leading coefficient — *Grade 11*
   - Classify a polynomial by degree and leading coefficient — *Grade 11*
@@ -5146,6 +5248,7 @@
             - Generate and recognize equivalent fractions — *Grade 4*
               - Understand a fraction as part of a whole — *Grade 3*
                 - Partition shapes into halves and fourths — *Grade 1*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5183,7 +5286,7 @@
           - Identify a quadratic in standard form — *Grade 9*
             - Apply the power of a power rule — *Grade 9*
 
-**Count roots using the Fundamental Theorem of Algebra** — chain depth 27, 70 total prerequisite skills
+**Count roots using the Fundamental Theorem of Algebra** — chain depth 27, 71 total prerequisite skills
 
 - Classify a polynomial by degree and leading coefficient — *Grade 11*
   - Add and subtract polynomials by combining like terms — *Grade 9*
@@ -5219,6 +5322,7 @@
           - Generate and recognize equivalent fractions — *Grade 4*
             - Understand a fraction as part of a whole — *Grade 3*
               - Partition shapes into halves and fourths — *Grade 1*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5393,7 +5497,7 @@
         - Multiply multi-digit numbers — *Grade 4*
     - Factor out the greatest common factor — *Grade 9*
 
-**Identify domain restrictions** — chain depth 25, 64 total prerequisite skills
+**Identify domain restrictions** — chain depth 25, 65 total prerequisite skills
 
 - Simplify a rational expression by factoring — *Grade 11*
   - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -5442,6 +5546,7 @@
       - Evaluate an algebraic expression — *Grade 6*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
       - Identify the constant of proportionality — *Grade 7*
@@ -5460,7 +5565,7 @@
         - Add and subtract fractions with unlike denominators — *Grade 5*
           - Add and subtract fractions with like denominators — *Grade 4*
 
-**Identify vertical and horizontal asymptotes and holes** — chain depth 26, 68 total prerequisite skills
+**Identify vertical and horizontal asymptotes and holes** — chain depth 26, 69 total prerequisite skills
 
 - Identify domain restrictions — *Grade 11*
   - Simplify a rational expression by factoring — *Grade 11*
@@ -5510,6 +5615,7 @@
         - Evaluate an algebraic expression — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
         - Identify the constant of proportionality — *Grade 7*
@@ -5531,7 +5637,7 @@
   - Classify a polynomial by degree and leading coefficient — *Grade 11*
     - Add and subtract polynomials by combining like terms — *Grade 9*
 
-**Solve a rational equation and check for extraneous solutions** — chain depth 26, 67 total prerequisite skills
+**Solve a rational equation and check for extraneous solutions** — chain depth 26, 68 total prerequisite skills
 
 - Add and subtract rational expressions using a common denominator — *Grade 11*
   - Add and subtract fractions with unlike denominators — *Grade 5*
@@ -5584,6 +5690,7 @@
         - Evaluate an algebraic expression — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
         - Identify the constant of proportionality — *Grade 7*
@@ -5601,7 +5708,7 @@
                 - Understand area as an extension of multiplication — *Grade 3*
 - Set up and solve a proportion — *Grade 7*
 
-**Simplify a radical expression to exact simplified form** — chain depth 22, 51 total prerequisite skills
+**Simplify a radical expression to exact simplified form** — chain depth 22, 52 total prerequisite skills
 
 - Recognize a number as irrational — *Grade 8*
   - Operate on rational numbers including negatives — *Grade 7*
@@ -5643,6 +5750,7 @@
           - Understand area as an extension of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5655,7 +5763,7 @@
     - Apply the product of powers rule — *Grade 9*
       - Apply integer exponent rules — *Grade 8*
 
-**Rationalize a denominator** — chain depth 23, 53 total prerequisite skills
+**Rationalize a denominator** — chain depth 23, 54 total prerequisite skills
 
 - Simplify a radical expression to exact simplified form — *Grade 11*
   - Recognize a number as irrational — *Grade 8*
@@ -5698,6 +5806,7 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5711,7 +5820,7 @@
         - Apply integer exponent rules — *Grade 8*
 - Multiply two polynomials by extending the distributive property — *Grade 9*
 
-**Convert between radical and rational-exponent form** — chain depth 23, 53 total prerequisite skills
+**Convert between radical and rational-exponent form** — chain depth 23, 54 total prerequisite skills
 
 - Simplify a radical expression to exact simplified form — *Grade 11*
   - Recognize a number as irrational — *Grade 8*
@@ -5754,6 +5863,7 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5767,7 +5877,7 @@
         - Apply integer exponent rules — *Grade 8*
 - Apply the power of a power rule — *Grade 9*
 
-**Solve a radical equation and check for extraneous solutions** — chain depth 23, 57 total prerequisite skills
+**Solve a radical equation and check for extraneous solutions** — chain depth 23, 58 total prerequisite skills
 
 - Simplify a radical expression to exact simplified form — *Grade 11*
   - Recognize a number as irrational — *Grade 8*
@@ -5810,6 +5920,7 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5827,7 +5938,7 @@
       - Evaluate an algebraic expression — *Grade 6*
     - Apply the power of a power rule — *Grade 9*
 
-**Evaluate an exponential function** — chain depth 22, 45 total prerequisite skills
+**Evaluate an exponential function** — chain depth 22, 46 total prerequisite skills
 
 - Apply integer exponent rules — *Grade 8*
   - Recall multiplication facts — *Grade 3*
@@ -5868,6 +5979,7 @@
       - Write an algebraic expression — *Grade 6*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5875,7 +5987,7 @@
       - Compute and interpret a unit rate — *Grade 6*
         - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Graph exponential growth and decay including the asymptote** — chain depth 23, 46 total prerequisite skills
+**Graph exponential growth and decay including the asymptote** — chain depth 23, 47 total prerequisite skills
 
 - Evaluate an exponential function — *Grade 11*
   - Apply integer exponent rules — *Grade 8*
@@ -5917,6 +6029,7 @@
         - Write an algebraic expression — *Grade 6*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5924,7 +6037,7 @@
         - Compute and interpret a unit rate — *Grade 6*
           - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Identify growth versus decay from the base** — chain depth 24, 47 total prerequisite skills
+**Identify growth versus decay from the base** — chain depth 24, 48 total prerequisite skills
 
 - Graph exponential growth and decay including the asymptote — *Grade 11*
   - Evaluate an exponential function — *Grade 11*
@@ -5967,6 +6080,7 @@
           - Write an algebraic expression — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -5974,7 +6088,7 @@
           - Compute and interpret a unit rate — *Grade 6*
             - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Convert between exponential and logarithmic form** — chain depth 23, 46 total prerequisite skills
+**Convert between exponential and logarithmic form** — chain depth 23, 47 total prerequisite skills
 
 - Understand division as the inverse of multiplication — *Grade 3*
   - Recall multiplication facts — *Grade 3*
@@ -6016,6 +6130,7 @@
         - Write an algebraic expression — *Grade 6*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6023,7 +6138,7 @@
         - Compute and interpret a unit rate — *Grade 6*
           - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Evaluate a logarithm** — chain depth 24, 47 total prerequisite skills
+**Evaluate a logarithm** — chain depth 24, 48 total prerequisite skills
 
 - Convert between exponential and logarithmic form — *Grade 11*
   - Understand division as the inverse of multiplication — *Grade 3*
@@ -6066,6 +6181,7 @@
           - Write an algebraic expression — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6073,7 +6189,7 @@
           - Compute and interpret a unit rate — *Grade 6*
             - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Apply product, quotient, and power properties of logarithms** — chain depth 25, 48 total prerequisite skills
+**Apply product, quotient, and power properties of logarithms** — chain depth 25, 49 total prerequisite skills
 
 - Evaluate a logarithm — *Grade 11*
   - Convert between exponential and logarithmic form — *Grade 11*
@@ -6117,6 +6233,7 @@
             - Write an algebraic expression — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6124,7 +6241,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Solve an exponential equation using logarithms** — chain depth 26, 59 total prerequisite skills
+**Solve an exponential equation using logarithms** — chain depth 26, 60 total prerequisite skills
 
 - Apply product, quotient, and power properties of logarithms — *Grade 11*
   - Evaluate a logarithm — *Grade 11*
@@ -6169,6 +6286,7 @@
               - Write an algebraic expression — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6186,7 +6304,7 @@
       - Add and subtract fractions with unlike denominators — *Grade 5*
         - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve a logarithmic equation and check the domain** — chain depth 26, 49 total prerequisite skills
+**Solve a logarithmic equation and check the domain** — chain depth 26, 50 total prerequisite skills
 
 - Apply product, quotient, and power properties of logarithms — *Grade 11*
   - Evaluate a logarithm — *Grade 11*
@@ -6231,6 +6349,7 @@
               - Write an algebraic expression — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6238,7 +6357,7 @@
               - Compute and interpret a unit rate — *Grade 6*
                 - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Graph a logarithm as the inverse of an exponential** — chain depth 24, 48 total prerequisite skills
+**Graph a logarithm as the inverse of an exponential** — chain depth 24, 49 total prerequisite skills
 
 - Convert between exponential and logarithmic form — *Grade 11*
   - Understand division as the inverse of multiplication — *Grade 3*
@@ -6281,6 +6400,7 @@
           - Write an algebraic expression — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6289,7 +6409,7 @@
             - Understand ratio as a multiplicative comparison — *Grade 6*
 - Graph exponential growth and decay including the asymptote — *Grade 11*
 
-**Model compound interest and half-life** — chain depth 27, 62 total prerequisite skills
+**Model compound interest and half-life** — chain depth 27, 63 total prerequisite skills
 
 - Solve an exponential equation using logarithms — *Grade 11*
   - Apply product, quotient, and power properties of logarithms — *Grade 11*
@@ -6335,6 +6455,7 @@
                 - Write an algebraic expression — *Grade 6*
                 - Perform all four operations with decimals — *Grade 5*
                   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                    - Work with money — *Grade 2*
                   - Multiply multi-digit numbers — *Grade 4*
                   - Divide multi-digit numbers by long division — *Grade 4*
                     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6382,7 +6503,7 @@
           - Name basic shapes: circle, square, triangle — *Pre-K*
         - Use positional language: up/down, in/out, over/under — *Pre-K*
 
-**Write an explicit formula for an arithmetic sequence** — chain depth 23, 55 total prerequisite skills
+**Write an explicit formula for an arithmetic sequence** — chain depth 23, 56 total prerequisite skills
 
 - Identify a sequence as arithmetic, geometric, or neither — *Grade 11*
   - Recognize and extend a simple repeating pattern — *Pre-K*
@@ -6419,6 +6540,7 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6440,7 +6562,7 @@
         - Add and subtract fractions with unlike denominators — *Grade 5*
           - Add and subtract fractions with like denominators — *Grade 4*
 
-**Write a recursive formula** — chain depth 23, 49 total prerequisite skills
+**Write a recursive formula** — chain depth 23, 50 total prerequisite skills
 
 - Identify a sequence as arithmetic, geometric, or neither — *Grade 11*
   - Recognize and extend a simple repeating pattern — *Pre-K*
@@ -6479,6 +6601,7 @@
             - Generate and recognize equivalent fractions — *Grade 4*
               - Understand a fraction as part of a whole — *Grade 3*
                 - Partition shapes into halves and fourths — *Grade 1*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6492,7 +6615,7 @@
       - Work with negative numbers and integers — *Grade 6*
         - Compare fractions — *Grade 4*
 
-**Write an explicit formula for a geometric sequence** — chain depth 23, 48 total prerequisite skills
+**Write an explicit formula for a geometric sequence** — chain depth 23, 49 total prerequisite skills
 
 - Identify a sequence as arithmetic, geometric, or neither — *Grade 11*
   - Recognize and extend a simple repeating pattern — *Pre-K*
@@ -6536,6 +6659,7 @@
         - Write an algebraic expression — *Grade 6*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6543,7 +6667,7 @@
         - Compute and interpret a unit rate — *Grade 6*
           - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Find the nth term of a sequence** — chain depth 24, 62 total prerequisite skills
+**Find the nth term of a sequence** — chain depth 24, 63 total prerequisite skills
 
 - Write an explicit formula for an arithmetic sequence — *Grade 11*
   - Identify a sequence as arithmetic, geometric, or neither — *Grade 11*
@@ -6581,6 +6705,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6608,7 +6733,7 @@
       - Understand the formal concept of a function — *Grade 8*
         - Evaluate an algebraic expression — *Grade 6*
 
-**Sum a finite arithmetic series** — chain depth 24, 56 total prerequisite skills
+**Sum a finite arithmetic series** — chain depth 24, 57 total prerequisite skills
 
 - Write an explicit formula for an arithmetic sequence — *Grade 11*
   - Identify a sequence as arithmetic, geometric, or neither — *Grade 11*
@@ -6646,6 +6771,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6667,7 +6793,7 @@
           - Add and subtract fractions with unlike denominators — *Grade 5*
             - Add and subtract fractions with like denominators — *Grade 4*
 
-**Sum a finite geometric series** — chain depth 24, 52 total prerequisite skills
+**Sum a finite geometric series** — chain depth 24, 53 total prerequisite skills
 
 - Write an explicit formula for a geometric sequence — *Grade 11*
   - Identify a sequence as arithmetic, geometric, or neither — *Grade 11*
@@ -6712,6 +6838,7 @@
           - Write an algebraic expression — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6722,7 +6849,7 @@
   - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
     - Apply the product of powers rule — *Grade 9*
 
-**Evaluate an infinite geometric series when the ratio is less than one** — chain depth 25, 53 total prerequisite skills
+**Evaluate an infinite geometric series when the ratio is less than one** — chain depth 25, 54 total prerequisite skills
 
 - Sum a finite geometric series — *Grade 11*
   - Write an explicit formula for a geometric sequence — *Grade 11*
@@ -6768,6 +6895,7 @@
             - Write an algebraic expression — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6778,7 +6906,7 @@
     - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
       - Apply the product of powers rule — *Grade 9*
 
-**Read and write sigma notation** — chain depth 25, 63 total prerequisite skills
+**Read and write sigma notation** — chain depth 25, 64 total prerequisite skills
 
 - Find the nth term of a sequence — *Grade 11*
   - Write an explicit formula for an arithmetic sequence — *Grade 11*
@@ -6817,6 +6945,7 @@
               - Understand division as the inverse of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -6844,7 +6973,7 @@
         - Understand the formal concept of a function — *Grade 8*
           - Evaluate an algebraic expression — *Grade 6*
 
-**Convert between degrees and radians** — chain depth 21, 40 total prerequisite skills
+**Convert between degrees and radians** — chain depth 21, 47 total prerequisite skills
 
 - Compute circumference of a circle — *Grade 7*
   - Understand ratio as a multiplicative comparison — *Grade 6*
@@ -6878,16 +7007,23 @@
         - Understand division as the inverse of multiplication — *Grade 3*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
+  - Compute perimeter — *Grade 3*
+    - Measure length in standard units — *Grade 2*
+      - Measure length with nonstandard and standard units — *Grade 1*
+        - Compare weight and length using nonstandard units — *Kindergarten*
+          - Compare two objects directly by size — *Pre-K*
+    - Add and subtract within 1000 — *Grade 2*
 - Set up and solve a proportion — *Grade 7*
   - Identify the constant of proportionality — *Grade 7*
     - Compute and interpret a unit rate — *Grade 6*
     - Write an algebraic expression — *Grade 6*
   - Solve a one-step equation — *Grade 6*
 
-**Place an angle in standard position** — chain depth 22, 45 total prerequisite skills
+**Place an angle in standard position** — chain depth 22, 52 total prerequisite skills
 
 - Convert between degrees and radians — *Grade 11*
   - Compute circumference of a circle — *Grade 7*
@@ -6922,9 +7058,16 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
+    - Compute perimeter — *Grade 3*
+      - Measure length in standard units — *Grade 2*
+        - Measure length with nonstandard and standard units — *Grade 1*
+          - Compare weight and length using nonstandard units — *Kindergarten*
+            - Compare two objects directly by size — *Pre-K*
+      - Add and subtract within 1000 — *Grade 2*
   - Set up and solve a proportion — *Grade 7*
     - Identify the constant of proportionality — *Grade 7*
       - Compute and interpret a unit rate — *Grade 6*
@@ -6935,7 +7078,7 @@
 - Identify angle types — *Grade 4*
   - Categorize shapes by shared attributes — *Grade 3*
 
-**Find coterminal angles** — chain depth 23, 46 total prerequisite skills
+**Find coterminal angles** — chain depth 23, 53 total prerequisite skills
 
 - Place an angle in standard position — *Grade 11*
   - Convert between degrees and radians — *Grade 11*
@@ -6971,9 +7114,16 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
+      - Compute perimeter — *Grade 3*
+        - Measure length in standard units — *Grade 2*
+          - Measure length with nonstandard and standard units — *Grade 1*
+            - Compare weight and length using nonstandard units — *Kindergarten*
+              - Compare two objects directly by size — *Pre-K*
+        - Add and subtract within 1000 — *Grade 2*
     - Set up and solve a proportion — *Grade 7*
       - Identify the constant of proportionality — *Grade 7*
         - Compute and interpret a unit rate — *Grade 6*
@@ -6984,7 +7134,7 @@
   - Identify angle types — *Grade 4*
     - Categorize shapes by shared attributes — *Grade 3*
 
-**Define the trig functions on the unit circle** — chain depth 24, 71 total prerequisite skills
+**Define the trig functions on the unit circle** — chain depth 24, 78 total prerequisite skills
 
 - Define sine, cosine, and tangent as side ratios — *Grade 10*
   - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
@@ -7030,6 +7180,7 @@
           - Compute and interpret a unit rate — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7057,8 +7208,14 @@
 - Place an angle in standard position — *Grade 11*
   - Convert between degrees and radians — *Grade 11*
     - Compute circumference of a circle — *Grade 7*
+      - Compute perimeter — *Grade 3*
+        - Measure length in standard units — *Grade 2*
+          - Measure length with nonstandard and standard units — *Grade 1*
+            - Compare weight and length using nonstandard units — *Kindergarten*
+              - Compare two objects directly by size — *Pre-K*
+        - Add and subtract within 1000 — *Grade 2*
 
-**Evaluate trig functions at special angles** — chain depth 25, 75 total prerequisite skills
+**Evaluate trig functions at special angles** — chain depth 25, 82 total prerequisite skills
 
 - Define the trig functions on the unit circle — *Grade 11*
   - Define sine, cosine, and tangent as side ratios — *Grade 10*
@@ -7105,6 +7262,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7132,11 +7290,17 @@
   - Place an angle in standard position — *Grade 11*
     - Convert between degrees and radians — *Grade 11*
       - Compute circumference of a circle — *Grade 7*
+        - Compute perimeter — *Grade 3*
+          - Measure length in standard units — *Grade 2*
+            - Measure length with nonstandard and standard units — *Grade 1*
+              - Compare weight and length using nonstandard units — *Kindergarten*
+                - Compare two objects directly by size — *Pre-K*
+          - Add and subtract within 1000 — *Grade 2*
 - Apply 45-45-90 and 30-60-90 relationships — *Grade 10*
   - Apply isosceles triangle theorems — *Grade 10*
     - Apply the triangle angle sum — *Grade 10*
 
-**Use quadrant signs and reference angles** — chain depth 25, 72 total prerequisite skills
+**Use quadrant signs and reference angles** — chain depth 25, 79 total prerequisite skills
 
 - Define the trig functions on the unit circle — *Grade 11*
   - Define sine, cosine, and tangent as side ratios — *Grade 10*
@@ -7183,6 +7347,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7210,8 +7375,14 @@
   - Place an angle in standard position — *Grade 11*
     - Convert between degrees and radians — *Grade 11*
       - Compute circumference of a circle — *Grade 7*
+        - Compute perimeter — *Grade 3*
+          - Measure length in standard units — *Grade 2*
+            - Measure length with nonstandard and standard units — *Grade 1*
+              - Compare weight and length using nonstandard units — *Kindergarten*
+                - Compare two objects directly by size — *Pre-K*
+          - Add and subtract within 1000 — *Grade 2*
 
-**Graph sine and cosine with amplitude, period, phase shift, and midline** — chain depth 26, 81 total prerequisite skills
+**Graph sine and cosine with amplitude, period, phase shift, and midline** — chain depth 26, 88 total prerequisite skills
 
 - Evaluate trig functions at special angles — *Grade 11*
   - Define the trig functions on the unit circle — *Grade 11*
@@ -7259,6 +7430,7 @@
               - Compute and interpret a unit rate — *Grade 6*
                 - Perform all four operations with decimals — *Grade 5*
                   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                    - Work with money — *Grade 2*
                   - Multiply multi-digit numbers — *Grade 4*
                   - Divide multi-digit numbers by long division — *Grade 4*
                     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7286,6 +7458,12 @@
     - Place an angle in standard position — *Grade 11*
       - Convert between degrees and radians — *Grade 11*
         - Compute circumference of a circle — *Grade 7*
+          - Compute perimeter — *Grade 3*
+            - Measure length in standard units — *Grade 2*
+              - Measure length with nonstandard and standard units — *Grade 1*
+                - Compare weight and length using nonstandard units — *Kindergarten*
+                  - Compare two objects directly by size — *Pre-K*
+            - Add and subtract within 1000 — *Grade 2*
   - Apply 45-45-90 and 30-60-90 relationships — *Grade 10*
     - Apply isosceles triangle theorems — *Grade 10*
       - Apply the triangle angle sum — *Grade 10*
@@ -7295,7 +7473,7 @@
     - Understand the formal concept of a function — *Grade 8*
       - Evaluate an algebraic expression — *Grade 6*
 
-**Graph the tangent function** — chain depth 27, 100 total prerequisite skills
+**Graph the tangent function** — chain depth 27, 107 total prerequisite skills
 
 - Graph sine and cosine with amplitude, period, phase shift, and midline — *Grade 11*
   - Evaluate trig functions at special angles — *Grade 11*
@@ -7344,6 +7522,7 @@
                 - Compute and interpret a unit rate — *Grade 6*
                   - Perform all four operations with decimals — *Grade 5*
                     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                      - Work with money — *Grade 2*
                     - Multiply multi-digit numbers — *Grade 4*
                     - Divide multi-digit numbers by long division — *Grade 4*
                       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7371,6 +7550,12 @@
       - Place an angle in standard position — *Grade 11*
         - Convert between degrees and radians — *Grade 11*
           - Compute circumference of a circle — *Grade 7*
+            - Compute perimeter — *Grade 3*
+              - Measure length in standard units — *Grade 2*
+                - Measure length with nonstandard and standard units — *Grade 1*
+                  - Compare weight and length using nonstandard units — *Kindergarten*
+                    - Compare two objects directly by size — *Pre-K*
+              - Add and subtract within 1000 — *Grade 2*
     - Apply 45-45-90 and 30-60-90 relationships — *Grade 10*
       - Apply isosceles triangle theorems — *Grade 10*
         - Apply the triangle angle sum — *Grade 10*
@@ -7398,7 +7583,7 @@
     - Classify a polynomial by degree and leading coefficient — *Grade 11*
       - Add and subtract polynomials by combining like terms — *Grade 9*
 
-**Apply the Pythagorean identities** — chain depth 25, 72 total prerequisite skills
+**Apply the Pythagorean identities** — chain depth 25, 79 total prerequisite skills
 
 - Define the trig functions on the unit circle — *Grade 11*
   - Define sine, cosine, and tangent as side ratios — *Grade 10*
@@ -7445,6 +7630,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7472,8 +7658,14 @@
   - Place an angle in standard position — *Grade 11*
     - Convert between degrees and radians — *Grade 11*
       - Compute circumference of a circle — *Grade 7*
+        - Compute perimeter — *Grade 3*
+          - Measure length in standard units — *Grade 2*
+            - Measure length with nonstandard and standard units — *Grade 1*
+              - Compare weight and length using nonstandard units — *Kindergarten*
+                - Compare two objects directly by size — *Pre-K*
+          - Add and subtract within 1000 — *Grade 2*
 
-**Apply sum and difference identities** — chain depth 25, 76 total prerequisite skills
+**Apply sum and difference identities** — chain depth 25, 83 total prerequisite skills
 
 - Define the trig functions on the unit circle — *Grade 11*
   - Define sine, cosine, and tangent as side ratios — *Grade 10*
@@ -7520,6 +7712,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7547,12 +7740,18 @@
   - Place an angle in standard position — *Grade 11*
     - Convert between degrees and radians — *Grade 11*
       - Compute circumference of a circle — *Grade 7*
+        - Compute perimeter — *Grade 3*
+          - Measure length in standard units — *Grade 2*
+            - Measure length with nonstandard and standard units — *Grade 1*
+              - Compare weight and length using nonstandard units — *Kindergarten*
+                - Compare two objects directly by size — *Pre-K*
+          - Add and subtract within 1000 — *Grade 2*
 - Multiply two polynomials by extending the distributive property — *Grade 9*
   - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
     - Apply the product of powers rule — *Grade 9*
       - Apply integer exponent rules — *Grade 8*
 
-**Apply double-angle identities** — chain depth 26, 77 total prerequisite skills
+**Apply double-angle identities** — chain depth 26, 84 total prerequisite skills
 
 - Apply sum and difference identities — *Grade 11*
   - Define the trig functions on the unit circle — *Grade 11*
@@ -7600,6 +7799,7 @@
               - Compute and interpret a unit rate — *Grade 6*
                 - Perform all four operations with decimals — *Grade 5*
                   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                    - Work with money — *Grade 2*
                   - Multiply multi-digit numbers — *Grade 4*
                   - Divide multi-digit numbers by long division — *Grade 4*
                     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7627,12 +7827,18 @@
     - Place an angle in standard position — *Grade 11*
       - Convert between degrees and radians — *Grade 11*
         - Compute circumference of a circle — *Grade 7*
+          - Compute perimeter — *Grade 3*
+            - Measure length in standard units — *Grade 2*
+              - Measure length with nonstandard and standard units — *Grade 1*
+                - Compare weight and length using nonstandard units — *Kindergarten*
+                  - Compare two objects directly by size — *Pre-K*
+            - Add and subtract within 1000 — *Grade 2*
   - Multiply two polynomials by extending the distributive property — *Grade 9*
     - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
       - Apply the product of powers rule — *Grade 9*
         - Apply integer exponent rules — *Grade 8*
 
-**Solve a trig equation over a given interval** — chain depth 26, 84 total prerequisite skills
+**Solve a trig equation over a given interval** — chain depth 26, 91 total prerequisite skills
 
 - Use quadrant signs and reference angles — *Grade 11*
   - Define the trig functions on the unit circle — *Grade 11*
@@ -7680,6 +7886,7 @@
               - Compute and interpret a unit rate — *Grade 6*
                 - Perform all four operations with decimals — *Grade 5*
                   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                    - Work with money — *Grade 2*
                   - Multiply multi-digit numbers — *Grade 4*
                   - Divide multi-digit numbers by long division — *Grade 4*
                     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7707,6 +7914,12 @@
     - Place an angle in standard position — *Grade 11*
       - Convert between degrees and radians — *Grade 11*
         - Compute circumference of a circle — *Grade 7*
+          - Compute perimeter — *Grade 3*
+            - Measure length in standard units — *Grade 2*
+              - Measure length with nonstandard and standard units — *Grade 1*
+                - Compare weight and length using nonstandard units — *Kindergarten*
+                  - Compare two objects directly by size — *Pre-K*
+            - Add and subtract within 1000 — *Grade 2*
 - Solve a quadratic by factoring and the zero product property — *Grade 9*
   - Factor a trinomial with leading coefficient not 1 — *Grade 9*
     - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -7719,7 +7932,7 @@
     - Solve multi-step equations — *Grade 7*
 - Apply the Pythagorean identities — *Grade 11*
 
-**Apply the Law of Sines** — chain depth 24, 55 total prerequisite skills
+**Apply the Law of Sines** — chain depth 24, 56 total prerequisite skills
 
 - Define sine, cosine, and tangent as side ratios — *Grade 10*
   - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
@@ -7765,6 +7978,7 @@
           - Compute and interpret a unit rate — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -7777,7 +7991,7 @@
 - Apply the triangle angle sum — *Grade 10*
   - Apply angle relationships — *Grade 7*
 
-**Apply the Law of Cosines** — chain depth 25, 70 total prerequisite skills
+**Apply the Law of Cosines** — chain depth 25, 71 total prerequisite skills
 
 - Apply the Law of Sines — *Grade 11*
   - Define sine, cosine, and tangent as side ratios — *Grade 10*
@@ -7824,6 +8038,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -8260,7 +8475,7 @@
 - Write a two-column proof — *Grade 10*
   - Apply the law of syllogism — *Grade 10*
 
-**Apply AA, SSS, and SAS similarity criteria** — chain depth 22, 51 total prerequisite skills
+**Apply AA, SSS, and SAS similarity criteria** — chain depth 22, 52 total prerequisite skills
 
 - Determine similarity via transformations — *Grade 8*
   - Perform and describe a dilation and its scale factor — *Grade 8*
@@ -8304,6 +8519,7 @@
       - Compute and interpret a unit rate — *Grade 6*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -8314,7 +8530,7 @@
     - Apply the law of detachment — *Grade 10*
       - State a conditional and identify hypothesis and conclusion — *Grade 10*
 
-**Set up and solve a proportion from similar figures** — chain depth 23, 52 total prerequisite skills
+**Set up and solve a proportion from similar figures** — chain depth 23, 53 total prerequisite skills
 
 - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
   - Determine similarity via transformations — *Grade 8*
@@ -8359,6 +8575,7 @@
         - Compute and interpret a unit rate — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -8369,7 +8586,7 @@
       - Apply the law of detachment — *Grade 10*
         - State a conditional and identify hypothesis and conclusion — *Grade 10*
 
-**Apply scale factor to length, area, and volume ratios** — chain depth 24, 58 total prerequisite skills
+**Apply scale factor to length, area, and volume ratios** — chain depth 24, 64 total prerequisite skills
 
 - Set up and solve a proportion from similar figures — *Grade 10*
   - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
@@ -8415,6 +8632,7 @@
           - Compute and interpret a unit rate — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -8428,6 +8646,11 @@
   - Compute area of composite figures — *Grade 6*
     - Understand area as an extension of multiplication — *Grade 3*
     - Classify shapes by angle and side properties — *Grade 4*
+  - Convert units within a single system — *Grade 4*
+    - Measure length in standard units — *Grade 2*
+      - Measure length with nonstandard and standard units — *Grade 1*
+        - Compare weight and length using nonstandard units — *Kindergarten*
+          - Compare two objects directly by size — *Pre-K*
 - Understand volume as multiplication across three dimensions — *Grade 5*
 
 **Apply the triangle angle sum** — chain depth 18, 33 total prerequisite skills
@@ -8503,7 +8726,7 @@
     - Apply the law of detachment — *Grade 10*
       - State a conditional and identify hypothesis and conclusion — *Grade 10*
 
-**Apply the triangle inequality** — chain depth 22, 50 total prerequisite skills
+**Apply the triangle inequality** — chain depth 22, 51 total prerequisite skills
 
 - Solve and graph inequalities — *Grade 7*
   - Solve multi-step equations — *Grade 7*
@@ -8548,6 +8771,7 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -8600,7 +8824,7 @@
   - Apply angle relationships — *Grade 7*
     - Solve a one-step equation — *Grade 6*
 
-**Apply the midsegment theorem** — chain depth 23, 53 total prerequisite skills
+**Apply the midsegment theorem** — chain depth 23, 54 total prerequisite skills
 
 - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
   - Determine similarity via transformations — *Grade 8*
@@ -8645,6 +8869,7 @@
         - Compute and interpret a unit rate — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -8656,7 +8881,7 @@
         - State a conditional and identify hypothesis and conclusion — *Grade 10*
 - Apply the midpoint formula — *Grade 10*
 
-**Identify centroid, incenter, circumcenter, and orthocenter** — chain depth 24, 54 total prerequisite skills
+**Identify centroid, incenter, circumcenter, and orthocenter** — chain depth 24, 55 total prerequisite skills
 
 - Apply the midsegment theorem — *Grade 10*
   - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
@@ -8702,6 +8927,7 @@
           - Compute and interpret a unit rate — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -8796,7 +9022,7 @@
       - Solve a one-step equation — *Grade 6*
 - Classify shapes by angle and side properties — *Grade 4*
 
-**Apply central and inscribed angle theorems** — chain depth 19, 44 total prerequisite skills
+**Apply central and inscribed angle theorems** — chain depth 19, 51 total prerequisite skills
 
 - Compute circumference of a circle — *Grade 7*
   - Understand ratio as a multiplicative comparison — *Grade 6*
@@ -8830,9 +9056,16 @@
         - Understand division as the inverse of multiplication — *Grade 3*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
+  - Compute perimeter — *Grade 3*
+    - Measure length in standard units — *Grade 2*
+      - Measure length with nonstandard and standard units — *Grade 1*
+        - Compare weight and length using nonstandard units — *Kindergarten*
+          - Compare two objects directly by size — *Pre-K*
+    - Add and subtract within 1000 — *Grade 2*
 - Apply the triangle angle sum — *Grade 10*
   - Apply angle relationships — *Grade 7*
     - Identify angle types — *Grade 4*
@@ -8843,7 +9076,7 @@
     - Apply the law of detachment — *Grade 10*
       - State a conditional and identify hypothesis and conclusion — *Grade 10*
 
-**Apply chord, tangent, and secant relationships** — chain depth 24, 57 total prerequisite skills
+**Apply chord, tangent, and secant relationships** — chain depth 24, 64 total prerequisite skills
 
 - Apply central and inscribed angle theorems — *Grade 10*
   - Compute circumference of a circle — *Grade 7*
@@ -8878,9 +9111,16 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
+    - Compute perimeter — *Grade 3*
+      - Measure length in standard units — *Grade 2*
+        - Measure length with nonstandard and standard units — *Grade 1*
+          - Compare weight and length using nonstandard units — *Kindergarten*
+            - Compare two objects directly by size — *Pre-K*
+      - Add and subtract within 1000 — *Grade 2*
   - Apply the triangle angle sum — *Grade 10*
     - Apply angle relationships — *Grade 7*
       - Identify angle types — *Grade 4*
@@ -8903,7 +9143,7 @@
           - Compute and interpret a unit rate — *Grade 6*
     - Apply SSS, SAS, ASA, AAS, and HL — *Grade 10*
 
-**Compute arc length and sector area** — chain depth 21, 42 total prerequisite skills
+**Compute arc length and sector area** — chain depth 21, 49 total prerequisite skills
 
 - Compute area of a circle — *Grade 7*
   - Compute circumference of a circle — *Grade 7*
@@ -8938,9 +9178,16 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
+    - Compute perimeter — *Grade 3*
+      - Measure length in standard units — *Grade 2*
+        - Measure length with nonstandard and standard units — *Grade 1*
+          - Compare weight and length using nonstandard units — *Kindergarten*
+            - Compare two objects directly by size — *Pre-K*
+      - Add and subtract within 1000 — *Grade 2*
   - Understand area as an extension of multiplication — *Grade 3*
 - Set up and solve a proportion — *Grade 7*
   - Identify the constant of proportionality — *Grade 7*
@@ -8948,7 +9195,7 @@
     - Write an algebraic expression — *Grade 6*
   - Solve a one-step equation — *Grade 6*
 
-**Apply the Pythagorean theorem to find a missing side** — chain depth 22, 53 total prerequisite skills
+**Apply the Pythagorean theorem to find a missing side** — chain depth 22, 54 total prerequisite skills
 
 - Apply the Pythagorean theorem — *Grade 8*
   - Evaluate the square root of a perfect square — *Grade 8*
@@ -8998,13 +9245,14 @@
           - Multiply fractions — *Grade 5*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
       - Add and subtract fractions with unlike denominators — *Grade 5*
         - Add and subtract fractions with like denominators — *Grade 4*
 
-**Apply the converse of the Pythagorean theorem** — chain depth 23, 56 total prerequisite skills
+**Apply the converse of the Pythagorean theorem** — chain depth 23, 57 total prerequisite skills
 
 - Apply the Pythagorean theorem to find a missing side — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*
@@ -9055,6 +9303,7 @@
             - Multiply fractions — *Grade 5*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9063,7 +9312,7 @@
 - Form the converse, inverse, and contrapositive — *Grade 10*
   - State a conditional and identify hypothesis and conclusion — *Grade 10*
 
-**Apply 45-45-90 and 30-60-90 relationships** — chain depth 23, 62 total prerequisite skills
+**Apply 45-45-90 and 30-60-90 relationships** — chain depth 23, 63 total prerequisite skills
 
 - Apply the Pythagorean theorem to find a missing side — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*
@@ -9114,6 +9363,7 @@
             - Multiply fractions — *Grade 5*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9128,7 +9378,7 @@
         - State a conditional and identify hypothesis and conclusion — *Grade 10*
   - Apply the triangle angle sum — *Grade 10*
 
-**Define sine, cosine, and tangent as side ratios** — chain depth 23, 52 total prerequisite skills
+**Define sine, cosine, and tangent as side ratios** — chain depth 23, 53 total prerequisite skills
 
 - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
   - Determine similarity via transformations — *Grade 8*
@@ -9173,6 +9423,7 @@
         - Compute and interpret a unit rate — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9183,7 +9434,7 @@
       - Apply the law of detachment — *Grade 10*
         - State a conditional and identify hypothesis and conclusion — *Grade 10*
 
-**Solve for a side using a trig ratio** — chain depth 24, 66 total prerequisite skills
+**Solve for a side using a trig ratio** — chain depth 24, 67 total prerequisite skills
 
 - Define sine, cosine, and tangent as side ratios — *Grade 10*
   - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
@@ -9229,6 +9480,7 @@
           - Compute and interpret a unit rate — *Grade 6*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9252,7 +9504,7 @@
           - Add and subtract fractions with unlike denominators — *Grade 5*
             - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve for an angle using an inverse trig function** — chain depth 25, 67 total prerequisite skills
+**Solve for an angle using an inverse trig function** — chain depth 25, 68 total prerequisite skills
 
 - Solve for a side using a trig ratio — *Grade 10*
   - Define sine, cosine, and tangent as side ratios — *Grade 10*
@@ -9299,6 +9551,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9322,7 +9575,7 @@
             - Add and subtract fractions with unlike denominators — *Grade 5*
               - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve applied angle-of-elevation and depression problems** — chain depth 26, 68 total prerequisite skills
+**Solve applied angle-of-elevation and depression problems** — chain depth 26, 69 total prerequisite skills
 
 - Solve for a side using a trig ratio — *Grade 10*
   - Define sine, cosine, and tangent as side ratios — *Grade 10*
@@ -9369,6 +9622,7 @@
             - Compute and interpret a unit rate — *Grade 6*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Multiply multi-digit numbers — *Grade 4*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9393,7 +9647,7 @@
               - Add and subtract fractions with like denominators — *Grade 4*
 - Solve for an angle using an inverse trig function — *Grade 10*
 
-**Apply the distance formula** — chain depth 22, 54 total prerequisite skills
+**Apply the distance formula** — chain depth 22, 55 total prerequisite skills
 
 - Apply the Pythagorean theorem — *Grade 8*
   - Evaluate the square root of a perfect square — *Grade 8*
@@ -9436,6 +9690,7 @@
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
       - Generate and recognize equivalent fractions — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9482,7 +9737,7 @@
               - Understand place value to 1000 — *Grade 2*
           - Represent multiplication with arrays — *Grade 2*
 
-**Write the equation of a circle from center and radius** — chain depth 24, 66 total prerequisite skills
+**Write the equation of a circle from center and radius** — chain depth 24, 67 total prerequisite skills
 
 - Apply the distance formula — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*
@@ -9526,6 +9781,7 @@
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
         - Generate and recognize equivalent fractions — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9551,7 +9807,7 @@
       - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
     - Factor out the greatest common factor — *Grade 9*
 
-**Prove properties of figures using coordinates** — chain depth 23, 66 total prerequisite skills
+**Prove properties of figures using coordinates** — chain depth 23, 67 total prerequisite skills
 
 - Apply the distance formula — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*
@@ -9595,6 +9851,7 @@
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
         - Generate and recognize equivalent fractions — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9655,7 +9912,7 @@
 - Understand ratio as a multiplicative comparison — *Grade 6*
   - Generate and recognize equivalent fractions — *Grade 4*
 
-**Compute area of triangles, quadrilaterals, and regular polygons** — chain depth 24, 66 total prerequisite skills
+**Compute area of triangles, quadrilaterals, and regular polygons** — chain depth 24, 67 total prerequisite skills
 
 - Compute area of composite figures — *Grade 6*
   - Understand area as an extension of multiplication — *Grade 3*
@@ -9714,6 +9971,7 @@
               - Multiply fractions — *Grade 5*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9724,7 +9982,7 @@
       - Determine congruence via transformations — *Grade 8*
         - Perform and describe rigid motions: translation, reflection, rotation — *Grade 8*
 
-**Compute surface area of prisms, cylinders, pyramids, cones, and spheres** — chain depth 25, 68 total prerequisite skills
+**Compute surface area of prisms, cylinders, pyramids, cones, and spheres** — chain depth 25, 69 total prerequisite skills
 
 - Compute surface area — *Grade 6*
   - Compute area of composite figures — *Grade 6*
@@ -9785,6 +10043,7 @@
                 - Multiply fractions — *Grade 5*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Multiply multi-digit numbers — *Grade 4*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -9795,7 +10054,7 @@
         - Determine congruence via transformations — *Grade 8*
           - Perform and describe rigid motions: translation, reflection, rotation — *Grade 8*
 
-**Compute volume of prisms, cylinders, pyramids, cones, and spheres** — chain depth 25, 69 total prerequisite skills
+**Compute volume of prisms, cylinders, pyramids, cones, and spheres** — chain depth 25, 70 total prerequisite skills
 
 - Compute volume of composite figures — *Grade 6*
   - Understand volume as multiplication across three dimensions — *Grade 5*
@@ -9858,6 +10117,7 @@
                 - Multiply fractions — *Grade 5*
             - Perform all four operations with decimals — *Grade 5*
               - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                - Work with money — *Grade 2*
               - Divide multi-digit numbers by long division — *Grade 4*
                 - Use the multiplication-division relationship (fact families) — *Grade 3*
             - Add and subtract fractions with unlike denominators — *Grade 5*
@@ -9867,7 +10127,7 @@
         - Determine congruence via transformations — *Grade 8*
           - Perform and describe rigid motions: translation, reflection, rotation — *Grade 8*
 
-**Compute surface area and volume of composite solids** — chain depth 26, 72 total prerequisite skills
+**Compute surface area and volume of composite solids** — chain depth 26, 73 total prerequisite skills
 
 - Compute volume of prisms, cylinders, pyramids, cones, and spheres — *Grade 10*
   - Compute volume of composite figures — *Grade 6*
@@ -9931,6 +10191,7 @@
                   - Multiply fractions — *Grade 5*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
               - Add and subtract fractions with unlike denominators — *Grade 5*
@@ -9942,7 +10203,7 @@
 - Compute surface area of prisms, cylinders, pyramids, cones, and spheres — *Grade 10*
   - Compute surface area — *Grade 6*
 
-**Identify cross sections of solids** — chain depth 26, 70 total prerequisite skills
+**Identify cross sections of solids** — chain depth 26, 71 total prerequisite skills
 
 - Compute volume of prisms, cylinders, pyramids, cones, and spheres — *Grade 10*
   - Compute volume of composite figures — *Grade 6*
@@ -10006,6 +10267,7 @@
                   - Multiply fractions — *Grade 5*
               - Perform all four operations with decimals — *Grade 5*
                 - Understand decimal notation as an extension of fraction notation — *Grade 4*
+                  - Work with money — *Grade 2*
                 - Divide multi-digit numbers by long division — *Grade 4*
                   - Use the multiplication-division relationship (fact families) — *Grade 3*
               - Add and subtract fractions with unlike denominators — *Grade 5*
@@ -10018,7 +10280,7 @@
 
 ### Grade 9
 
-**Solve a linear equation with the variable on both sides** — chain depth 21, 47 total prerequisite skills
+**Solve a linear equation with the variable on both sides** — chain depth 21, 48 total prerequisite skills
 
 - Solve multi-step equations — *Grade 7*
   - Solve a one-step equation — *Grade 6*
@@ -10062,13 +10324,14 @@
           - Understand area as an extension of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
     - Add and subtract fractions with unlike denominators — *Grade 5*
       - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve a linear equation requiring distribution** — chain depth 22, 48 total prerequisite skills
+**Solve a linear equation requiring distribution** — chain depth 22, 49 total prerequisite skills
 
 - Solve a linear equation with the variable on both sides — *Grade 9*
   - Solve multi-step equations — *Grade 7*
@@ -10113,13 +10376,14 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
       - Add and subtract fractions with unlike denominators — *Grade 5*
         - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve a literal equation for a specified variable** — chain depth 23, 52 total prerequisite skills
+**Solve a literal equation for a specified variable** — chain depth 23, 53 total prerequisite skills
 
 - Solve a linear equation requiring distribution — *Grade 9*
   - Solve a linear equation with the variable on both sides — *Grade 9*
@@ -10165,6 +10429,7 @@
               - Understand area as an extension of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10174,7 +10439,7 @@
   - Compute and interpret a unit rate — *Grade 6*
     - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Write an equation in slope-intercept form from a slope and a point** — chain depth 22, 52 total prerequisite skills
+**Write an equation in slope-intercept form from a slope and a point** — chain depth 22, 53 total prerequisite skills
 
 - Compute slope from two points — *Grade 8*
   - Compute and interpret a unit rate — *Grade 6*
@@ -10209,6 +10474,7 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10229,7 +10495,7 @@
       - Add and subtract fractions with unlike denominators — *Grade 5*
         - Add and subtract fractions with like denominators — *Grade 4*
 
-**Write an equation in point-slope form** — chain depth 23, 53 total prerequisite skills
+**Write an equation in point-slope form** — chain depth 23, 54 total prerequisite skills
 
 - Write an equation in slope-intercept form from a slope and a point — *Grade 9*
   - Compute slope from two points — *Grade 8*
@@ -10265,6 +10531,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10285,7 +10552,7 @@
         - Add and subtract fractions with unlike denominators — *Grade 5*
           - Add and subtract fractions with like denominators — *Grade 4*
 
-**Convert among slope-intercept, point-slope, and standard form** — chain depth 24, 57 total prerequisite skills
+**Convert among slope-intercept, point-slope, and standard form** — chain depth 24, 58 total prerequisite skills
 
 - Write an equation in point-slope form — *Grade 9*
   - Write an equation in slope-intercept form from a slope and a point — *Grade 9*
@@ -10322,6 +10589,7 @@
               - Understand division as the inverse of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10345,7 +10613,7 @@
   - Solve a linear equation requiring distribution — *Grade 9*
     - Solve a linear equation with the variable on both sides — *Grade 9*
 
-**Graph a line from slope-intercept form** — chain depth 22, 45 total prerequisite skills
+**Graph a line from slope-intercept form** — chain depth 22, 46 total prerequisite skills
 
 - Graph a linear function — *Grade 8*
   - Compute slope from two points — *Grade 8*
@@ -10381,6 +10649,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10393,7 +10662,7 @@
   - Understand the formal concept of a function — *Grade 8*
     - Evaluate an algebraic expression — *Grade 6*
 
-**Find x- and y-intercepts algebraically** — chain depth 23, 56 total prerequisite skills
+**Find x- and y-intercepts algebraically** — chain depth 23, 57 total prerequisite skills
 
 - Solve a linear equation with the variable on both sides — *Grade 9*
   - Solve multi-step equations — *Grade 7*
@@ -10438,6 +10707,7 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10452,7 +10722,7 @@
     - Understand the formal concept of a function — *Grade 8*
       - Evaluate an algebraic expression — *Grade 6*
 
-**Determine parallel and perpendicular relationships from slopes** — chain depth 21, 46 total prerequisite skills
+**Determine parallel and perpendicular relationships from slopes** — chain depth 21, 47 total prerequisite skills
 
 - Compute slope from two points — *Grade 8*
   - Compute and interpret a unit rate — *Grade 6*
@@ -10487,6 +10757,7 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10501,7 +10772,7 @@
     - Multiply fractions — *Grade 5*
       - Understand area as an extension of multiplication — *Grade 3*
 
-**Solve a two-variable system by graphing** — chain depth 23, 57 total prerequisite skills
+**Solve a two-variable system by graphing** — chain depth 23, 58 total prerequisite skills
 
 - Solve a two-variable system of equations — *Grade 8*
   - Graph a linear function — *Grade 8*
@@ -10538,6 +10809,7 @@
               - Understand division as the inverse of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10561,7 +10833,7 @@
           - Add and subtract fractions with like denominators — *Grade 4*
 - Graph a line from slope-intercept form — *Grade 9*
 
-**Solve a two-variable system by substitution** — chain depth 24, 59 total prerequisite skills
+**Solve a two-variable system by substitution** — chain depth 24, 60 total prerequisite skills
 
 - Solve a two-variable system of equations — *Grade 8*
   - Graph a linear function — *Grade 8*
@@ -10598,6 +10870,7 @@
               - Understand division as the inverse of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10623,7 +10896,7 @@
   - Solve a linear equation requiring distribution — *Grade 9*
     - Solve a linear equation with the variable on both sides — *Grade 9*
 
-**Solve a two-variable system by elimination** — chain depth 25, 63 total prerequisite skills
+**Solve a two-variable system by elimination** — chain depth 25, 61 total prerequisite skills
 
 - Solve a two-variable system by substitution — *Grade 9*
   - Solve a two-variable system of equations — *Grade 8*
@@ -10661,6 +10934,7 @@
                 - Understand division as the inverse of multiplication — *Grade 3*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10685,11 +10959,8 @@
   - Solve a literal equation for a specified variable — *Grade 9*
     - Solve a linear equation requiring distribution — *Grade 9*
       - Solve a linear equation with the variable on both sides — *Grade 9*
-- Convert among slope-intercept, point-slope, and standard form — *Grade 9*
-  - Write an equation in point-slope form — *Grade 9*
-    - Write an equation in slope-intercept form from a slope and a point — *Grade 9*
 
-**Classify a system as having one, none, or infinitely many solutions** — chain depth 24, 59 total prerequisite skills
+**Classify a system as having one, none, or infinitely many solutions** — chain depth 24, 60 total prerequisite skills
 
 - Solve a two-variable system by graphing — *Grade 9*
   - Solve a two-variable system of equations — *Grade 8*
@@ -10727,6 +10998,7 @@
                 - Understand division as the inverse of multiplication — *Grade 3*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10751,7 +11023,7 @@
   - Graph a line from slope-intercept form — *Grade 9*
 - Determine parallel and perpendicular relationships from slopes — *Grade 9*
 
-**Graph a two-variable linear inequality** — chain depth 23, 56 total prerequisite skills
+**Graph a two-variable linear inequality** — chain depth 23, 57 total prerequisite skills
 
 - Solve and graph inequalities — *Grade 7*
   - Solve multi-step equations — *Grade 7*
@@ -10796,6 +11068,7 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -10810,7 +11083,7 @@
     - Understand the formal concept of a function — *Grade 8*
       - Evaluate an algebraic expression — *Grade 6*
 
-**Graph a system of linear inequalities** — chain depth 24, 60 total prerequisite skills
+**Graph a system of linear inequalities** — chain depth 24, 61 total prerequisite skills
 
 - Graph a two-variable linear inequality — *Grade 9*
   - Solve and graph inequalities — *Grade 7*
@@ -10856,6 +11129,7 @@
               - Understand area as an extension of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11021,7 +11295,7 @@
           - Locate a fraction on a number line — *Grade 3*
         - Plot a point on the coordinate plane — *Grade 5*
 
-**Add and subtract polynomials by combining like terms** — chain depth 20, 46 total prerequisite skills
+**Add and subtract polynomials by combining like terms** — chain depth 20, 47 total prerequisite skills
 
 - Evaluate an algebraic expression — *Grade 6*
   - Write an algebraic expression — *Grade 6*
@@ -11055,6 +11329,7 @@
       - Generate and recognize equivalent fractions — *Grade 4*
         - Understand a fraction as part of a whole — *Grade 3*
           - Partition shapes into halves and fourths — *Grade 1*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11361,7 +11636,7 @@
   - Factor a trinomial with leading coefficient 1 — *Grade 9*
     - Multiply two polynomials by extending the distributive property — *Grade 9*
 
-**Identify a quadratic in standard form** — chain depth 21, 50 total prerequisite skills
+**Identify a quadratic in standard form** — chain depth 21, 51 total prerequisite skills
 
 - Add and subtract polynomials by combining like terms — *Grade 9*
   - Evaluate an algebraic expression — *Grade 6*
@@ -11396,6 +11671,7 @@
         - Generate and recognize equivalent fractions — *Grade 4*
           - Understand a fraction as part of a whole — *Grade 3*
             - Partition shapes into halves and fourths — *Grade 1*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11414,7 +11690,7 @@
   - Apply the product of powers rule — *Grade 9*
     - Apply integer exponent rules — *Grade 8*
 
-**Solve a quadratic by factoring and the zero product property** — chain depth 24, 55 total prerequisite skills
+**Solve a quadratic by factoring and the zero product property** — chain depth 24, 56 total prerequisite skills
 
 - Factor a trinomial with leading coefficient not 1 — *Grade 9*
   - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -11467,12 +11743,13 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
       - Add and subtract fractions with unlike denominators — *Grade 5*
         - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve a quadratic by taking square roots** — chain depth 22, 53 total prerequisite skills
+**Solve a quadratic by taking square roots** — chain depth 22, 54 total prerequisite skills
 
 - Recognize a number as irrational — *Grade 8*
   - Operate on rational numbers including negatives — *Grade 7*
@@ -11514,6 +11791,7 @@
           - Understand area as an extension of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11528,7 +11806,7 @@
     - Apply the product of powers rule — *Grade 9*
       - Apply integer exponent rules — *Grade 8*
 
-**Solve a quadratic by completing the square** — chain depth 23, 58 total prerequisite skills
+**Solve a quadratic by completing the square** — chain depth 23, 59 total prerequisite skills
 
 - Solve a quadratic by taking square roots — *Grade 9*
   - Recognize a number as irrational — *Grade 8*
@@ -11571,6 +11849,7 @@
             - Understand area as an extension of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11589,7 +11868,7 @@
     - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
   - Factor out the greatest common factor — *Grade 9*
 
-**Apply the quadratic formula** — chain depth 24, 67 total prerequisite skills
+**Apply the quadratic formula** — chain depth 24, 68 total prerequisite skills
 
 - Solve a quadratic by completing the square — *Grade 9*
   - Solve a quadratic by taking square roots — *Grade 9*
@@ -11633,6 +11912,7 @@
               - Understand area as an extension of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11659,7 +11939,7 @@
     - Compute and interpret a unit rate — *Grade 6*
       - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Compute and interpret the discriminant** — chain depth 25, 68 total prerequisite skills
+**Compute and interpret the discriminant** — chain depth 25, 69 total prerequisite skills
 
 - Apply the quadratic formula — *Grade 9*
   - Solve a quadratic by completing the square — *Grade 9*
@@ -11704,6 +11984,7 @@
                 - Understand area as an extension of multiplication — *Grade 3*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11730,7 +12011,7 @@
       - Compute and interpret a unit rate — *Grade 6*
         - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Find the vertex and axis of symmetry** — chain depth 24, 59 total prerequisite skills
+**Find the vertex and axis of symmetry** — chain depth 24, 60 total prerequisite skills
 
 - Solve a quadratic by completing the square — *Grade 9*
   - Solve a quadratic by taking square roots — *Grade 9*
@@ -11774,6 +12055,7 @@
               - Understand area as an extension of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11792,7 +12074,7 @@
       - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
     - Factor out the greatest common factor — *Grade 9*
 
-**Graph a parabola from standard or vertex form** — chain depth 25, 65 total prerequisite skills
+**Graph a parabola from standard or vertex form** — chain depth 25, 66 total prerequisite skills
 
 - Find the vertex and axis of symmetry — *Grade 9*
   - Solve a quadratic by completing the square — *Grade 9*
@@ -11837,6 +12119,7 @@
                 - Understand area as an extension of multiplication — *Grade 3*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
             - Multiply multi-digit numbers — *Grade 4*
             - Divide multi-digit numbers by long division — *Grade 4*
               - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11860,7 +12143,7 @@
     - Solve multi-step equations — *Grade 7*
       - Solve a one-step equation — *Grade 6*
 
-**Convert standard form to vertex form** — chain depth 25, 60 total prerequisite skills
+**Convert standard form to vertex form** — chain depth 25, 61 total prerequisite skills
 
 - Solve a quadratic by completing the square — *Grade 9*
   - Solve a quadratic by taking square roots — *Grade 9*
@@ -11904,6 +12187,7 @@
               - Understand area as an extension of multiplication — *Grade 3*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
           - Multiply multi-digit numbers — *Grade 4*
           - Divide multi-digit numbers by long division — *Grade 4*
             - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11923,7 +12207,7 @@
     - Factor out the greatest common factor — *Grade 9*
 - Find the vertex and axis of symmetry — *Grade 9*
 
-**Determine whether a relation is a function** — chain depth 21, 39 total prerequisite skills
+**Determine whether a relation is a function** — chain depth 21, 40 total prerequisite skills
 
 - Understand the formal concept of a function — *Grade 8*
   - Evaluate an algebraic expression — *Grade 6*
@@ -11958,6 +12242,7 @@
         - Generate and recognize equivalent fractions — *Grade 4*
           - Understand a fraction as part of a whole — *Grade 3*
             - Partition shapes into halves and fourths — *Grade 1*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -11965,7 +12250,7 @@
     - Compute and interpret a unit rate — *Grade 6*
       - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Evaluate a function at a value** — chain depth 21, 39 total prerequisite skills
+**Evaluate a function at a value** — chain depth 21, 40 total prerequisite skills
 
 - Understand the formal concept of a function — *Grade 8*
   - Evaluate an algebraic expression — *Grade 6*
@@ -12000,6 +12285,7 @@
         - Generate and recognize equivalent fractions — *Grade 4*
           - Understand a fraction as part of a whole — *Grade 3*
             - Partition shapes into halves and fourths — *Grade 1*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12007,7 +12293,7 @@
     - Compute and interpret a unit rate — *Grade 6*
       - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Identify domain and range from a graph** — chain depth 22, 42 total prerequisite skills
+**Identify domain and range from a graph** — chain depth 22, 43 total prerequisite skills
 
 - Determine whether a relation is a function — *Grade 9*
   - Understand the formal concept of a function — *Grade 8*
@@ -12043,6 +12329,7 @@
           - Generate and recognize equivalent fractions — *Grade 4*
             - Understand a fraction as part of a whole — *Grade 3*
               - Partition shapes into halves and fourths — *Grade 1*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12052,7 +12339,7 @@
 - Plot a point on the coordinate plane — *Grade 5*
   - Locate a fraction on a number line — *Grade 3*
 
-**Interpret function notation in context** — chain depth 22, 46 total prerequisite skills
+**Interpret function notation in context** — chain depth 22, 47 total prerequisite skills
 
 - Evaluate a function at a value — *Grade 9*
   - Understand the formal concept of a function — *Grade 8*
@@ -12088,6 +12375,7 @@
           - Generate and recognize equivalent fractions — *Grade 4*
             - Understand a fraction as part of a whole — *Grade 3*
               - Partition shapes into halves and fourths — *Grade 1*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12104,7 +12392,7 @@
 
 ### Grade 8
 
-**Solve a linear equation in one variable** — chain depth 21, 47 total prerequisite skills
+**Solve a linear equation in one variable** — chain depth 21, 48 total prerequisite skills
 
 - Solve multi-step equations — *Grade 7*
   - Solve a one-step equation — *Grade 6*
@@ -12148,13 +12436,14 @@
           - Understand area as an extension of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
     - Add and subtract fractions with unlike denominators — *Grade 5*
       - Add and subtract fractions with like denominators — *Grade 4*
 
-**Compute slope from two points** — chain depth 20, 41 total prerequisite skills
+**Compute slope from two points** — chain depth 20, 42 total prerequisite skills
 
 - Compute and interpret a unit rate — *Grade 6*
   - Understand ratio as a multiplicative comparison — *Grade 6*
@@ -12188,6 +12477,7 @@
         - Understand division as the inverse of multiplication — *Grade 3*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12198,7 +12488,7 @@
 - Work with negative numbers and integers — *Grade 6*
   - Compare fractions — *Grade 4*
 
-**Interpret slope as a rate of change in context** — chain depth 21, 42 total prerequisite skills
+**Interpret slope as a rate of change in context** — chain depth 21, 43 total prerequisite skills
 
 - Compute slope from two points — *Grade 8*
   - Compute and interpret a unit rate — *Grade 6*
@@ -12233,6 +12523,7 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12243,7 +12534,7 @@
   - Work with negative numbers and integers — *Grade 6*
     - Compare fractions — *Grade 4*
 
-**Graph a linear function** — chain depth 21, 44 total prerequisite skills
+**Graph a linear function** — chain depth 21, 45 total prerequisite skills
 
 - Compute slope from two points — *Grade 8*
   - Compute and interpret a unit rate — *Grade 6*
@@ -12278,6 +12569,7 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12290,7 +12582,7 @@
 - Understand the formal concept of a function — *Grade 8*
   - Evaluate an algebraic expression — *Grade 6*
 
-**Understand the formal concept of a function** — chain depth 20, 38 total prerequisite skills
+**Understand the formal concept of a function** — chain depth 20, 39 total prerequisite skills
 
 - Evaluate an algebraic expression — *Grade 6*
   - Write an algebraic expression — *Grade 6*
@@ -12324,6 +12616,7 @@
       - Generate and recognize equivalent fractions — *Grade 4*
         - Understand a fraction as part of a whole — *Grade 3*
           - Partition shapes into halves and fourths — *Grade 1*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12331,7 +12624,7 @@
   - Compute and interpret a unit rate — *Grade 6*
     - Understand ratio as a multiplicative comparison — *Grade 6*
 
-**Solve a two-variable system of equations** — chain depth 22, 55 total prerequisite skills
+**Solve a two-variable system of equations** — chain depth 22, 56 total prerequisite skills
 
 - Graph a linear function — *Grade 8*
   - Compute slope from two points — *Grade 8*
@@ -12367,6 +12660,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12493,7 +12787,7 @@
   - Identify angle types — *Grade 4*
     - Categorize shapes by shared attributes — *Grade 3*
 
-**Determine similarity via transformations** — chain depth 21, 46 total prerequisite skills
+**Determine similarity via transformations** — chain depth 21, 47 total prerequisite skills
 
 - Perform and describe a dilation and its scale factor — *Grade 8*
   - Perform and describe rigid motions: translation, reflection, rotation — *Grade 8*
@@ -12536,13 +12830,14 @@
     - Compute and interpret a unit rate — *Grade 6*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
     - Write an algebraic expression — *Grade 6*
   - Solve a one-step equation — *Grade 6*
 
-**Recognize a number as irrational** — chain depth 20, 45 total prerequisite skills
+**Recognize a number as irrational** — chain depth 20, 46 total prerequisite skills
 
 - Operate on rational numbers including negatives — *Grade 7*
   - Work with negative numbers and integers — *Grade 6*
@@ -12583,6 +12878,7 @@
         - Understand area as an extension of multiplication — *Grade 3*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12618,7 +12914,7 @@
         - Use positional language: up/down, in/out, over/under — *Pre-K*
 - Understand division as the inverse of multiplication — *Grade 3*
 
-**Approximate an irrational square root as a decimal** — chain depth 21, 46 total prerequisite skills
+**Approximate an irrational square root as a decimal** — chain depth 21, 47 total prerequisite skills
 
 - Recognize a number as irrational — *Grade 8*
   - Operate on rational numbers including negatives — *Grade 7*
@@ -12660,6 +12956,7 @@
           - Understand area as an extension of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12739,7 +13036,7 @@
 - Understand ratio as a multiplicative comparison — *Grade 6*
   - Generate and recognize equivalent fractions — *Grade 4*
 
-**Express and operate on numbers in scientific notation** — chain depth 19, 38 total prerequisite skills
+**Express and operate on numbers in scientific notation** — chain depth 19, 39 total prerequisite skills
 
 - Apply integer exponent rules — *Grade 8*
   - Recall multiplication facts — *Grade 3*
@@ -12776,6 +13073,7 @@
     - Plot a point on the coordinate plane — *Grade 5*
 - Perform all four operations with decimals — *Grade 5*
   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+    - Work with money — *Grade 2*
   - Multiply multi-digit numbers — *Grade 4*
   - Divide multi-digit numbers by long division — *Grade 4*
     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -12783,7 +13081,7 @@
 
 ### Grade 7
 
-**Identify the constant of proportionality** — chain depth 19, 36 total prerequisite skills
+**Identify the constant of proportionality** — chain depth 19, 37 total prerequisite skills
 
 - Compute and interpret a unit rate — *Grade 6*
   - Understand ratio as a multiplicative comparison — *Grade 6*
@@ -12817,12 +13115,13 @@
         - Understand division as the inverse of multiplication — *Grade 3*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
 - Write an algebraic expression — *Grade 6*
 
-**Set up and solve a proportion** — chain depth 20, 38 total prerequisite skills
+**Set up and solve a proportion** — chain depth 20, 39 total prerequisite skills
 
 - Identify the constant of proportionality — *Grade 7*
   - Compute and interpret a unit rate — *Grade 6*
@@ -12857,13 +13156,14 @@
           - Understand division as the inverse of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
   - Write an algebraic expression — *Grade 6*
 - Solve a one-step equation — *Grade 6*
 
-**Solve percent problems proportionally** — chain depth 21, 39 total prerequisite skills
+**Solve percent problems proportionally** — chain depth 21, 40 total prerequisite skills
 
 - Set up and solve a proportion — *Grade 7*
   - Identify the constant of proportionality — *Grade 7*
@@ -12899,13 +13199,14 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
     - Write an algebraic expression — *Grade 6*
   - Solve a one-step equation — *Grade 6*
 
-**Operate on rational numbers including negatives** — chain depth 19, 43 total prerequisite skills
+**Operate on rational numbers including negatives** — chain depth 19, 44 total prerequisite skills
 
 - Work with negative numbers and integers — *Grade 6*
   - Compare fractions — *Grade 4*
@@ -12945,13 +13246,14 @@
       - Understand area as an extension of multiplication — *Grade 3*
 - Perform all four operations with decimals — *Grade 5*
   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+    - Work with money — *Grade 2*
   - Multiply multi-digit numbers — *Grade 4*
   - Divide multi-digit numbers by long division — *Grade 4*
     - Use the multiplication-division relationship (fact families) — *Grade 3*
 - Add and subtract fractions with unlike denominators — *Grade 5*
   - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve multi-step equations** — chain depth 20, 46 total prerequisite skills
+**Solve multi-step equations** — chain depth 20, 47 total prerequisite skills
 
 - Solve a one-step equation — *Grade 6*
   - Write an algebraic expression — *Grade 6*
@@ -12994,13 +13296,14 @@
         - Understand area as an extension of multiplication — *Grade 3*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
   - Add and subtract fractions with unlike denominators — *Grade 5*
     - Add and subtract fractions with like denominators — *Grade 4*
 
-**Solve and graph inequalities** — chain depth 21, 47 total prerequisite skills
+**Solve and graph inequalities** — chain depth 21, 48 total prerequisite skills
 
 - Solve multi-step equations — *Grade 7*
   - Solve a one-step equation — *Grade 6*
@@ -13044,13 +13347,14 @@
           - Understand area as an extension of multiplication — *Grade 3*
     - Perform all four operations with decimals — *Grade 5*
       - Understand decimal notation as an extension of fraction notation — *Grade 4*
+        - Work with money — *Grade 2*
       - Multiply multi-digit numbers — *Grade 4*
       - Divide multi-digit numbers by long division — *Grade 4*
         - Use the multiplication-division relationship (fact families) — *Grade 3*
     - Add and subtract fractions with unlike denominators — *Grade 5*
       - Add and subtract fractions with like denominators — *Grade 4*
 
-**Work with scale drawings** — chain depth 21, 44 total prerequisite skills
+**Work with scale drawings** — chain depth 21, 50 total prerequisite skills
 
 - Set up and solve a proportion — *Grade 7*
   - Identify the constant of proportionality — *Grade 7*
@@ -13086,6 +13390,7 @@
             - Understand division as the inverse of multiplication — *Grade 3*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -13096,6 +13401,11 @@
   - Classify shapes by angle and side properties — *Grade 4*
     - Identify angle types — *Grade 4*
       - Categorize shapes by shared attributes — *Grade 3*
+- Convert units within a single system — *Grade 4*
+  - Measure length in standard units — *Grade 2*
+    - Measure length with nonstandard and standard units — *Grade 1*
+      - Compare weight and length using nonstandard units — *Kindergarten*
+        - Compare two objects directly by size — *Pre-K*
 
 **Apply angle relationships** — chain depth 16, 29 total prerequisite skills
 
@@ -13129,7 +13439,7 @@
           - Compose 2D and 3D shapes from smaller shapes — *Grade 1*
             - Name 3D shapes: cube, sphere, cone — *Kindergarten*
 
-**Compute circumference of a circle** — chain depth 18, 34 total prerequisite skills
+**Compute circumference of a circle** — chain depth 18, 41 total prerequisite skills
 
 - Understand ratio as a multiplicative comparison — *Grade 6*
   - Recall multiplication facts — *Grade 3*
@@ -13162,11 +13472,18 @@
       - Understand division as the inverse of multiplication — *Grade 3*
 - Perform all four operations with decimals — *Grade 5*
   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+    - Work with money — *Grade 2*
   - Multiply multi-digit numbers — *Grade 4*
   - Divide multi-digit numbers by long division — *Grade 4*
     - Use the multiplication-division relationship (fact families) — *Grade 3*
+- Compute perimeter — *Grade 3*
+  - Measure length in standard units — *Grade 2*
+    - Measure length with nonstandard and standard units — *Grade 1*
+      - Compare weight and length using nonstandard units — *Kindergarten*
+        - Compare two objects directly by size — *Pre-K*
+  - Add and subtract within 1000 — *Grade 2*
 
-**Compute area of a circle** — chain depth 19, 36 total prerequisite skills
+**Compute area of a circle** — chain depth 19, 43 total prerequisite skills
 
 - Compute circumference of a circle — *Grade 7*
   - Understand ratio as a multiplicative comparison — *Grade 6*
@@ -13200,12 +13517,19 @@
         - Understand division as the inverse of multiplication — *Grade 3*
   - Perform all four operations with decimals — *Grade 5*
     - Understand decimal notation as an extension of fraction notation — *Grade 4*
+      - Work with money — *Grade 2*
     - Multiply multi-digit numbers — *Grade 4*
     - Divide multi-digit numbers by long division — *Grade 4*
       - Use the multiplication-division relationship (fact families) — *Grade 3*
+  - Compute perimeter — *Grade 3*
+    - Measure length in standard units — *Grade 2*
+      - Measure length with nonstandard and standard units — *Grade 1*
+        - Compare weight and length using nonstandard units — *Kindergarten*
+          - Compare two objects directly by size — *Pre-K*
+    - Add and subtract within 1000 — *Grade 2*
 - Understand area as an extension of multiplication — *Grade 3*
 
-**Construct and use probability models** — chain depth 21, 41 total prerequisite skills
+**Construct and use probability models** — chain depth 21, 42 total prerequisite skills
 
 - Understand a fraction as part of a whole — *Grade 3*
   - Partition shapes into halves and fourths — *Grade 1*
@@ -13243,13 +13567,14 @@
       - Understand ratio as a multiplicative comparison — *Grade 6*
       - Perform all four operations with decimals — *Grade 5*
         - Understand decimal notation as an extension of fraction notation — *Grade 4*
+          - Work with money — *Grade 2*
         - Multiply multi-digit numbers — *Grade 4*
         - Divide multi-digit numbers by long division — *Grade 4*
           - Use the multiplication-division relationship (fact families) — *Grade 3*
     - Write an algebraic expression — *Grade 6*
   - Solve a one-step equation — *Grade 6*
 
-**Draw a representative sample** — chain depth 22, 47 total prerequisite skills
+**Draw a representative sample** — chain depth 22, 48 total prerequisite skills
 
 - Read and describe a distribution — *Grade 6*
   - Read a picture graph and bar graph — *Grade 2*
@@ -13296,10 +13621,11 @@
         - Understand ratio as a multiplicative comparison — *Grade 6*
         - Perform all four operations with decimals — *Grade 5*
           - Understand decimal notation as an extension of fraction notation — *Grade 4*
+            - Work with money — *Grade 2*
       - Write an algebraic expression — *Grade 6*
     - Solve a one-step equation — *Grade 6*
 
-**Draw an inference from a sample** — chain depth 23, 51 total prerequisite skills
+**Draw an inference from a sample** — chain depth 23, 52 total prerequisite skills
 
 - Draw a representative sample — *Grade 7*
   - Read and describe a distribution — *Grade 6*
@@ -13347,6 +13673,7 @@
           - Understand ratio as a multiplicative comparison — *Grade 6*
           - Perform all four operations with decimals — *Grade 5*
             - Understand decimal notation as an extension of fraction notation — *Grade 4*
+              - Work with money — *Grade 2*
         - Write an algebraic expression — *Grade 6*
       - Solve a one-step equation — *Grade 6*
 - Describe statistical variability — *Grade 6*
@@ -13483,7 +13810,7 @@
               - Sort objects by one attribute — *Pre-K*
           - Use positional language: up/down, in/out, over/under — *Pre-K*
 
-**Evaluate an algebraic expression** — chain depth 18, 34 total prerequisite skills
+**Evaluate an algebraic expression** — chain depth 18, 35 total prerequisite skills
 
 - Write an algebraic expression — *Grade 6*
   - Understand multiplication as repeated addition of equal groups — *Grade 2*
@@ -13516,6 +13843,7 @@
     - Generate and recognize equivalent fractions — *Grade 4*
       - Understand a fraction as part of a whole — *Grade 3*
         - Partition shapes into halves and fourths — *Grade 1*
+    - Work with money — *Grade 2*
   - Multiply multi-digit numbers — *Grade 4*
   - Divide multi-digit numbers by long division — *Grade 4*
     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -13726,7 +14054,7 @@
   - Use the multiplication-division relationship (fact families) — *Grade 3*
   - Multiply multi-digit numbers — *Grade 4*
 
-**Compute and interpret a unit rate** — chain depth 18, 34 total prerequisite skills
+**Compute and interpret a unit rate** — chain depth 18, 35 total prerequisite skills
 
 - Understand ratio as a multiplicative comparison — *Grade 6*
   - Recall multiplication facts — *Grade 3*
@@ -13759,6 +14087,7 @@
       - Understand division as the inverse of multiplication — *Grade 3*
 - Perform all four operations with decimals — *Grade 5*
   - Understand decimal notation as an extension of fraction notation — *Grade 4*
+    - Work with money — *Grade 2*
   - Multiply multi-digit numbers — *Grade 4*
   - Divide multi-digit numbers by long division — *Grade 4*
     - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -13858,7 +14187,7 @@
         - Represent multiplication with arrays — *Grade 2*
   - Generate and recognize equivalent fractions — *Grade 4*
 
-**Perform all four operations with decimals** — chain depth 17, 32 total prerequisite skills
+**Perform all four operations with decimals** — chain depth 17, 33 total prerequisite skills
 
 - Understand decimal notation as an extension of fraction notation — *Grade 4*
   - Generate and recognize equivalent fractions — *Grade 4*
@@ -13889,6 +14218,7 @@
                     - Recognize numerals 0-10 — *Pre-K*
               - Understand place value to 1000 — *Grade 2*
           - Represent multiplication with arrays — *Grade 2*
+  - Work with money — *Grade 2*
 - Multiply multi-digit numbers — *Grade 4*
 - Divide multi-digit numbers by long division — *Grade 4*
   - Use the multiplication-division relationship (fact families) — *Grade 3*
@@ -14189,7 +14519,7 @@
       - Represent multiplication with arrays — *Grade 2*
 - Generate and recognize equivalent fractions — *Grade 4*
 
-**Understand decimal notation as an extension of fraction notation** — chain depth 16, 28 total prerequisite skills
+**Understand decimal notation as an extension of fraction notation** — chain depth 16, 29 total prerequisite skills
 
 - Generate and recognize equivalent fractions — *Grade 4*
   - Understand a fraction as part of a whole — *Grade 3*
@@ -14219,6 +14549,7 @@
                   - Recognize numerals 0-10 — *Pre-K*
             - Understand place value to 1000 — *Grade 2*
         - Represent multiplication with arrays — *Grade 2*
+- Work with money — *Grade 2*
 
 **Convert units within a single system** — chain depth 14, 29 total prerequisite skills
 
@@ -14828,9 +15159,6 @@
 - **Grade 10:** Distinguish inductive from deductive reasoning; Write a paragraph or flow proof; Apply CPCTC; Apply scale factor to length, area, and volume ratios; Apply the exterior angle theorem; Apply the triangle inequality; Identify centroid, incenter, circumcenter, and orthocenter; Apply properties of parallelograms, rectangles, rhombi, and trapezoids; Apply chord, tangent, and secant relationships; Compute arc length and sector area; Apply the converse of the Pythagorean theorem; Solve applied angle-of-elevation and depression problems; Write the equation of a circle from center and radius; Prove properties of figures using coordinates; Partition a segment in a given ratio; Compute surface area and volume of composite solids; Identify cross sections of solids
 - **Grade 9:** Find x- and y-intercepts algebraically; Solve a two-variable system by elimination; Classify a system as having one, none, or infinitely many solutions; Graph a system of linear inequalities; Apply zero and negative exponent rules; Factor a difference of squares; Compute and interpret the discriminant; Convert standard form to vertex form
 - **Grade 8:** Express and operate on numbers in scientific notation
-- **Grade 4:** Convert units within a single system
-- **Grade 3:** Compute perimeter
-- **Grade 2:** Work with money
 - **Grade 1:** Tell time to the hour and half-hour
 
 ### Conceptual resemblances (`related_to`, deliberately not edges)
@@ -14846,42 +15174,50 @@
 
 ## 4b. Conventions and Their Onset Points
 
-*A **convention** is a skill that, once taught, becomes an expectation applied to all subsequent work rather than a prerequisite of any particular skill. Before its onset, an unconverted answer is complete and correct. After onset, the same answer is still correct arithmetically but reveals a gap in the convention. Conventions therefore carry an onset grade, not consumer edges — otherwise each would need an edge to every downstream skill that could ever produce that output form.*
+*A skill of this kind lives in **two phases**. At its onset grade it is ordinary **content**: a real skill being taught, with prerequisites of its own, and it can be depended on like any other. From the following grade it is a **convention** — a standing expectation applied to all subsequent work rather than a gate on any particular skill. Before onset an unconverted answer is complete and correct; after onset the same answer is still arithmetically right but reveals a gap in the convention.*
 
-*Rule established by user 2026-07-25, generalizing the sqrt(50) / distance-formula case.*
+*This is why a convention carries an onset grade rather than consumer edges: modeling the second phase as a prerequisite would need an edge to every downstream skill that could ever produce that output form.*
+
+*Rule established by user 2026-07-25, generalizing the sqrt(50) / distance-formula case. Two-phase refinement ruled by user 2026-07-25: "content if it is the introduction, convention if it has already been taught."*
 
 ### Apply the order of operations
 
-- **Onset:** Grade 5
+- **Content at:** Grade 5 — taught here as a skill in its own right, resting on 3 prerequisite(s)
+- **Convention from:** Grade 6 onward
 - **Not expected of:** 52 authored skills in earlier grades
 - **In force for:** 221 authored skills in later grades
-- **Audit:** clean — no skill before onset depends on it
+- **Audit:** clean — nothing depends on it in either phase
 - *Note:* CONVENTION with a Grade 5 onset - it has prerequisites of its own but deliberately no consumer edges, per the skills-become-conventions rule. The progression introduces it 'as a convention, not yet as abstract structure'. CLASSIFICATION NEEDS DOC'S CONFIRMATION
+
+### Convert among slope-intercept, point-slope, and standard form
+
+- **Content at:** Grade 9 — taught here as a skill in its own right, resting on 2 prerequisite(s)
+- **Convention from:** Grade 10 onward
+- **Not expected of:** 101 authored skills in earlier grades
+- **In force for:** 139 authored skills in later grades
+- **Audit:** clean — nothing depends on it in either phase
 
 ### Rationalize a denominator
 
-- **Onset:** Grade 11
+- **Content at:** Grade 11 — taught here as a skill in its own right, resting on 2 prerequisite(s)
+- **Convention from:** Grade 12 onward
 - **Not expected of:** 184 authored skills in earlier grades
 - **In force for:** 44 authored skills in later grades
-- **Audit:** clean — no skill before onset depends on it
+- **Audit:** clean — nothing depends on it in either phase
 
 ### Simplify a radical expression to exact simplified form
 
-- **Onset:** Grade 11
+- **Content at:** Grade 11 — taught here as a skill in its own right, resting on 3 prerequisite(s)
+- **Convention from:** Grade 12 onward
 - **Not expected of:** 184 authored skills in earlier grades
 - **In force for:** 44 authored skills in later grades
-- **Audit:** clean — no skill before onset depends on it
+- **Audit:** clean — nothing depends on it in either phase
 - *Note:* REPRESENTATION REFINEMENT, not an answer gate. Converts sqrt(50) to 5*sqrt(2) - a simplified but still exact form. Nothing that merely produces a radical output depends on this
 
 
 ### Ambiguous: convention or content?
 
-*Form-transformation skills that could not be classified. Each is currently modeled as **content** (carrying prerequisite edges). If any is actually a convention, its consumer edges come out and it gets an onset instead. User ruling needed.*
-
-- **Convert between radical and rational-exponent form** (Grade 11) — currently gates 0 skill(s): none
-- **Simplify a rational expression by factoring** (Grade 11) — currently gates 5 skill(s): Evaluate a limit by factoring and simplifying (Grade 12); Verify a trigonometric identity (Grade 12); Add and subtract rational expressions using a common denominator (Grade 11); Identify domain restrictions (Grade 11); Multiply and divide rational expressions (Grade 11)
-- **Convert among slope-intercept, point-slope, and standard form** (Grade 9) — currently gates 1 skill(s): Solve a two-variable system by elimination (Grade 9)
-- **Convert standard form to vertex form** (Grade 9) — currently gates 0 skill(s): none
+*None outstanding — all four form-transformation skills were ruled on 2026-07-25.*
 
 ---
 
@@ -14899,7 +15235,7 @@
 
 **AMBIGUOUS — Long division as a load-bearing node (G4).** The framework's positive example turns out to be a prerequisite for polynomial long division (G11), which is itself a prerequisite for the remainder/factor theorems. That strengthens the framework's existing claim, but it is my inference that students actually transfer the numeric procedure to the polynomial one rather than learning it fresh. Worth testing against your classroom experience before treating it as established.
 
-**Structural observation, not a method flag — the orphaned measurement strand.** 4 authored skill(s) below Grade 6 have nothing downstream depending on them: Convert units within a single system (Grade 4); Compute perimeter (Grade 3); Work with money (Grade 2); Tell time to the hour and half-hour (Grade 1). Every one belongs to the measurement, time, and money strand. Nothing else in the elementary bands is orphaned, so this is not scattered noise — it is a whole topic area sitting outside the reasoning spine the rest of the graph forms. Two readings, and the framework's stated goal of stripping out the non-essential makes the choice matter: either these are genuinely peripheral to mathematical reasoning and are carried for practical life-skill reasons the graph cannot see, or the progression under-connects them and later work should be resting on them. Doc's call.
+**Structural observation, not a method flag — the last orphaned elementary skill.** Tell time to the hour and half-hour (Grade 1) is now the only authored skill below Grade 6 with nothing downstream depending on it. Unit conversion, perimeter, and money were orphaned alongside it until 2026-07-25, when each was found to have a genuine consumer — circumference *is* perimeter generalized to a curve, money is a child's first two-place decimal, a scale drawing is a unit conversion done geometrically. No comparable link holds up here: the candidates (rates, unit rate) are rationalisations rather than real dependencies. So this is the honest test case for the necessity question — it is either genuinely peripheral to mathematical reasoning and carried for practical life-skill reasons the graph cannot see, or it does not earn its place. Doc's call.
 
 **Structural observation, not a method flag — Grade 10 logic block.** `State a conditional` ranks 10th in traffic with 59 downstream skills, and `hypothesis testing` (G12 Statistics) resolves to it. If that holds up, formal proof is not a geometry topic that happens to sit in Grade 10 — it is the framework's conscious-awareness milestone from the Vision section, and its placement in the progression may be worth revisiting on those grounds rather than on curricular convention.
 
