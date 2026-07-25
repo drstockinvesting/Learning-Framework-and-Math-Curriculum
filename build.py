@@ -105,15 +105,24 @@ def band(lo, hi):
     return GRADE_LABEL[hi] if lo == hi else f"{GRADE_LABEL[hi]}–{GRADE_LABEL[lo].replace('Grade ', '')}"
 
 def chain_string(sid):
-    """Depth-first spine: skill <- deepest prereq path, all branches shown."""
+    """Depth-first spine: skill <- deepest prereq path, all branches shown.
+
+    Each prerequisite is emitted at most ONCE per chain, at the first depth it is
+    reached. The pruning set is shared across the whole walk rather than per path:
+    with a fully authored graph a skill is reachable by an enormous number of
+    distinct root-to-node paths, and expanding each one produces a file measured in
+    hundreds of megabytes while telling the reader nothing extra.
+    """
     lines = []
-    def walk(u, indent, seen):
+    emitted = {sid}
+    def walk(u, indent):
         for p in nodes[u]["prereqs"]:
-            if p not in nodes or p in seen: continue
+            if p not in nodes or p in emitted: continue
+            emitted.add(p)
             lines.append("  " * indent + f"- {nodes[p]['skill']} — *{GRADE_LABEL[nodes[p]['grade']]}*"
                          + ("  `[stub]`" if nodes[p]["status"] == "stub" else ""))
-            walk(p, indent + 1, seen | {p})
-    walk(sid, 0, {sid})
+            walk(p, indent + 1)
+    walk(sid, 0)
     return lines
 
 # ---- write markdown --------------------------------------------------
@@ -155,14 +164,32 @@ w("")
 # Section 1: high-traffic nodes (the actual analytical payoff)
 w("## 1. Load-Bearing Skills (highest downstream traffic)")
 w("")
-w("*Count = number of distinct downstream skills that depend on this one, directly or "
-  "transitively. This is the answer to \"where and how are skills being used.\" A "
-  "non-generalizable method taught at a high-traffic node damages everything below it — "
-  "the FOIL problem, quantified.*")
+w("*This section answers \"where and how are skills being used\" — a non-generalizable "
+  "method taught at a high-traffic node damages everything below it, the FOIL problem "
+  "quantified. Two rankings are given, because the two counts answer different questions "
+  "and disagree sharply once the whole graph is authored.*")
+w("")
+w("### By direct uses — where a method choice propagates immediately")
+w("")
+w("*Number of skills that name this one as an immediate prerequisite. This is the "
+  "actionable ranking: it measures branching, so it identifies the nodes where how "
+  "something is taught reaches the most places at once, independent of how deep in the "
+  "sequence they sit.*")
 w("")
 w("| Rank | Skill | Grade | Direct uses | Total downstream |")
 w("|---|---|---|---|---|")
-ranked = sorted(nodes, key=lambda s: (-len(all_descendants[s]), nodes[s]["grade"]))
+by_direct = sorted(nodes, key=lambda s: (-len(direct_children[s]), nodes[s]["grade"], s))
+for i, sid in enumerate(by_direct[:25], 1):
+    n = nodes[sid]
+    w(f"| {i} | {n['skill']} | {GRADE_LABEL[n['grade']]} | {len(direct_children[sid])} | {len(all_descendants[sid])} |")
+w("")
+w("### By total downstream — reach through the whole graph")
+w("")
+w("*Number of distinct skills that depend on this one directly or transitively.*")
+w("")
+w("| Rank | Skill | Grade | Direct uses | Total downstream |")
+w("|---|---|---|---|---|")
+ranked = sorted(nodes, key=lambda s: (-len(all_descendants[s]), nodes[s]["grade"], s))
 for i, sid in enumerate(ranked[:25], 1):
     n = nodes[sid]
     w(f"| {i} | {n['skill']} | {GRADE_LABEL[n['grade']]} | {len(direct_children[sid])} | {len(all_descendants[sid])} |")
@@ -173,8 +200,16 @@ if stub_ids:
       f"so their totals reflect only what the authored band ({band(lowest_authored, highest_authored)}) "
       f"pulls from them. Expect the ranking to shift as lower bands are filled in.")
 else:
-    w("**Caveat on reading this table:** every band is now authored, so these counts are "
-      "complete rather than biased by the authoring frontier.")
+    _root_heavy = sum(1 for s in ranked[:10] if nodes[s]["grade"] <= 1)
+    w("**Caveat on reading these tables.** Every band is now authored, so the counts are "
+      "complete — but completeness changes what *total downstream* measures. With no stub "
+      "boundary left to stop the chains, that column now largely tracks proximity to the "
+      f"root: {_root_heavy} of the top 10 sit at Grade 1 or below, and every Pre-K skill "
+      f"scores near the {len(nodes)}-node ceiling simply because the whole graph descends "
+      "from it. That is arithmetically true and analytically empty — nobody chooses a "
+      "*method* for rote counting. Rank by **direct uses** when the question is where a "
+      "teaching decision does the most damage; use total downstream only to confirm that a "
+      "skill is genuinely load-bearing rather than incidental.")
 w("")
 w("---")
 w("")
@@ -235,8 +270,9 @@ w("")
 w("## 3. Full Prerequisite Chains (generated)")
 w("")
 w("*Nested expansion of every authored skill down to the deepest available node. Indentation "
-  "= depth. `[stub]` marks the current authoring boundary. Repeated branches are pruned "
-  "within a chain to keep it readable.*")
+  "= depth. `[stub]` marks the current authoring boundary. Each prerequisite appears once "
+  "per chain, at the first depth it is reached — a skill reachable by several routes is "
+  "listed under the first, not repeated under every one.*")
 w("")
 for g in sorted({n["grade"] for n in nodes.values() if n["status"] == "authored"}, reverse=True):
     w(f"### {GRADE_LABEL[g]}")
@@ -309,7 +345,10 @@ w("")
 w("*Either genuinely terminal, or a signal the skill is orphaned and worth questioning on "
   "necessity grounds — which is the framework's stated goal of stripping out the non-essential.*")
 w("")
-term = [s for s in nodes if not direct_children[s] and nodes[s]["status"] == "authored"]
+# Conventions are terminal by construction - they carry an onset, not consumer edges -
+# so listing them here as possible orphans is noise.
+term = [s for s in nodes if not direct_children[s] and nodes[s]["status"] == "authored"
+        and nodes[s]["kind"] != "convention"]
 for g in sorted({nodes[s]["grade"] for s in term}, reverse=True):
     names = [nodes[s]["skill"] for s in term if nodes[s]["grade"] == g]
     w(f"- **{GRADE_LABEL[g]}:** " + "; ".join(names))
@@ -432,6 +471,21 @@ w("**AMBIGUOUS — Long division as a load-bearing node (G4).** The framework's 
   "polynomial one rather than learning it fresh. Worth testing against your classroom "
   "experience before treating it as established.")
 w("")
+_low_term = [s for s in term if nodes[s]["grade"] < 6]
+if _low_term:
+    w("**Structural observation, not a method flag — the orphaned measurement strand.** "
+      f"{len(_low_term)} authored skill(s) below Grade 6 have nothing downstream depending "
+      "on them: " + "; ".join(f"{nodes[s]['skill']} ({GRADE_LABEL[nodes[s]['grade']]})"
+                              for s in sorted(_low_term, key=lambda x: -nodes[x]["grade"])) +
+      ". Every one belongs to the measurement, time, and money strand. Nothing else in the "
+      "elementary bands is orphaned, so this is not scattered noise — it is a whole topic "
+      "area sitting outside the reasoning spine the rest of the graph forms. Two readings, "
+      "and the framework's stated goal of stripping out the non-essential makes the choice "
+      "matter: either these are genuinely peripheral to mathematical reasoning and are "
+      "carried for practical life-skill reasons the graph cannot see, or the progression "
+      "under-connects them and later work should be resting on them. Doc's call.")
+    w("")
+
 w("**Structural observation, not a method flag — Grade 10 logic block.** "
   "`State a conditional` ranks 10th in traffic with 59 downstream skills, and "
   "`hypothesis testing` (G12 Statistics) resolves to it. If that holds up, formal proof is not "
