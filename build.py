@@ -12,10 +12,15 @@ with open("skills.csv", newline="") as f:
     for row in csv.DictReader(f, delimiter="|"):
         row["grade"] = int(row["grade"])
         row["prereqs"] = [p for p in row["prereqs"].split(";") if p]
+        # related_to is a conceptual resemblance, NOT a dependency. It is kept out of
+        # prereqs deliberately so it never enters the closure, the traffic counts, or
+        # the backward-in-time check. See the output-form principle in framework.md.
+        row["related_to"] = [r for r in row.get("related_to", "").split(";") if r]
         nodes[row["id"]] = row
 
 # ---- integrity checks -------------------------------------------------
-missing = sorted({p for n in nodes.values() for p in n["prereqs"] if p not in nodes})
+missing = sorted({p for n in nodes.values() for p in n["prereqs"] if p not in nodes}
+                 | {r for n in nodes.values() for r in n["related_to"] if r not in nodes})
 
 forward_edges = [(i, p) for i, n in nodes.items() for p in n["prereqs"]
                  if p in nodes and nodes[p]["grade"] > n["grade"]]
@@ -73,6 +78,18 @@ def label(sid):
     n = nodes[sid]
     return f"{n['skill']} ({GRADE_LABEL[n['grade']]})"
 
+# ---- authoring frontier, derived rather than hardcoded ----------------
+authored_ids = [s for s in nodes if nodes[s]["status"] == "authored"]
+stub_ids = [s for s in nodes if nodes[s]["status"] == "stub"]
+lowest_authored = min((nodes[s]["grade"] for s in authored_ids), default=None)
+highest_authored = max((nodes[s]["grade"] for s in authored_ids), default=None)
+highest_stub = max((nodes[s]["grade"] for s in stub_ids), default=None)
+
+def band(lo, hi):
+    """'Grades 12-9' style label, high grade first, matching the top-down pass."""
+    if lo is None or hi is None: return "none"
+    return GRADE_LABEL[hi] if lo == hi else f"{GRADE_LABEL[hi]}–{GRADE_LABEL[lo].replace('Grade ', '')}"
+
 def chain_string(sid):
     """Depth-first spine: skill <- deepest prereq path, all branches shown."""
     lines = []
@@ -90,13 +107,22 @@ out = []
 w = out.append
 
 w("# Prerequisite Map: Atomic Skills & Dependency Chains")
-w("### Companion file to `math-curriculum-framework.md` and `ROADMAP.md`")
+w("### Companion file to `framework.md`, `math-curriculum.md`, and `ROADMAP.md`")
 w("")
-w("**Layer:** Development (bottom-up). Expected to grow and be revised often.")
+w("**Layer:** Development. Expected to grow and be revised often.")
 w("")
-w("**Status of this pass:** Grades 12–9 authored at atomic grain. Grades 8–Pre-K exist as "
-  "`[stub]` nodes — named and wired in, but not yet decomposed. Chains therefore terminate at "
-  "the stub boundary and will resolve deeper automatically as lower bands are authored.")
+w("**Generated file — do not hand-edit.** Every section below is produced by `build.py` from "
+  "`skills.csv`. Edits made here are lost on the next build.")
+w("")
+if stub_ids:
+    w(f"**Status of this pass:** {band(lowest_authored, highest_authored)} authored at atomic "
+      f"grain ({len(authored_ids)} skills). {band(min(nodes[s]['grade'] for s in stub_ids), highest_stub)} "
+      f"exist as `[stub]` nodes ({len(stub_ids)} skills) — named and wired in, but not yet "
+      "decomposed. Chains therefore terminate at the stub boundary and will resolve deeper "
+      "automatically as lower bands are authored.")
+else:
+    w(f"**Status of this pass:** every grade authored at atomic grain "
+      f"({len(authored_ids)} skills). No stubs remain.")
 w("")
 w("**Epistemic status:** Every dependency edge in this file is **Claude's inference**, derived "
   "from (a) the internal logic of the Linear Progression in the framework doc and (b) general "
@@ -127,9 +153,14 @@ for i, sid in enumerate(ranked[:25], 1):
     n = nodes[sid]
     w(f"| {i} | {n['skill']} | {GRADE_LABEL[n['grade']]} | {len(direct_children[sid])} | {len(all_descendants[sid])} |")
 w("")
-w("**Caveat on reading this table:** counts are biased by which band is authored. Grades 8 and "
-  "below currently have no authored children of their own, so their totals reflect only what "
-  "the high-school band pulls from them. Expect the ranking to shift as lower bands are filled in.")
+if stub_ids:
+    w(f"**Caveat on reading this table:** counts are biased by which band is authored. "
+      f"{GRADE_LABEL[highest_stub]} and below currently have no authored children of their own, "
+      f"so their totals reflect only what the authored band ({band(lowest_authored, highest_authored)}) "
+      f"pulls from them. Expect the ranking to shift as lower bands are filled in.")
+else:
+    w("**Caveat on reading this table:** every band is now authored, so these counts are "
+      "complete rather than biased by the authoring frontier.")
 w("")
 w("---")
 w("")
@@ -175,6 +206,9 @@ for g in sorted({n["grade"] for n in nodes.values()}, reverse=True):
                 w("- *Used by:* " + "; ".join(label(k) for k in kids))
             else:
                 w("- *Used by:* nothing downstream in framework (terminal skill)")
+            if n["related_to"]:
+                w("- *Related to (not a dependency):* " + "; ".join(
+                    label(r) if r in nodes else f"{r} **[MISSING]**" for r in n["related_to"]))
             if n["note"].strip():
                 w(f"- *Note:* {n['note'].strip()}")
             w("")
@@ -249,6 +283,83 @@ for g in sorted({nodes[s]["grade"] for s in term}, reverse=True):
     w(f"- **{GRADE_LABEL[g]}:** " + "; ".join(names))
 w("")
 
+w("### Conceptual resemblances (`related_to`, deliberately not edges)")
+w("")
+w("*Pairs where one skill resembles or is instructionally explained by another, without "
+  "depending on it. These are recorded so the resemblance stays visible and auditable — and so "
+  "it does not quietly get promoted back into a prerequisite edge. They are excluded from the "
+  "traffic counts, the chains, and the backward-in-time check above.*")
+w("")
+rel_pairs = [(s, r) for s in nodes for r in nodes[s]["related_to"]]
+if rel_pairs:
+    w("| Skill | Its grade | Related to | Related grade |")
+    w("|---|---|---|---|")
+    for s, r in rel_pairs:
+        rl = f"{nodes[r]['skill']} | {GRADE_LABEL[nodes[r]['grade']]}" if r in nodes else f"{r} **[MISSING]** | —"
+        w(f"| {nodes[s]['skill']} | {GRADE_LABEL[nodes[s]['grade']]} | {rl} |")
+else:
+    w("*None recorded.*")
+w("")
+
+w("---")
+w("")
+
+# Section 4b: conventions and their onset points
+w("## 4b. Conventions and Their Onset Points")
+w("")
+w("*A **convention** is a skill that, once taught, becomes an expectation applied to all "
+  "subsequent work rather than a prerequisite of any particular skill. Before its onset, an "
+  "unconverted answer is complete and correct. After onset, the same answer is still correct "
+  "arithmetically but reveals a gap in the convention. Conventions therefore carry an onset "
+  "grade, not consumer edges — otherwise each would need an edge to every downstream skill "
+  "that could ever produce that output form.*")
+w("")
+w("*Rule established by user 2026-07-25, generalizing the sqrt(50) / distance-formula case.*")
+w("")
+
+conventions = [s for s in nodes if nodes[s]["kind"] == "convention"]
+if conventions:
+    for sid in sorted(conventions, key=lambda s: (nodes[s]["grade"], s)):
+        onset = nodes[sid]["grade"]
+        before = [s for s in authored_ids if nodes[s]["grade"] < onset]
+        after = [s for s in authored_ids if nodes[s]["grade"] > onset]
+        # A convention must not gate anything that precedes its own onset.
+        violations = [s for s in before if sid in nodes[s]["prereqs"]]
+        w(f"### {nodes[sid]['skill']}")
+        w("")
+        w(f"- **Onset:** {GRADE_LABEL[onset]}")
+        w(f"- **Not expected of:** {len(before)} authored skills in earlier grades")
+        w(f"- **In force for:** {len(after)} authored skills in later grades")
+        if violations:
+            w(f"- **Audit: VIOLATION** — {len(violations)} skill(s) before onset list this as a "
+              "prerequisite: " + "; ".join(label(v) for v in violations))
+        else:
+            w("- **Audit:** clean — no skill before onset depends on it")
+        if nodes[sid]["note"].strip():
+            w(f"- *Note:* {nodes[sid]['note'].strip()}")
+        w("")
+else:
+    w("*No skills classified as conventions.*")
+    w("")
+
+w("")
+w("### Ambiguous: convention or content?")
+w("")
+w("*Form-transformation skills that could not be classified. Each is currently modeled as "
+  "**content** (carrying prerequisite edges). If any is actually a convention, its consumer "
+  "edges come out and it gets an onset instead. User ruling needed.*")
+w("")
+ambiguous = [s for s in nodes if nodes[s]["kind"] == "ambiguous"]
+if ambiguous:
+    for sid in sorted(ambiguous, key=lambda s: (-nodes[s]["grade"], s)):
+        kids = sorted(direct_children[sid], key=lambda x: (-nodes[x]["grade"], x))
+        gates = "; ".join(label(k) for k in kids) if kids else "none"
+        w(f"- **{nodes[sid]['skill']}** ({GRADE_LABEL[nodes[sid]['grade']]}) — currently gates "
+          f"{len(kids)} skill(s): {gates}")
+else:
+    w("*None outstanding.*")
+w("")
+
 w("---")
 w("")
 w("## 5. Design Filter Flags Raised by This Pass")
@@ -273,10 +384,14 @@ w("**PASSES, with an ordering note — Quadratic formula (G9).** Simple, certain
   "formula is that method's general result. Teaching the formula first inverts the dependency "
   "and makes it an arbitrary artifact to memorize. Order matters more than inclusion here.")
 w("")
-w("**PASSES and worth naming — Distributive property (G9).** The map ranks "
-  "`multiply monomial by polynomial` at 90 downstream skills. This is the quantitative case for "
-  "the framework's existing FOIL rejection: the distributive route feeds nearly half the "
-  "authored graph, FOIL feeds a dead end.")
+_dist = "g9.poly.multiply_mono_poly"
+if _dist in nodes:
+    _dn = len(all_descendants[_dist])
+    w("**PASSES and worth naming — Distributive property (G9).** The map ranks "
+      f"`multiply monomial by polynomial` at {_dn} downstream skills, "
+      f"{_dn / len(nodes) * 100:.0f}% of the graph. This is the quantitative case for the "
+      "framework's existing FOIL rejection: the distributive route feeds a large share of the "
+      "graph, FOIL feeds a dead end.")
 w("")
 w("**AMBIGUOUS — Long division as a load-bearing node (G4).** The framework's positive example "
   "turns out to be a prerequisite for polynomial long division (G11), which is itself a "

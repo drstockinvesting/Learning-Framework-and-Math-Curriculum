@@ -1,9 +1,11 @@
 # Prerequisite Map: Atomic Skills & Dependency Chains
-### Companion file to `math-curriculum-framework.md` and `ROADMAP.md`
+### Companion file to `framework.md`, `math-curriculum.md`, and `ROADMAP.md`
 
-**Layer:** Development (bottom-up). Expected to grow and be revised often.
+**Layer:** Development. Expected to grow and be revised often.
 
-**Status of this pass:** Grades 12–9 authored at atomic grain. Grades 8–Pre-K exist as `[stub]` nodes — named and wired in, but not yet decomposed. Chains therefore terminate at the stub boundary and will resolve deeper automatically as lower bands are authored.
+**Generated file — do not hand-edit.** Every section below is produced by `build.py` from `skills.csv`. Edits made here are lost on the next build.
+
+**Status of this pass:** Grade 12–9 authored at atomic grain (179 skills). Grade 8–Pre-K exist as `[stub]` nodes (58 skills) — named and wired in, but not yet decomposed. Chains therefore terminate at the stub boundary and will resolve deeper automatically as lower bands are authored.
 
 **Epistemic status:** Every dependency edge in this file is **Claude's inference**, derived from (a) the internal logic of the Linear Progression in the framework doc and (b) general knowledge of how U.S. math sequences are structured. None of it is citable as established fact. There is no authoritative prerequisite map for this sequence. Edges marked in the QA section below are the ones most in need of the user's classroom judgment.
 
@@ -25,25 +27,25 @@
 | 6 | Multiply multi-digit numbers | Grade 4 | 1 | 62 |
 | 7 | Multiply a monomial by a polynomial using the distributive property | Grade 9 | 2 | 61 |
 | 8 | State a conditional and identify hypothesis and conclusion | Grade 10 | 4 | 59 |
-| 9 | Plot a point on the coordinate plane | Grade 5 | 9 | 57 |
-| 10 | Generate and recognize equivalent fractions | Grade 4 | 3 | 55 |
+| 9 | Generate and recognize equivalent fractions | Grade 4 | 3 | 55 |
+| 10 | Plot a point on the coordinate plane | Grade 5 | 9 | 54 |
 | 11 | Multiply two polynomials by extending the distributive property | Grade 9 | 6 | 54 |
 | 12 | Factor out the greatest common factor | Grade 9 | 7 | 54 |
 | 13 | Apply the law of detachment | Grade 10 | 2 | 51 |
-| 14 | Approximate an irrational square root as a decimal | Grade 8 | 3 | 48 |
-| 15 | Justify a step by citing a definition, postulate, or theorem | Grade 10 | 4 | 48 |
-| 16 | Understand the formal concept of a function | Grade 8 | 2 | 46 |
-| 17 | Factor a trinomial with leading coefficient 1 | Grade 9 | 5 | 46 |
-| 18 | Operate on rational numbers including negatives | Grade 7 | 1 | 44 |
-| 19 | Add and subtract polynomials by combining like terms | Grade 9 | 3 | 43 |
-| 20 | Determine congruence via transformations | Grade 8 | 1 | 41 |
-| 21 | Apply SSS, SAS, ASA, AAS, and HL | Grade 10 | 4 | 40 |
-| 22 | Recall multiplication facts | Grade 3 | 2 | 38 |
+| 14 | Justify a step by citing a definition, postulate, or theorem | Grade 10 | 4 | 48 |
+| 15 | Understand the formal concept of a function | Grade 8 | 2 | 46 |
+| 16 | Factor a trinomial with leading coefficient 1 | Grade 9 | 5 | 46 |
+| 17 | Operate on rational numbers including negatives | Grade 7 | 1 | 44 |
+| 18 | Add and subtract polynomials by combining like terms | Grade 9 | 3 | 43 |
+| 19 | Determine congruence via transformations | Grade 8 | 1 | 41 |
+| 20 | Apply SSS, SAS, ASA, AAS, and HL | Grade 10 | 4 | 40 |
+| 21 | Recall multiplication facts | Grade 3 | 2 | 38 |
+| 22 | Approximate an irrational square root as a decimal | Grade 8 | 3 | 37 |
 | 23 | Evaluate a function at a value | Grade 9 | 6 | 37 |
 | 24 | Evaluate the square root of a perfect square | Grade 8 | 3 | 36 |
 | 25 | Solve multi-step equations | Grade 7 | 1 | 35 |
 
-**Caveat on reading this table:** counts are biased by which band is authored. Grades 8 and below currently have no authored children of their own, so their totals reflect only what the high-school band pulls from them. Expect the ranking to shift as lower bands are filled in.
+**Caveat on reading this table:** counts are biased by which band is authored. Grade 8 and below currently have no authored children of their own, so their totals reflect only what the authored band (Grade 12–9) pulls from them. Expect the ranking to shift as lower bands are filled in.
 
 ---
 
@@ -205,8 +207,8 @@
 
 **Compute and interpret mean and standard deviation**  `g12s.desc.mean_sd`
 - *Requires:* Describe statistical variability (Grade 6) `[stub]`; Perform all four operations with decimals (Grade 5) `[stub]`; Approximate an irrational square root as a decimal (Grade 8) `[stub]`
-- *Used by:* Compute z-scores and use the normal model (Grade 12); Interpret r and r-squared (Grade 12); Apply the midpoint formula (Grade 10)
-- *Note:* SD is reported as a decimal approximation - does not require exact-radical form (user correction 2026-07-25)
+- *Used by:* Compute z-scores and use the normal model (Grade 12); Interpret r and r-squared (Grade 12)
+- *Note:* Standard deviation does not exist in Pre-K-12 content outside high-school statistics (user, 2026-07-25). Must not gate anything outside the statistics track
 
 #### Statistics: Normal Model
 
@@ -648,9 +650,10 @@
 - *Note:* Distance formula is the Pythagorean theorem, not a separate fact. Real demands are: recognize the task as diagonal distance, symbolize, substitute. Output form may be exact radical, integer, or decimal (user correction 2026-07-25)
 
 **Apply the midpoint formula**  `g10.coord.midpoint_formula`
-- *Requires:* Plot a point on the coordinate plane (Grade 5) `[stub]`; Compute and interpret mean and standard deviation (Grade 12)
-- *Used by:* Prove properties of figures using coordinates (Grade 10); Partition a segment in a given ratio (Grade 10); Apply the midsegment theorem (Grade 10); Find the vertex and axis of symmetry (Grade 9)
-- *Note:* Midpoint is an average - link is conceptual, not sequential
+- *Requires:* Plot a point on the coordinate plane (Grade 5) `[stub]`; Partition shapes into halves and fourths (Grade 1) `[stub]`
+- *Used by:* Prove properties of figures using coordinates (Grade 10); Partition a segment in a given ratio (Grade 10); Apply the midsegment theorem (Grade 10)
+- *Related to (not a dependency):* Compute and interpret the mean (average) as a measure of center (Grade 6)
+- *Note:* Geometric/measurement sense: halfway between. Roots in G1 partitioning into halves. At higher grades, after mean is taught (G6), midpoint is EXPLAINED as the average of two values - a resemblance used instructionally, not a gate (user, 2026-07-25)
 
 **Write the equation of a circle from center and radius**  `g10.coord.circle_equation`
 - *Requires:* Apply the distance formula (Grade 10); Solve a quadratic by completing the square (Grade 9)
@@ -841,8 +844,10 @@
 - *Used by:* nothing downstream in framework (terminal skill)
 
 **Find the vertex and axis of symmetry**  `g9.quad.vertex_axis`
-- *Requires:* Solve a quadratic by completing the square (Grade 9); Apply the midpoint formula (Grade 10)
+- *Requires:* Solve a quadratic by completing the square (Grade 9); Partition shapes into halves and fourths (Grade 1) `[stub]`
 - *Used by:* Solve an optimization problem (Grade 12); Write the equation of a parabola from focus and directrix (Grade 12); Convert standard form to vertex form (Grade 9); Graph a parabola from standard or vertex form (Grade 9)
+- *Related to (not a dependency):* Apply the midpoint formula (Grade 10)
+- *Note:* Axis of symmetry sits halfway between the two roots - draws on the early geometric halving sense, not the G10 coordinate formula. Claude inference from user ruling on midpoint
 
 **Graph a parabola from standard or vertex form**  `g9.quad.graph_parabola`
 - *Requires:* Find the vertex and axis of symmetry (Grade 9); Solve a quadratic by factoring and the zero product property (Grade 9); Plot a point on the coordinate plane (Grade 5) `[stub]`
@@ -887,7 +892,7 @@
 - **Determine similarity via transformations** — used directly by 1 skill(s); 29 downstream in total
 - **Recognize a number as irrational** — used directly by 2 skill(s); 21 downstream in total
 - **Evaluate the square root of a perfect square** — used directly by 3 skill(s); 36 downstream in total
-- **Approximate an irrational square root as a decimal** — used directly by 3 skill(s); 48 downstream in total
+- **Approximate an irrational square root as a decimal** — used directly by 3 skill(s); 37 downstream in total
 - **Apply integer exponent rules and scientific notation** — used directly by 5 skill(s); 87 downstream in total
 
 ### Grade 7
@@ -910,7 +915,7 @@
 
 ### Grade 6
 
-*Not yet decomposed. 10 stub node(s) referenced by higher grades:*
+*Not yet decomposed. 11 stub node(s) referenced by higher grades:*
 
 - **Understand ratio and unit rate** — used directly by 2 skill(s); 24 downstream in total
 - **Work with negative numbers and integers** — used directly by 5 skill(s); 32 downstream in total
@@ -920,16 +925,17 @@
 - **Compute area of composite figures** — used directly by 2 skill(s); 7 downstream in total
 - **Compute surface area** — used directly by 1 skill(s); 3 downstream in total
 - **Compute volume of composite figures** — used directly by 1 skill(s); 3 downstream in total
-- **Describe statistical variability** — used directly by 2 skill(s); 22 downstream in total
+- **Describe statistical variability** — used directly by 2 skill(s); 8 downstream in total
 - **Read and describe a distribution** — used directly by 1 skill(s); 5 downstream in total
+- **Compute and interpret the mean (average) as a measure of center** — used directly by 0 skill(s); 0 downstream in total
 
 ### Grade 5
 
 *Not yet decomposed. 4 stub node(s) referenced by higher grades:*
 
-- **Plot a point on the coordinate plane** — used directly by 9 skill(s); 57 downstream in total
+- **Plot a point on the coordinate plane** — used directly by 9 skill(s); 54 downstream in total
 - **Add and subtract fractions with unlike denominators** — used directly by 1 skill(s); 2 downstream in total
-- **Perform all four operations with decimals** — used directly by 1 skill(s); 19 downstream in total
+- **Perform all four operations with decimals** — used directly by 1 skill(s); 5 downstream in total
 - **Understand volume as multiplication in three dimensions** — used directly by 1 skill(s); 1 downstream in total
 
 ### Grade 4
@@ -962,9 +968,10 @@
 
 ### Grade 1
 
-*Not yet decomposed. 1 stub node(s) referenced by higher grades:*
+*Not yet decomposed. 2 stub node(s) referenced by higher grades:*
 
 - **Compose 2D and 3D shapes from smaller shapes** — used directly by 1 skill(s); 1 downstream in total
+- **Partition shapes into halves and fourths** — used directly by 2 skill(s); 14 downstream in total
 
 ### Pre-K
 
@@ -1472,7 +1479,7 @@
             - State a conditional and identify hypothesis and conclusion — *Grade 10*
               - Write an algebraic expression — *Grade 6*  `[stub]`
 
-**Write the equation of a parabola from focus and directrix** — chain depth 7, 29 total prerequisite skills
+**Write the equation of a parabola from focus and directrix** — chain depth 7, 26 total prerequisite skills
 
 - Apply the distance formula — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*  `[stub]`
@@ -1510,12 +1517,7 @@
           - Multiply multi-digit numbers — *Grade 4*  `[stub]`
         - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
     - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-  - Apply the midpoint formula — *Grade 10*
-    - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-    - Compute and interpret mean and standard deviation — *Grade 12*
-      - Describe statistical variability — *Grade 6*  `[stub]`
-      - Perform all four operations with decimals — *Grade 5*  `[stub]`
-      - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+  - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 - Solve a quadratic by completing the square — *Grade 9*
   - Solve a quadratic by taking square roots — *Grade 9*
     - Recognize a number as irrational — *Grade 8*  `[stub]`
@@ -2772,7 +2774,7 @@
   - Interpret slope as a rate of change in context — *Grade 8*  `[stub]`
 - Identify the constant of proportionality — *Grade 7*  `[stub]`
 
-**Solve an optimization problem** — chain depth 10, 59 total prerequisite skills
+**Solve an optimization problem** — chain depth 10, 55 total prerequisite skills
 
 - Apply the power rule — *Grade 12*
   - Compute a derivative from the limit definition — *Grade 12*
@@ -2881,12 +2883,7 @@
           - Multiply multi-digit numbers — *Grade 4*  `[stub]`
         - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
     - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-  - Apply the midpoint formula — *Grade 10*
-    - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-    - Compute and interpret mean and standard deviation — *Grade 12*
-      - Describe statistical variability — *Grade 6*  `[stub]`
-      - Perform all four operations with decimals — *Grade 5*  `[stub]`
-      - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+  - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 - Compute surface area of prisms, cylinders, pyramids, cones, and spheres — *Grade 10*
   - Compute surface area — *Grade 6*  `[stub]`
   - Compute area of triangles, quadrilaterals, and regular polygons — *Grade 10*
@@ -2918,7 +2915,7 @@
               - State a conditional and identify hypothesis and conclusion — *Grade 10*
                 - Write an algebraic expression — *Grade 6*  `[stub]`
 
-**Sketch a curve using first and second derivatives** — chain depth 10, 50 total prerequisite skills
+**Sketch a curve using first and second derivatives** — chain depth 10, 46 total prerequisite skills
 
 - Apply the power rule — *Grade 12*
   - Compute a derivative from the limit definition — *Grade 12*
@@ -3092,12 +3089,7 @@
                 - Multiply multi-digit numbers — *Grade 4*  `[stub]`
               - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
           - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-        - Apply the midpoint formula — *Grade 10*
-          - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-          - Compute and interpret mean and standard deviation — *Grade 12*
-            - Describe statistical variability — *Grade 6*  `[stub]`
-            - Perform all four operations with decimals — *Grade 5*  `[stub]`
-            - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+        - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
       - Solve a quadratic by factoring and the zero product property — *Grade 9*
         - Factor a trinomial with leading coefficient not 1 — *Grade 9*
           - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -3867,7 +3859,7 @@
   - Understand the formal concept of a function — *Grade 8*  `[stub]`
   - Evaluate an algebraic expression — *Grade 6*  `[stub]`
 
-**Determine multiplicity and its effect on the graph** — chain depth 8, 33 total prerequisite skills
+**Determine multiplicity and its effect on the graph** — chain depth 8, 29 total prerequisite skills
 
 - Find zeros of a higher-degree polynomial by factoring — *Grade 11*
   - Factor by grouping — *Grade 9*
@@ -3955,12 +3947,7 @@
             - Multiply multi-digit numbers — *Grade 4*  `[stub]`
           - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
       - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-    - Apply the midpoint formula — *Grade 10*
-      - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-      - Compute and interpret mean and standard deviation — *Grade 12*
-        - Describe statistical variability — *Grade 6*  `[stub]`
-        - Perform all four operations with decimals — *Grade 5*  `[stub]`
-        - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+    - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
   - Solve a quadratic by factoring and the zero product property — *Grade 9*
     - Factor a trinomial with leading coefficient not 1 — *Grade 9*
       - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -3983,7 +3970,7 @@
       - Solve multi-step equations — *Grade 7*  `[stub]`
   - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
 
-**Sketch a polynomial graph from zeros and end behavior** — chain depth 9, 37 total prerequisite skills
+**Sketch a polynomial graph from zeros and end behavior** — chain depth 9, 33 total prerequisite skills
 
 - Determine end behavior from degree and leading coefficient — *Grade 11*
   - Classify a polynomial by degree and leading coefficient — *Grade 11*
@@ -4079,12 +4066,7 @@
               - Multiply multi-digit numbers — *Grade 4*  `[stub]`
             - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
         - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-      - Apply the midpoint formula — *Grade 10*
-        - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-        - Compute and interpret mean and standard deviation — *Grade 12*
-          - Describe statistical variability — *Grade 6*  `[stub]`
-          - Perform all four operations with decimals — *Grade 5*  `[stub]`
-          - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+      - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
     - Solve a quadratic by factoring and the zero product property — *Grade 9*
       - Factor a trinomial with leading coefficient not 1 — *Grade 9*
         - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -4108,7 +4090,7 @@
     - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
 - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
 
-**Count roots using the Fundamental Theorem of Algebra** — chain depth 9, 35 total prerequisite skills
+**Count roots using the Fundamental Theorem of Algebra** — chain depth 9, 31 total prerequisite skills
 
 - Classify a polynomial by degree and leading coefficient — *Grade 11*
   - Add and subtract polynomials by combining like terms — *Grade 9*
@@ -4202,12 +4184,7 @@
               - Multiply multi-digit numbers — *Grade 4*  `[stub]`
             - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
         - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-      - Apply the midpoint formula — *Grade 10*
-        - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-        - Compute and interpret mean and standard deviation — *Grade 12*
-          - Describe statistical variability — *Grade 6*  `[stub]`
-          - Perform all four operations with decimals — *Grade 5*  `[stub]`
-          - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+      - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
     - Solve a quadratic by factoring and the zero product property — *Grade 9*
       - Factor a trinomial with leading coefficient not 1 — *Grade 9*
         - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -5599,7 +5576,7 @@
       - State a conditional and identify hypothesis and conclusion — *Grade 10*
         - Write an algebraic expression — *Grade 6*  `[stub]`
 
-**Apply the midsegment theorem** — chain depth 6, 14 total prerequisite skills
+**Apply the midsegment theorem** — chain depth 6, 11 total prerequisite skills
 
 - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
   - Determine similarity via transformations — *Grade 8*  `[stub]`
@@ -5611,12 +5588,9 @@
           - Write an algebraic expression — *Grade 6*  `[stub]`
 - Apply the midpoint formula — *Grade 10*
   - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-  - Compute and interpret mean and standard deviation — *Grade 12*
-    - Describe statistical variability — *Grade 6*  `[stub]`
-    - Perform all four operations with decimals — *Grade 5*  `[stub]`
-    - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+  - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 
-**Identify centroid, incenter, circumcenter, and orthocenter** — chain depth 7, 15 total prerequisite skills
+**Identify centroid, incenter, circumcenter, and orthocenter** — chain depth 7, 12 total prerequisite skills
 
 - Apply the midsegment theorem — *Grade 10*
   - Apply AA, SSS, and SAS similarity criteria — *Grade 10*
@@ -5629,10 +5603,7 @@
             - Write an algebraic expression — *Grade 6*  `[stub]`
   - Apply the midpoint formula — *Grade 10*
     - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-    - Compute and interpret mean and standard deviation — *Grade 12*
-      - Describe statistical variability — *Grade 6*  `[stub]`
-      - Perform all four operations with decimals — *Grade 5*  `[stub]`
-      - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+    - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 - Justify a step by citing a definition, postulate, or theorem — *Grade 10*
   - Apply the law of detachment — *Grade 10*
     - State a conditional and identify hypothesis and conclusion — *Grade 10*
@@ -5838,13 +5809,10 @@
 - Evaluate the square root of a perfect square — *Grade 8*  `[stub]`
 - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
 
-**Apply the midpoint formula** — chain depth 2, 5 total prerequisite skills
+**Apply the midpoint formula** — chain depth 1, 2 total prerequisite skills
 
 - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-- Compute and interpret mean and standard deviation — *Grade 12*
-  - Describe statistical variability — *Grade 6*  `[stub]`
-  - Perform all four operations with decimals — *Grade 5*  `[stub]`
-  - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+- Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 
 **Write the equation of a circle from center and radius** — chain depth 6, 24 total prerequisite skills
 
@@ -5884,7 +5852,7 @@
       - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
   - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
 
-**Prove properties of figures using coordinates** — chain depth 5, 20 total prerequisite skills
+**Prove properties of figures using coordinates** — chain depth 5, 18 total prerequisite skills
 
 - Apply the distance formula — *Grade 10*
   - Apply the Pythagorean theorem — *Grade 8*  `[stub]`
@@ -5894,10 +5862,7 @@
   - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
 - Apply the midpoint formula — *Grade 10*
   - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-  - Compute and interpret mean and standard deviation — *Grade 12*
-    - Describe statistical variability — *Grade 6*  `[stub]`
-    - Perform all four operations with decimals — *Grade 5*  `[stub]`
-    - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+  - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 - Determine parallel and perpendicular relationships from slopes — *Grade 9*
   - Compute slope from two points — *Grade 8*  `[stub]`
   - Work with negative numbers and integers — *Grade 6*  `[stub]`
@@ -5912,14 +5877,11 @@
       - State a conditional and identify hypothesis and conclusion — *Grade 10*
         - Write an algebraic expression — *Grade 6*  `[stub]`
 
-**Partition a segment in a given ratio** — chain depth 3, 7 total prerequisite skills
+**Partition a segment in a given ratio** — chain depth 2, 4 total prerequisite skills
 
 - Apply the midpoint formula — *Grade 10*
   - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-  - Compute and interpret mean and standard deviation — *Grade 12*
-    - Describe statistical variability — *Grade 6*  `[stub]`
-    - Perform all four operations with decimals — *Grade 5*  `[stub]`
-    - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+  - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 - Understand ratio and unit rate — *Grade 6*  `[stub]`
 
 **Compute area of triangles, quadrilaterals, and regular polygons** — chain depth 7, 17 total prerequisite skills
@@ -6554,7 +6516,7 @@
     - Identify the constant of proportionality — *Grade 7*  `[stub]`
 - Work with negative numbers and integers — *Grade 6*  `[stub]`
 
-**Find the vertex and axis of symmetry** — chain depth 6, 25 total prerequisite skills
+**Find the vertex and axis of symmetry** — chain depth 6, 20 total prerequisite skills
 
 - Solve a quadratic by completing the square — *Grade 9*
   - Solve a quadratic by taking square roots — *Grade 9*
@@ -6585,14 +6547,9 @@
         - Multiply multi-digit numbers — *Grade 4*  `[stub]`
       - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
   - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-- Apply the midpoint formula — *Grade 10*
-  - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-  - Compute and interpret mean and standard deviation — *Grade 12*
-    - Describe statistical variability — *Grade 6*  `[stub]`
-    - Perform all four operations with decimals — *Grade 5*  `[stub]`
-    - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+- Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 
-**Graph a parabola from standard or vertex form** — chain depth 7, 30 total prerequisite skills
+**Graph a parabola from standard or vertex form** — chain depth 7, 26 total prerequisite skills
 
 - Find the vertex and axis of symmetry — *Grade 9*
   - Solve a quadratic by completing the square — *Grade 9*
@@ -6624,12 +6581,7 @@
           - Multiply multi-digit numbers — *Grade 4*  `[stub]`
         - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
     - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-  - Apply the midpoint formula — *Grade 10*
-    - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-    - Compute and interpret mean and standard deviation — *Grade 12*
-      - Describe statistical variability — *Grade 6*  `[stub]`
-      - Perform all four operations with decimals — *Grade 5*  `[stub]`
-      - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+  - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 - Solve a quadratic by factoring and the zero product property — *Grade 9*
   - Factor a trinomial with leading coefficient not 1 — *Grade 9*
     - Factor a trinomial with leading coefficient 1 — *Grade 9*
@@ -6652,7 +6604,7 @@
     - Solve multi-step equations — *Grade 7*  `[stub]`
 - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
 
-**Convert standard form to vertex form** — chain depth 7, 26 total prerequisite skills
+**Convert standard form to vertex form** — chain depth 7, 21 total prerequisite skills
 
 - Solve a quadratic by completing the square — *Grade 9*
   - Solve a quadratic by taking square roots — *Grade 9*
@@ -6713,12 +6665,7 @@
           - Multiply multi-digit numbers — *Grade 4*  `[stub]`
         - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
     - Generate and recognize equivalent fractions — *Grade 4*  `[stub]`
-  - Apply the midpoint formula — *Grade 10*
-    - Plot a point on the coordinate plane — *Grade 5*  `[stub]`
-    - Compute and interpret mean and standard deviation — *Grade 12*
-      - Describe statistical variability — *Grade 6*  `[stub]`
-      - Perform all four operations with decimals — *Grade 5*  `[stub]`
-      - Approximate an irrational square root as a decimal — *Grade 8*  `[stub]`
+  - Partition shapes into halves and fourths — *Grade 1*  `[stub]`
 
 **Determine whether a relation is a function** — chain depth 1, 1 total prerequisite skills
 
@@ -6751,10 +6698,7 @@
 
 *A prerequisite in a **later** grade than the skill that needs it. Each one means the edge is conceptual rather than sequential — the idea is related but is not actually taught first. These are the edges most likely to be wrong, or to indicate the progression itself has an ordering problem. User review required.*
 
-| Skill | Its grade | Prerequisite | Prereq grade |
-|---|---|---|---|
-| Apply the midpoint formula | Grade 10 | Compute and interpret mean and standard deviation | Grade 12 |
-| Find the vertex and axis of symmetry | Grade 9 | Apply the midpoint formula | Grade 10 |
+*None.*
 
 ### Circular dependencies
 
@@ -6773,6 +6717,15 @@
 - **Grade 10:** Distinguish inductive from deductive reasoning; Write a paragraph or flow proof; Apply CPCTC; Apply scale factor to length, area, and volume ratios; Apply the exterior angle theorem; Apply the triangle inequality; Identify centroid, incenter, circumcenter, and orthocenter; Apply properties of parallelograms, rectangles, rhombi, and trapezoids; Apply chord, tangent, and secant relationships; Compute arc length and sector area; Apply the converse of the Pythagorean theorem; Solve applied angle-of-elevation and depression problems; Write the equation of a circle from center and radius; Prove properties of figures using coordinates; Partition a segment in a given ratio; Compute surface area and volume of composite solids; Identify cross sections of solids
 - **Grade 9:** Find x- and y-intercepts algebraically; Solve a two-variable system by elimination; Classify a system as having one, none, or infinitely many solutions; Graph a system of linear inequalities; Apply zero and negative exponent rules; Factor a difference of squares; Compute and interpret the discriminant; Convert standard form to vertex form
 
+### Conceptual resemblances (`related_to`, deliberately not edges)
+
+*Pairs where one skill resembles or is instructionally explained by another, without depending on it. These are recorded so the resemblance stays visible and auditable — and so it does not quietly get promoted back into a prerequisite edge. They are excluded from the traffic counts, the chains, and the backward-in-time check above.*
+
+| Skill | Its grade | Related to | Related grade |
+|---|---|---|---|
+| Apply the midpoint formula | Grade 10 | Compute and interpret the mean (average) as a measure of center | Grade 6 |
+| Find the vertex and axis of symmetry | Grade 9 | Apply the midpoint formula | Grade 10 |
+
 ---
 
 ## 4b. Conventions and Their Onset Points
@@ -6781,13 +6734,6 @@
 
 *Rule established by user 2026-07-25, generalizing the sqrt(50) / distance-formula case.*
 
-### Simplify a radical expression to exact simplified form
-
-- **Onset:** Grade 11
-- **Not expected of:** 83 authored skills in earlier grades
-- **In force for:** 44 authored skills in later grades
-- **Audit:** clean — no skill before onset depends on it
-
 ### Rationalize a denominator
 
 - **Onset:** Grade 11
@@ -6795,13 +6741,21 @@
 - **In force for:** 44 authored skills in later grades
 - **Audit:** clean — no skill before onset depends on it
 
+### Simplify a radical expression to exact simplified form
+
+- **Onset:** Grade 11
+- **Not expected of:** 83 authored skills in earlier grades
+- **In force for:** 44 authored skills in later grades
+- **Audit:** clean — no skill before onset depends on it
+- *Note:* REPRESENTATION REFINEMENT, not an answer gate. Converts sqrt(50) to 5*sqrt(2) - a simplified but still exact form. Nothing that merely produces a radical output depends on this
+
 
 ### Ambiguous: convention or content?
 
-*Form-transformation skills I could not classify. Each is currently modeled as **content** (carrying prerequisite edges). If any is actually a convention, its consumer edges come out and it gets an onset instead. User ruling needed.*
+*Form-transformation skills that could not be classified. Each is currently modeled as **content** (carrying prerequisite edges). If any is actually a convention, its consumer edges come out and it gets an onset instead. User ruling needed.*
 
-- **Simplify a rational expression by factoring** (Grade 11) — currently gates 5 skill(s): Verify a trigonometric identity (Grade 12); Evaluate a limit by factoring and simplifying (Grade 12); Identify domain restrictions (Grade 11); Multiply and divide rational expressions (Grade 11); Add and subtract rational expressions using a common denominator (Grade 11)
 - **Convert between radical and rational-exponent form** (Grade 11) — currently gates 0 skill(s): none
+- **Simplify a rational expression by factoring** (Grade 11) — currently gates 5 skill(s): Evaluate a limit by factoring and simplifying (Grade 12); Verify a trigonometric identity (Grade 12); Add and subtract rational expressions using a common denominator (Grade 11); Identify domain restrictions (Grade 11); Multiply and divide rational expressions (Grade 11)
 - **Convert among slope-intercept, point-slope, and standard form** (Grade 9) — currently gates 1 skill(s): Solve a two-variable system by elimination (Grade 9)
 - **Convert standard form to vertex form** (Grade 9) — currently gates 0 skill(s): none
 
@@ -6817,7 +6771,7 @@
 
 **PASSES, with an ordering note — Quadratic formula (G9).** Simple, certain, generalizable to every quadratic. But the map shows it *depends on* completing the square, since the formula is that method's general result. Teaching the formula first inverts the dependency and makes it an arbitrary artifact to memorize. Order matters more than inclusion here.
 
-**PASSES and worth naming — Distributive property (G9).** The map ranks `multiply monomial by polynomial` at 90 downstream skills. This is the quantitative case for the framework's existing FOIL rejection: the distributive route feeds nearly half the authored graph, FOIL feeds a dead end.
+**PASSES and worth naming — Distributive property (G9).** The map ranks `multiply monomial by polynomial` at 61 downstream skills, 26% of the graph. This is the quantitative case for the framework's existing FOIL rejection: the distributive route feeds a large share of the graph, FOIL feeds a dead end.
 
 **AMBIGUOUS — Long division as a load-bearing node (G4).** The framework's positive example turns out to be a prerequisite for polynomial long division (G11), which is itself a prerequisite for the remainder/factor theorems. That strengthens the framework's existing claim, but it is my inference that students actually transfer the numeric procedure to the polynomial one rather than learning it fresh. Worth testing against your classroom experience before treating it as established.
 
