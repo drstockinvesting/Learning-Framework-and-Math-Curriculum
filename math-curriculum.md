@@ -156,16 +156,11 @@ framework.)*
 
 ---
 
-## Open Items — Curriculum Layer
+## Open Items
 
-*(not yet discussed in depth — next areas to work through)*
+Open work for this layer is tracked in `ROADMAP.md` under
+**Backlog → Curriculum & dependency graph**. It used to be duplicated here; the two lists
+drifted apart, so this document now holds content only, per the roadmap's own stated rule.
 
-- [ ] Applying the simple/certain/generalizable filter to the progression list above
-      (Doc's call — methods to be brought to the framework one at a time, not pre-filtered)
-- [ ] Decompose Grades 8–6 to atomic grain in `skills.csv`
-- [ ] Decompose Grades 5–3 to atomic grain in `skills.csv`
-- [ ] Decompose Grades 2–Pre-K to atomic grain in `skills.csv`
-- [ ] Rule on 4 skills currently ambiguous between convention and content (`prerequisite-map.md` §4b)
-- [ ] Resolve 2 remaining conceptual-vs-sequential edges: midpoint ↔ mean, vertex/axis ↔ midpoint
-- [ ] Assign onset points to conventions already named in the progression, beginning with
-      order of operations (Grade 5)
+As of 2026-07-25, Grades 12–6 are decomposed to atomic grain in `skills.csv` and the stub
+boundary sits at Grade 5.

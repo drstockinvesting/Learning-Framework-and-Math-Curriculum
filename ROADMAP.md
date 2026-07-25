@@ -1,12 +1,29 @@
 # Roadmap & Project Tracker
-### Companion file to `math-curriculum-framework.md`
+### Companion file to `framework.md`, `math-curriculum.md`, `prerequisite-map.md`, and `skills.csv`
 
-This file tracks *process* — decisions, progress, and open work. The framework document itself holds *content* only. Keep the two separate; do not duplicate full content here, only pointers/summaries.
+This file tracks *process* — decisions, progress, and open work. The content documents hold *content* only. Keep the two separate; do not duplicate full content here, only pointers/summaries.
+
+**This file is the single owner of open work.** Open Items previously lived in three places — here, in `framework.md`, and in `math-curriculum.md` — and the three lists disagreed. They are consolidated into the Backlog below.
+
+---
+
+## Project Files
+
+| File | Layer | Revision rate | Hand-edited? |
+|---|---|---|---|
+| `framework.md` | Premise — general to any subject | Low | Yes |
+| `math-curriculum.md` | Development — the Pre-K–12 linear progression | High | Yes |
+| `skills.csv` | Source of truth for the atomic dependency graph | High | **Yes — edit this** |
+| `build.py` | Generator: `skills.csv` → `prerequisite-map.md` | Low | Yes |
+| `prerequisite-map.md` | Generated analysis | Every build | **No — never hand-edit** |
+| `ROADMAP.md` | Process tracker | Every session | Yes |
+
+Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in the map — full chains, reverse index, traffic counts, convention onsets — is derived.
 
 ---
 
 ## Premise Layer (Locked)
-*Top-down assumptions, established first, changed rarely. Full text lives in the framework doc — this is a pointer/summary only.*
+*Top-down assumptions, established first, changed rarely. Full text lives in `framework.md` — this is a pointer/summary only.*
 
 - **Vision:** Four-part arc — parental readiness → birth-to-school-age parenting aims → K-12 teaching aims → post-K-12 self-sufficiency. Framework applies to life broadly; math is the subject in current focus.
 - **Purpose:** A clean, simple, reasonable, effective approach to math education that keeps working and producing — stripping out commercial curriculum bloat and spin.
@@ -14,17 +31,43 @@ This file tracks *process* — decisions, progress, and open work. The framework
 - **Developmental Model:** Piagetian stages (Sensorimotor → Preoperational → Concrete Operational → Formal Operational → Post-Formal extension to ~25), used for **order and minimum-requirement**, not age. Boundaries are fuzzy by design and personalized per learner — the stage sequence is what matters, not when someone reaches it.
 - **Reasoning stance:** Inductive/deductive reasoning is not taught — it is innate. The framework provides *opportunities* to exercise, develop, and eventually bring that reasoning to conscious awareness.
 
+**Derived principles** (also in `framework.md`, added after the original document): content dependency and level of mastery are separate axes; the output-form principle; skills become conventions once taught.
+
 ---
 
 ## Active Work
 *What's currently being built or decided right now.*
 
-- Nothing actively in progress as of this entry — framework doc and roadmap just established. Next session should pick an item from Backlog below.
+- **Graph state:** Grades 12–6 authored at atomic grain — 221 skills, 497 edges, max chain depth 14. Stub boundary sits at **Grade 5**; 24 stub nodes remain across Grades 5–Pre-K.
+- **Integrity:** zero unresolved references, zero cycles, zero backward-in-time edges.
+- **Next pass:** decompose Grades 5–3 to atomic grain.
+- **Waiting on Doc:** the four §4b convention/content rulings, and confirmation that order of operations is a Grade 5 convention.
 
 ---
 
 ## Backlog / Open Items
 *Status options: Not Started / In Progress / Blocked / Done*
+
+### Curriculum & dependency graph
+
+| Item | Status |
+|---|---|
+| Decompose Grades 12–9 to atomic grain | Done — 2026-07-25 |
+| Decompose Grades 8–6 to atomic grain | Done — 2026-07-25 |
+| Decompose Grades 5–3 to atomic grain | Not Started — next pass |
+| Decompose Grades 2–Pre-K to atomic grain | Not Started |
+| Resolve the 2 conceptual-vs-sequential edges (midpoint ↔ mean, vertex/axis ↔ midpoint) | Done — 2026-07-25, encoded as `related_to` |
+| Rule on the 4 skills ambiguous between convention and content (`prerequisite-map.md` §4b) | Blocked — needs Doc's ruling; deferred 2026-07-25, all four stay modeled as content meanwhile |
+| Confirm order of operations as a Grade 5 convention | Blocked — needs Doc's confirmation; entered as `kind=convention` with a Grade 5 onset and no consumer edges |
+| Assign onset points to any further conventions named in the progression | Not Started |
+| Name a node for "letter as unknown" below Grade 6 | Not Started — surfaced by the G6 pass; *write an algebraic expression* is the highest-traffic authored node in the graph, but its real move has no earlier anchor |
+| Decide whether scientific notation (G8) earns its place | Not Started — authored because the progression names it, but it is terminal: nothing in Grades 9–12 uses it |
+| Apply the simple/certain/generalizable filter to the Linear Progression | Not Started — Doc's call; methods brought one at a time, not pre-filtered |
+| Rule on the §5 filter flags raised so far (synthetic division, special right triangles, quadratic formula ordering, long division) | Not Started — Doc's call |
+
+*Superseded: "Granular skill breakdowns below the current progression grain (if needed later)". That item was the parent of the whole decomposition effort and was still marked Not Started while the graph was already 179 nodes deep. Replaced by the per-band rows above.*
+
+### Framework layer
 
 | Item | Status |
 |---|---|
@@ -32,26 +75,47 @@ This file tracks *process* — decisions, progress, and open work. The framework
 | Symbolic language (numerals, operators) vs. conceptual language (more/less/same) — timeline distinction | Not Started |
 | Readiness markers — how to know a concept can be introduced with reasonable expectation of learning | Not Started |
 | Extension into post-12 reasoning (frontal lobe development continues to ~25) | Not Started |
-| Apply simple/certain/generalizable filter to the Linear Progression list | Not Started — Doc's call; methods brought one at a time |
-| Granular skill breakdowns below the current progression grain (if needed later) | Not Started |
+| Does the framework eventually warrant its own project, separate from the mathematics curriculum? | Not Started |
 
 ---
 
 ## Decision Log
 *Dated, one line per entry. Purpose: remember* why *a call was made, not just that it was.*
 
+*Entries marked **[reconstructed]** were recovered from file evidence — `framework.md` §Derived Principles and the `note` column of `skills.csv` — rather than transcribed from the session that produced them. They record rulings that were made and applied but never logged here.*
+
 - **2026-07-25** — Adopted Piagetian stages (S/PO/CO/FO/PF) as the developmental framework; agreed to treat stage *order* as fixed and stage *boundaries/timing* as fuzzy/personalized.
 - **2026-07-25** — Confirmed U.S. scope-and-sequence (roughly Common Core shape) as the baseline for the Linear Progression — not yet filtered for necessity.
 - **2026-07-25** — Established that Claude does not apply the simple/certain/generalizable filter unilaterally; user brings specific methods to evaluate.
 - **2026-07-25** — Decided to split process tracking (this file) from content (framework doc) rather than blend them.
 - **2026-07-25** — Scoped this project to foundational documentation only — no downstream content (games, lessons, marketing) inside this project.
+- **2026-07-25** — Split the single framework document into a premise layer (`framework.md`) and a development layer (`math-curriculum.md`), on revision rate: the premise changes rarely, the curriculum often. **[reconstructed]**
+- **2026-07-25** — Made `skills.csv` the single source of truth, holding *immediate* prerequisites only, with everything else generated. One edge, authored once; chains and traffic counts are derived, never hand-written. **[reconstructed]**
+- **2026-07-25** — Content dependency and level of mastery are separate axes. Recognition and transfer belong to mastery, not content; a dependency structure that absorbs them stops being able to answer sequencing questions. Mastery is out of scope for now and taken as implied. **[reconstructed]**
+- **2026-07-25** — The output-form principle: a skill that *produces* a result in some form does not depend on the skill that *transforms* that form. Where a form transformation genuinely gates something, the edge belongs on the downstream skill that needs that form as input. Derived from the √50 / distance-formula correction. **[reconstructed]**
+- **2026-07-25** — Skills become conventions once taught. A convention carries an *onset point*, not consumer edges: before onset it gates nothing, after onset it is in force across all subsequent work. Modeling one as a prerequisite would require an edge to every downstream skill that could ever produce that output form. **[reconstructed]**
+- **2026-07-25** — Pythagorean and distance-formula results may stand as an exact radical, an integer, or a decimal approximation. Radical simplification is not a gate on them. **[reconstructed]**
+- **2026-07-25** — Midpoint roots in the Grade 1 sense of partitioning into halves. Mean-as-average is an instructional resemblance used to *explain* it after Grade 6, not a prerequisite — encoded as `related_to`, not as an edge. **[reconstructed]**
+- **2026-07-25** — Standard deviation does not exist in Pre-K–12 content outside high-school statistics, and must not gate anything outside the statistics track. **[reconstructed]**
+- **2026-07-25** — Added mean to the progression at Grade 6, to anchor the midpoint-as-average resemblance. **[reconstructed]**
+- **2026-07-25** — Consolidated Open Items into this file. The three lists had drifted apart; the content documents now hold content only, per this file's own stated rule.
+- **2026-07-25** — Deferred the four §4b convention/content rulings rather than guessing. All four stay modeled as content, keeping their edges, until ruled on.
+- **2026-07-25** — When authoring a band, split a stub only where the halves have different prerequisites or different consumers — not for grain's own sake. Applied to transformations, integer exponents, and ratio; explicitly declined for rational-number operations, which the progression names as a single scope.
 
 ---
 
 ## Changelog
-*Dated summary of what changed in `math-curriculum-framework.md`.*
+*Dated summary of what changed across the project files.*
 
 - **2026-07-25** — Initial document created: Stage 1 (birth–early childhood), Stage 2 (Pre-K–12 concrete-to-abstract), Design Philosophy.
 - **2026-07-25** — Added Vision section (four-part arc) and updated Purpose statement.
 - **2026-07-25** — Added full Linear Progression, Pre-K through Grade 12, with Piagetian stage tags per skill.
-- **2026-07-25** — Reordered document so Open Items sits at the end, after completed content, for better top-to-bottom flow. (Open Items itself has since moved to this roadmap file.)
+- **2026-07-25** — Reordered document so Open Items sits at the end, after completed content, for better top-to-bottom flow.
+- **2026-07-25** — Split `math-curriculum-framework.md` into `framework.md` (premise) and `math-curriculum.md` (development). **[reconstructed]**
+- **2026-07-25** — Created `skills.csv`, `build.py`, and the generated `prerequisite-map.md`. Grades 12–9 authored at atomic grain — 179 skills. **[reconstructed]**
+- **2026-07-25** — Split the combined irrational-numbers stub into *evaluate a perfect square root* and *approximate an irrational root*, per the output-form principle. **[reconstructed]**
+- **2026-07-25** — Added the `kind` and `related_to` columns to `skills.csv`; added *mean* (Grade 6) and *partition into halves and fourths* (Grade 1). **[reconstructed]**
+- **2026-07-25** — Imported all project files into version control for the first time.
+- **2026-07-25** — Repaired `build.py`, which had drifted from `skills.csv` and would have deleted §4b on its next run. Added `related_to` handling, restored §4b generation from `kind`, made the §5 traffic figure computed instead of hardcoded (it read 90 against §1's 61), and derived the status and caveat text from the authoring frontier instead of hardcoded grade bands. The rebuild dropped backward-in-time edges from 2 to 0 — both had already been fixed in the CSV and were only mis-reported by the stale map.
+- **2026-07-25** — Authored Grades 8, 7, and 6 to atomic grain. 38 stubs authored plus 4 new nodes; 4 new stubs added at the receding boundary. Graph went 237 → 245 nodes, 179 → 221 authored, 388 → 497 edges, chain depth 12 → 14. Stub boundary moved from Grade 8 to Grade 5.
+- **2026-07-25** — Consolidated Open Items from `framework.md` and `math-curriculum.md` into this file's Backlog.

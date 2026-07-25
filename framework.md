@@ -182,12 +182,8 @@ onset model supplies machinery for a distinction the curriculum was already maki
 
 ---
 
-## Open Items — Framework Layer
+## Open Items
 
-*(not yet discussed in depth — next areas to work through)*
-
-- [ ] Pattern recognition & spatial reasoning — where they sit relative to number sense
-- [ ] Symbolic language (numerals, operators) vs. conceptual language (more/less/same) — timeline distinction
-- [ ] Readiness markers (how to know a concept can be introduced with reasonable expectation of learning)
-- [ ] Extension into post-12 reasoning (given frontal lobe development continues to ~25)
-- [ ] Does the framework eventually warrant its own project, separate from the mathematics curriculum?
+Open work for this layer is tracked in `ROADMAP.md` under **Backlog → Framework layer**.
+It used to be duplicated here; the two lists drifted apart, so this document now holds
+content only, per the roadmap's own stated rule.
