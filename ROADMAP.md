@@ -38,10 +38,10 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 ## Active Work
 *What's currently being built or decided right now.*
 
-- **Graph state:** Grades 12–6 authored at atomic grain — 221 skills, 497 edges, max chain depth 14. Stub boundary sits at **Grade 5**; 24 stub nodes remain across Grades 5–Pre-K.
-- **Integrity:** zero unresolved references, zero cycles, zero backward-in-time edges.
-- **Next pass:** decompose Grades 5–3 to atomic grain.
-- **Waiting on Doc:** the four §4b convention/content rulings, and confirmation that order of operations is a Grade 5 convention.
+- **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 280 skills, 595 edges, max chain depth 30. No stubs remain.
+- **Integrity:** zero unresolved references, zero cycles, zero backward-in-time edges, zero backward-developmental edges.
+- **Next pass:** no authoring outstanding. The work now shifts from building the graph to ruling on what it surfaced — see the Blocked rows below.
+- **Waiting on Doc:** the four §4b convention/content rulings; confirmation that order of operations is a Grade 5 convention; and the orphaned measurement strand.
 
 ---
 
@@ -54,16 +54,18 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 |---|---|
 | Decompose Grades 12–9 to atomic grain | Done — 2026-07-25 |
 | Decompose Grades 8–6 to atomic grain | Done — 2026-07-25 |
-| Decompose Grades 5–3 to atomic grain | Not Started — next pass |
-| Decompose Grades 2–Pre-K to atomic grain | Not Started |
+| Decompose Grades 5–3 to atomic grain | Done — 2026-07-25 |
+| Decompose Grades 2–Kindergarten–Pre-K to atomic grain | Done — 2026-07-25, including the Kindergarten band, which had no grade slot until this pass |
 | Resolve the 2 conceptual-vs-sequential edges (midpoint ↔ mean, vertex/axis ↔ midpoint) | Done — 2026-07-25, encoded as `related_to` |
 | Rule on the 4 skills ambiguous between convention and content (`prerequisite-map.md` §4b) | Blocked — needs Doc's ruling; deferred 2026-07-25, all four stay modeled as content meanwhile |
 | Confirm order of operations as a Grade 5 convention | Blocked — needs Doc's confirmation; entered as `kind=convention` with a Grade 5 onset and no consumer edges |
 | Assign onset points to any further conventions named in the progression | Not Started |
-| Name a node for "letter as unknown" below Grade 6 | Not Started — surfaced by the G6 pass; *write an algebraic expression* is the highest-traffic authored node in the graph, but its real move has no earlier anchor |
+| Name a node for "letter as unknown" below Grade 6 | Not Started — surfaced by the G6 pass; *write an algebraic expression* still has no earlier anchor for its actual move, even now that Pre-K–5 is authored |
+| Rule on the orphaned measurement strand | Blocked — needs Doc's ruling. Unit conversion (G4), perimeter (G3), money (G2) and telling time (G1) are the only orphaned skills below Grade 6, and all four are measurement/time/money. Either genuinely peripheral, or the progression under-connects them |
 | Decide whether scientific notation (G8) earns its place | Not Started — authored because the progression names it, but it is terminal: nothing in Grades 9–12 uses it |
 | Apply the simple/certain/generalizable filter to the Linear Progression | Not Started — Doc's call; methods brought one at a time, not pre-filtered |
 | Rule on the §5 filter flags raised so far (synthetic division, special right triangles, quadratic formula ordering, long division) | Not Started — Doc's call |
+| Decide whether Piagetian stage tags should be finer than per-band | Not Started — every skill currently inherits its band's tag from the progression; the readiness check is only as sharp as those tags |
 
 *Superseded: "Granular skill breakdowns below the current progression grain (if needed later)". That item was the parent of the whole decomposition effort and was still marked Not Started while the graph was already 179 nodes deep. Replaced by the per-band rows above.*
 
@@ -102,6 +104,12 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Deferred the four §4b convention/content rulings rather than guessing. All four stay modeled as content, keeping their edges, until ruled on.
 - **2026-07-25** — When authoring a band, split a stub only where the halves have different prerequisites or different consumers — not for grain's own sake. Applied to transformations, integer exponents, and ratio; explicitly declined for rational-number operations, which the progression names as a single scope.
 
+- **2026-07-25** — Pre-K → grade -1 and Kindergarten → grade 0, so Grades 1–12 keep their numbers and no existing ID or edge moves. Kindergarten previously had no grade slot at all despite being a named band with ~10 skills.
+- **2026-07-25** — Concrete-to-abstract movement is modeled as *separate nodes per phase*, chained by prerequisite, rather than as one node with a note. Applied where the progression or `framework.md` names a concrete and an abstract form explicitly — not invented for every skill.
+- **2026-07-25** — The graph's floor is Pre-K. Pre-K skills are roots. Where a root is honestly non-mathematical (positional language, numeral recognition — both Stage 1 language development), that is recorded in the `note` column rather than modeled as a node.
+- **2026-07-25** — Added a Piagetian `stage` column and a matching integrity check: a prerequisite may never require a later developmental stage than the skill depending on it. Where the progression hedges ("CO transitioning to FO", "FO/PF"), the **minimum** stage named is recorded, per the Key's definition of the tag as a minimum requirement.
+- **2026-07-25** — Rank load-bearing skills by *direct uses* rather than total downstream. Completing the graph made total-downstream count measure proximity to the root instead of importance; both rankings are now generated, with the caveat stating which answers which question.
+
 ---
 
 ## Changelog
@@ -119,3 +127,6 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Repaired `build.py`, which had drifted from `skills.csv` and would have deleted §4b on its next run. Added `related_to` handling, restored §4b generation from `kind`, made the §5 traffic figure computed instead of hardcoded (it read 90 against §1's 61), and derived the status and caveat text from the authoring frontier instead of hardcoded grade bands. The rebuild dropped backward-in-time edges from 2 to 0 — both had already been fixed in the CSV and were only mis-reported by the stale map.
 - **2026-07-25** — Authored Grades 8, 7, and 6 to atomic grain. 38 stubs authored plus 4 new nodes; 4 new stubs added at the receding boundary. Graph went 237 → 245 nodes, 179 → 221 authored, 388 → 497 edges, chain depth 12 → 14. Stub boundary moved from Grade 8 to Grade 5.
 - **2026-07-25** — Consolidated Open Items from `framework.md` and `math-curriculum.md` into this file's Backlog.
+- **2026-07-25** — Added Kindergarten to the grade encoding (Pre-K → -1, K → 0) and a `stage` column to `skills.csv`, with a `build.py` check for edges that run backward developmentally. The check came up clean across all 497 existing edges.
+- **2026-07-25** — Authored Pre-K through Grade 5 to atomic grain. 24 stubs authored in place plus 35 new nodes, including the entire Kindergarten band. Graph went 245 → 280 nodes, 221 → 280 authored, 497 → 595 edges, chain depth 14 → 30. **No stubs remain — the graph is complete.**
+- **2026-07-25** — Reworked §1 to rank by direct uses as well as total downstream, and excluded conventions from the terminal-skills list since they are terminal by construction rather than orphaned.
