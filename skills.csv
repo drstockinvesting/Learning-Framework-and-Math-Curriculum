@@ -1,0 +1,238 @@
+id|grade|topic|skill|prereqs|related_to|kind|status|note
+g12p.trig.verify_identities|12|Precalculus: Advanced Trigonometry|Verify a trigonometric identity|g11.trig.pythag_identities;g11.trig.sum_diff_identities;g11.rat.simplify_by_factoring||content|authored|
+g12p.trig.half_angle|12|Precalculus: Advanced Trigonometry|Apply half-angle and power-reducing identities|g11.trig.double_angle;g11.rad.simplify_radical||content|authored|
+g12p.trig.inverse_fns|12|Precalculus: Advanced Trigonometry|Define inverse trig functions with restricted domains|g11.trig.graph_sine_cosine;g11.explog.graph_log_as_inverse;g9.fn.domain_range_from_graph||content|authored|Inverse-with-domain-restriction is the same move as log-as-inverse
+g12p.trig.solve_general|12|Precalculus: Advanced Trigonometry|Solve a trig equation over all real numbers (general solution)|g11.trig.solve_over_interval;g11.trig.coterminal_angles||content|authored|
+g12p.trig.sinusoidal_model|12|Precalculus: Advanced Trigonometry|Model periodic phenomena with a sinusoid|g11.trig.graph_sine_cosine;g8.lin.interpret_rate_in_context||content|authored|
+g12p.polar.plot_point|12|Precalculus: Polar Coordinates|Plot a point given (r, theta)|g11.trig.radian_conversion;g11.trig.standard_position;g5.coord.plot_point||content|authored|
+g12p.polar.convert|12|Precalculus: Polar Coordinates|Convert between polar and rectangular coordinates|g12p.polar.plot_point;g10.trig.side_from_ratio;g10.coord.distance_formula||content|authored|
+g12p.polar.graph_equation|12|Precalculus: Polar Coordinates|Graph a polar equation|g12p.polar.plot_point;g11.trig.evaluate_special_angles||content|authored|
+g12p.conic.parabola_eq|12|Precalculus: Conic Sections|Write the equation of a parabola from focus and directrix|g10.coord.distance_formula;g9.quad.vertex_axis;g9.quad.complete_square||content|authored|
+g12p.conic.ellipse_hyperbola_eq|12|Precalculus: Conic Sections|Write the equation of an ellipse or hyperbola from foci and vertices|g10.coord.distance_formula;g10.trig.pythagorean_theorem;g9.quad.complete_square||content|authored|
+g12p.conic.from_general_form|12|Precalculus: Conic Sections|Identify a conic from general form and convert to standard form|g9.quad.complete_square;g9.poly.factor_gcf||content|authored|
+g12p.lim.numeric_graphic|12|Precalculus: Limits|Estimate a limit from a table or graph|g9.fn.evaluate_function;g11.poly.end_behavior||content|authored|
+g12p.lim.direct_substitution|12|Precalculus: Limits|Evaluate a limit by direct substitution|g9.fn.evaluate_function;g12p.lim.continuity||content|authored|
+g12p.lim.by_factoring|12|Precalculus: Limits|Evaluate a limit by factoring and simplifying|g11.rat.simplify_by_factoring;g9.poly.factor_trinomial_a1||content|authored|
+g12p.lim.one_sided|12|Precalculus: Limits|Evaluate one-sided limits|g12p.lim.numeric_graphic;g11.rat.asymptotes_holes||content|authored|
+g12p.lim.at_infinity|12|Precalculus: Limits|Evaluate limits at infinity / describe end behavior|g11.poly.end_behavior;g11.rat.asymptotes_holes||content|authored|
+g12p.lim.continuity|12|Precalculus: Limits|Determine continuity at a point and classify discontinuities|g12p.lim.one_sided;g11.rat.domain_restrictions||content|authored|
+g12p.lim.avg_vs_inst_rate|12|Precalculus: Limits|Distinguish average from instantaneous rate of change|g8.lin.slope_from_two_points;g8.lin.interpret_rate_in_context;g12p.lim.numeric_graphic||content|authored|The conceptual hinge of the whole calculus track
+g12p.lim.derivative_definition|12|Precalculus: Limits|State the limit definition of the derivative|g12p.lim.avg_vs_inst_rate;g12p.lim.by_factoring;g9.fn.function_notation_in_context||content|authored|
+g12c.der.from_definition|12|Calculus: Derivatives|Compute a derivative from the limit definition|g12p.lim.derivative_definition;g9.poly.multiply_poly_poly||content|authored|
+g12c.der.power_rule|12|Calculus: Derivatives|Apply the power rule|g12c.der.from_definition;g9.exp.power_of_power||content|authored|
+g12c.der.product_quotient|12|Calculus: Derivatives|Apply the product and quotient rules|g12c.der.power_rule;g11.rat.multiply_divide||content|authored|
+g12c.der.chain_rule|12|Calculus: Derivatives|Apply the chain rule|g12c.der.power_rule;g9.fn.evaluate_function||content|authored|Composition is the prerequisite concept; composition is thin in G9-11 as written
+g12c.der.transcendental|12|Calculus: Derivatives|Differentiate trig, exponential, and logarithmic functions|g12c.der.chain_rule;g11.trig.graph_sine_cosine;g11.explog.log_properties||content|authored|
+g12c.der.interpret_rate|12|Calculus: Derivatives|Interpret a derivative as a rate in context|g12p.lim.avg_vs_inst_rate;g8.lin.interpret_rate_in_context||content|authored|
+g12c.der.related_rates|12|Calculus: Derivatives|Solve a related-rates problem|g12c.der.chain_rule;g12c.der.interpret_rate;g7.prop.constant_of_proportionality||content|authored|
+g12c.der.optimization|12|Calculus: Derivatives|Solve an optimization problem|g12c.der.power_rule;g9.quad.vertex_axis;g10.area.surface_area_solids||content|authored|
+g12c.der.curve_sketching|12|Calculus: Derivatives|Sketch a curve using first and second derivatives|g12c.der.power_rule;g11.poly.sketch_from_zeros||content|authored|
+g12c.int.antiderivative|12|Calculus: Integrals|Find an antiderivative|g12c.der.power_rule;g3.mult.division_as_inverse||content|authored|Antidifferentiation is the inverse-operation pattern again
+g12c.int.riemann_sum|12|Calculus: Integrals|Express a definite integral as a limit of Riemann sums|g12p.lim.at_infinity;g11.seq.sum_finite_arithmetic;g3.area.area_as_multiplication||content|authored|
+g12c.int.ftc|12|Calculus: Integrals|Apply the Fundamental Theorem of Calculus|g12c.int.antiderivative;g12c.int.riemann_sum||content|authored|
+g12c.int.area_between_curves|12|Calculus: Integrals|Compute area between two curves|g12c.int.ftc;g6.geo.composite_area||content|authored|
+g12s.desc.shape_center_spread|12|Statistics: Descriptive|Describe a distribution by shape, center, and spread|g6.stat.variability;g6.stat.distributions||content|authored|
+g12s.desc.mean_sd|12|Statistics: Descriptive|Compute and interpret mean and standard deviation|g6.stat.variability;g5.dec.four_operations;g8.num.approximate_irrational_root||content|authored|Standard deviation does not exist in Pre-K-12 content outside high-school statistics (user, 2026-07-25). Must not gate anything outside the statistics track
+g12s.norm.z_scores|12|Statistics: Normal Model|Compute z-scores and use the normal model|g12s.desc.mean_sd;g7.prop.solve_proportion||content|authored|
+g12s.samp.methods_bias|12|Statistics: Sampling|Identify sampling methods and sources of bias|g7.stat.sampling;g7.stat.inference_from_sample||content|authored|
+g12s.samp.sampling_distribution|12|Statistics: Sampling|Describe a sampling distribution and apply the Central Limit Theorem|g12s.desc.shape_center_spread;g12s.samp.methods_bias;g7.prob.probability_models||content|authored|
+g12s.inf.confidence_interval|12|Statistics: Inference|Construct and interpret a confidence interval|g12s.samp.sampling_distribution;g12s.norm.z_scores;g7.eq.solve_inequality||content|authored|
+g12s.inf.hypothesis_test_logic|12|Statistics: Inference|State hypotheses and interpret a p-value|g12s.samp.sampling_distribution;g10.logic.conditional_statements;g10.logic.counterexample||content|authored|Hypothesis testing is proof by contradiction wearing a statistics costume
+g12s.inf.t_test|12|Statistics: Inference|Carry out a t-test for a mean|g12s.inf.hypothesis_test_logic;g12s.norm.z_scores||content|authored|
+g12s.reg.least_squares_line|12|Statistics: Regression|Compute and interpret a least-squares regression line|g8.lin.slope_from_two_points;g9.lin.slope_intercept_from_point;g8.lin.interpret_rate_in_context||content|authored|
+g12s.reg.correlation|12|Statistics: Regression|Interpret r and r-squared|g12s.reg.least_squares_line;g12s.desc.mean_sd||content|authored|
+g12s.reg.residuals|12|Statistics: Regression|Construct and read a residual plot|g12s.reg.least_squares_line;g2.data.read_bar_graph||content|authored|
+g12s.reg.extrapolation|12|Statistics: Regression|Recognize the limits of extrapolation|g12s.reg.least_squares_line;g10.logic.counterexample||content|authored|
+g11.poly.classify_degree|11|Algebra II: Polynomial Functions|Classify a polynomial by degree and leading coefficient|g9.poly.add_subtract;g8.exp.integer_exponent_rules||content|authored|
+g11.poly.end_behavior|11|Algebra II: Polynomial Functions|Determine end behavior from degree and leading coefficient|g11.poly.classify_degree;g6.ns.negative_numbers||content|authored|
+g11.poly.zeros_by_factoring|11|Algebra II: Polynomial Functions|Find zeros of a higher-degree polynomial by factoring|g9.poly.factor_by_grouping;g9.quad.solve_by_factoring;g9.poly.factor_gcf||content|authored|
+g11.poly.long_division|11|Algebra II: Polynomial Functions|Divide polynomials by long division|g4.div.multi_digit_division;g9.poly.multiply_poly_poly;g9.poly.add_subtract||content|authored|Direct structural extension of numeric long division
+g11.poly.synthetic_division|11|Algebra II: Polynomial Functions|Divide by a linear factor using synthetic division|g11.poly.long_division||content|authored|FILTER FLAG - see flags section
+g11.poly.remainder_factor_theorem|11|Algebra II: Polynomial Functions|Apply the remainder and factor theorems|g11.poly.long_division;g9.fn.evaluate_function||content|authored|
+g11.poly.multiplicity|11|Algebra II: Polynomial Functions|Determine multiplicity and its effect on the graph|g11.poly.zeros_by_factoring;g9.quad.graph_parabola||content|authored|
+g11.poly.sketch_from_zeros|11|Algebra II: Polynomial Functions|Sketch a polynomial graph from zeros and end behavior|g11.poly.end_behavior;g11.poly.multiplicity;g5.coord.plot_point||content|authored|
+g11.poly.count_roots|11|Algebra II: Polynomial Functions|Count roots using the Fundamental Theorem of Algebra|g11.poly.classify_degree;g11.poly.multiplicity||content|authored|
+g11.rat.simplify_by_factoring|11|Algebra II: Rational Functions|Simplify a rational expression by factoring|g9.poly.factor_trinomial_a1;g9.poly.factor_gcf;g4.frac.equivalent_fractions||ambiguous|authored|Same operation as reducing a numeric fraction
+g11.rat.multiply_divide|11|Algebra II: Rational Functions|Multiply and divide rational expressions|g11.rat.simplify_by_factoring;g6.ns.divide_fraction_by_fraction||content|authored|
+g11.rat.add_subtract_lcd|11|Algebra II: Rational Functions|Add and subtract rational expressions using a common denominator|g5.frac.add_unlike_denominators;g11.rat.simplify_by_factoring||content|authored|
+g11.rat.domain_restrictions|11|Algebra II: Rational Functions|Identify domain restrictions|g11.rat.simplify_by_factoring;g9.fn.domain_range_from_graph;g9.quad.solve_by_factoring||content|authored|
+g11.rat.asymptotes_holes|11|Algebra II: Rational Functions|Identify vertical and horizontal asymptotes and holes|g11.rat.domain_restrictions;g11.poly.end_behavior||content|authored|
+g11.rat.solve_equation_extraneous|11|Algebra II: Rational Functions|Solve a rational equation and check for extraneous solutions|g11.rat.add_subtract_lcd;g11.rat.domain_restrictions;g7.prop.solve_proportion||content|authored|
+g11.rad.simplify_radical|11|Algebra II: Radical Functions|Simplify a radical expression to exact simplified form|g8.num.irrational_numbers;g8.num.evaluate_perfect_square_root;g9.poly.factor_gcf||convention|authored|REPRESENTATION REFINEMENT, not an answer gate. Converts sqrt(50) to 5*sqrt(2) - a simplified but still exact form. Nothing that merely produces a radical output depends on this
+g11.rad.rationalize_denominator|11|Algebra II: Radical Functions|Rationalize a denominator|g11.rad.simplify_radical;g9.poly.multiply_poly_poly||convention|authored|
+g11.rad.rational_exponents|11|Algebra II: Radical Functions|Convert between radical and rational-exponent form|g11.rad.simplify_radical;g9.exp.power_of_power;g8.exp.integer_exponent_rules||ambiguous|authored|
+g11.rad.solve_equation_extraneous|11|Algebra II: Radical Functions|Solve a radical equation and check for extraneous solutions|g11.rad.simplify_radical;g9.quad.solve_by_square_roots||content|authored|
+g11.explog.evaluate_exponential|11|Algebra II: Exponential & Logarithmic|Evaluate an exponential function|g8.exp.integer_exponent_rules;g9.fn.evaluate_function||content|authored|
+g11.explog.graph_exponential|11|Algebra II: Exponential & Logarithmic|Graph exponential growth and decay including the asymptote|g11.explog.evaluate_exponential;g5.coord.plot_point||content|authored|
+g11.explog.growth_vs_decay|11|Algebra II: Exponential & Logarithmic|Identify growth versus decay from the base|g11.explog.graph_exponential;g4.frac.compare_fractions||content|authored|
+g11.explog.convert_exp_log_form|11|Algebra II: Exponential & Logarithmic|Convert between exponential and logarithmic form|g3.mult.division_as_inverse;g11.explog.evaluate_exponential||content|authored|Load-bearing: this IS the inverse-operation concept from G3
+g11.explog.evaluate_log|11|Algebra II: Exponential & Logarithmic|Evaluate a logarithm|g11.explog.convert_exp_log_form||content|authored|
+g11.explog.log_properties|11|Algebra II: Exponential & Logarithmic|Apply product, quotient, and power properties of logarithms|g11.explog.evaluate_log;g8.exp.integer_exponent_rules||content|authored|
+g11.explog.solve_exponential_eq|11|Algebra II: Exponential & Logarithmic|Solve an exponential equation using logarithms|g11.explog.log_properties;g9.lin.solve_both_sides||content|authored|
+g11.explog.solve_log_eq|11|Algebra II: Exponential & Logarithmic|Solve a logarithmic equation and check the domain|g11.explog.log_properties;g11.explog.convert_exp_log_form||content|authored|
+g11.explog.graph_log_as_inverse|11|Algebra II: Exponential & Logarithmic|Graph a logarithm as the inverse of an exponential|g11.explog.convert_exp_log_form;g11.explog.graph_exponential||content|authored|
+g11.explog.model_growth_decay|11|Algebra II: Exponential & Logarithmic|Model compound interest and half-life|g11.explog.solve_exponential_eq;g7.prop.percent_problems||content|authored|
+g11.seq.identify_type|11|Algebra II: Sequences & Series|Identify a sequence as arithmetic, geometric, or neither|pk.pattern.extend_repeating;g2.mult.repeated_addition;g3.mult.multiplication_facts||content|authored|Root is Pre-K pattern extension
+g11.seq.explicit_arithmetic|11|Algebra II: Sequences & Series|Write an explicit formula for an arithmetic sequence|g11.seq.identify_type;g8.lin.slope_from_two_points;g9.lin.slope_intercept_from_point||content|authored|Arithmetic sequence is a discrete linear function
+g11.seq.recursive_formula|11|Algebra II: Sequences & Series|Write a recursive formula|g11.seq.identify_type;g9.fn.function_notation_in_context||content|authored|
+g11.seq.explicit_geometric|11|Algebra II: Sequences & Series|Write an explicit formula for a geometric sequence|g11.seq.identify_type;g11.explog.evaluate_exponential||content|authored|Geometric sequence is a discrete exponential function
+g11.seq.nth_term|11|Algebra II: Sequences & Series|Find the nth term of a sequence|g11.seq.explicit_arithmetic;g11.seq.explicit_geometric||content|authored|
+g11.seq.sum_finite_arithmetic|11|Algebra II: Sequences & Series|Sum a finite arithmetic series|g11.seq.explicit_arithmetic;g2.mult.repeated_addition||content|authored|
+g11.seq.sum_finite_geometric|11|Algebra II: Sequences & Series|Sum a finite geometric series|g11.seq.explicit_geometric;g9.poly.factor_gcf||content|authored|
+g11.seq.infinite_geometric|11|Algebra II: Sequences & Series|Evaluate an infinite geometric series when the ratio is less than one|g11.seq.sum_finite_geometric;g4.frac.compare_fractions||content|authored|Informal limit concept - precedes G12 limits
+g11.seq.sigma_notation|11|Algebra II: Sequences & Series|Read and write sigma notation|g11.seq.nth_term;g6.expr.evaluate_expression||content|authored|
+g11.trig.radian_conversion|11|Algebra II: Trigonometric Functions|Convert between degrees and radians|g7.geo.circle_circumference;g7.prop.solve_proportion||content|authored|
+g11.trig.standard_position|11|Algebra II: Trigonometric Functions|Place an angle in standard position|g11.trig.radian_conversion;g5.coord.plot_point;g4.geo.angle_types||content|authored|
+g11.trig.coterminal_angles|11|Algebra II: Trigonometric Functions|Find coterminal angles|g11.trig.standard_position||content|authored|
+g11.trig.unit_circle_definition|11|Algebra II: Trigonometric Functions|Define the trig functions on the unit circle|g10.trig.define_ratios;g10.geo.similarity_aa;g10.trig.pythagorean_theorem;g11.trig.standard_position||content|authored|Similarity is the justification that ratios are size-independent
+g11.trig.evaluate_special_angles|11|Algebra II: Trigonometric Functions|Evaluate trig functions at special angles|g11.trig.unit_circle_definition;g10.trig.special_right_triangles||content|authored|
+g11.trig.reference_angles|11|Algebra II: Trigonometric Functions|Use quadrant signs and reference angles|g11.trig.unit_circle_definition;g6.ns.negative_numbers||content|authored|
+g11.trig.graph_sine_cosine|11|Algebra II: Trigonometric Functions|Graph sine and cosine with amplitude, period, phase shift, and midline|g11.trig.evaluate_special_angles;g8.geo.transformations;g9.lin.graph_from_slope_intercept||content|authored|Transformations of graphs trace to G8 geometric transformations
+g11.trig.graph_tangent|11|Algebra II: Trigonometric Functions|Graph the tangent function|g11.trig.graph_sine_cosine;g11.rat.asymptotes_holes||content|authored|
+g11.trig.pythag_identities|11|Algebra II: Trigonometric Functions|Apply the Pythagorean identities|g11.trig.unit_circle_definition;g10.trig.pythagorean_theorem||content|authored|
+g11.trig.sum_diff_identities|11|Algebra II: Trigonometric Functions|Apply sum and difference identities|g11.trig.unit_circle_definition;g9.poly.multiply_poly_poly||content|authored|
+g11.trig.double_angle|11|Algebra II: Trigonometric Functions|Apply double-angle identities|g11.trig.sum_diff_identities||content|authored|
+g11.trig.solve_over_interval|11|Algebra II: Trigonometric Functions|Solve a trig equation over a given interval|g11.trig.reference_angles;g9.quad.solve_by_factoring;g11.trig.pythag_identities||content|authored|
+g11.trig.law_of_sines|11|Algebra II: Trigonometric Functions|Apply the Law of Sines|g10.trig.define_ratios;g10.geo.triangle_angle_sum;g7.prop.solve_proportion||content|authored|
+g11.trig.law_of_cosines|11|Algebra II: Trigonometric Functions|Apply the Law of Cosines|g11.trig.law_of_sines;g10.trig.pythagorean_theorem||content|authored|Generalization of the Pythagorean theorem
+g10.logic.conditional_statements|10|Geometry: Logic & Proof|State a conditional and identify hypothesis and conclusion|g6.expr.write_expression||content|authored|Weak numeric prerequisite - this is a language skill, roots in Stage 1 language development
+g10.logic.converse_inverse_contrapositive|10|Geometry: Logic & Proof|Form the converse, inverse, and contrapositive|g10.logic.conditional_statements||content|authored|
+g10.logic.law_of_detachment|10|Geometry: Logic & Proof|Apply the law of detachment|g10.logic.conditional_statements||content|authored|
+g10.logic.law_of_syllogism|10|Geometry: Logic & Proof|Apply the law of syllogism|g10.logic.law_of_detachment||content|authored|
+g10.logic.counterexample|10|Geometry: Logic & Proof|Construct a counterexample to disprove a claim|g10.logic.conditional_statements||content|authored|
+g10.logic.inductive_vs_deductive|10|Geometry: Logic & Proof|Distinguish inductive from deductive reasoning|g10.logic.counterexample;g10.logic.law_of_syllogism;pk.pattern.extend_repeating||content|authored|This is the framework's conscious-awareness milestone - see flags
+g10.logic.justify_step|10|Geometry: Logic & Proof|Justify a step by citing a definition, postulate, or theorem|g10.logic.law_of_detachment||content|authored|
+g10.logic.two_column_proof|10|Geometry: Logic & Proof|Write a two-column proof|g10.logic.justify_step;g10.logic.law_of_syllogism||content|authored|
+g10.logic.paragraph_flow_proof|10|Geometry: Logic & Proof|Write a paragraph or flow proof|g10.logic.two_column_proof||content|authored|
+g10.geo.congruence_criteria|10|Geometry: Congruence & Similarity|Apply SSS, SAS, ASA, AAS, and HL|g8.geo.congruence;g10.logic.justify_step||content|authored|
+g10.geo.congruence_statements|10|Geometry: Congruence & Similarity|Write congruence statements with correct correspondence|g10.geo.congruence_criteria||content|authored|
+g10.geo.cpctc|10|Geometry: Congruence & Similarity|Apply CPCTC|g10.geo.congruence_statements;g10.logic.two_column_proof||content|authored|
+g10.geo.similarity_aa|10|Geometry: Congruence & Similarity|Apply AA, SSS, and SAS similarity criteria|g8.geo.similarity;g10.geo.congruence_criteria||content|authored|
+g10.geo.similar_proportion|10|Geometry: Congruence & Similarity|Set up and solve a proportion from similar figures|g10.geo.similarity_aa;g7.prop.solve_proportion||content|authored|
+g10.geo.scale_factor_ratios|10|Geometry: Congruence & Similarity|Apply scale factor to length, area, and volume ratios|g10.geo.similar_proportion;g7.geo.scale_drawings;g5.vol.volume_as_multiplication||content|authored|
+g10.geo.triangle_angle_sum|10|Geometry: Triangles & Polygons|Apply the triangle angle sum|g7.geo.angle_relationships;g10.logic.justify_step||content|authored|
+g10.geo.exterior_angle|10|Geometry: Triangles & Polygons|Apply the exterior angle theorem|g10.geo.triangle_angle_sum||content|authored|
+g10.geo.triangle_inequality|10|Geometry: Triangles & Polygons|Apply the triangle inequality|g7.eq.solve_inequality;g10.logic.counterexample||content|authored|
+g10.geo.isosceles_theorems|10|Geometry: Triangles & Polygons|Apply isosceles triangle theorems|g10.geo.congruence_criteria;g10.geo.triangle_angle_sum||content|authored|
+g10.geo.midsegment|10|Geometry: Triangles & Polygons|Apply the midsegment theorem|g10.geo.similarity_aa;g10.coord.midpoint_formula||content|authored|
+g10.geo.concurrency_points|10|Geometry: Triangles & Polygons|Identify centroid, incenter, circumcenter, and orthocenter|g10.geo.midsegment;g10.logic.justify_step||content|authored|
+g10.geo.polygon_angle_sums|10|Geometry: Triangles & Polygons|Compute interior and exterior angle sums of polygons|g10.geo.triangle_angle_sum;g3.geo.categorize_by_attributes||content|authored|
+g10.geo.quadrilateral_properties|10|Geometry: Triangles & Polygons|Apply properties of parallelograms, rectangles, rhombi, and trapezoids|g10.geo.congruence_criteria;g10.geo.polygon_angle_sums;g4.geo.classify_by_angle_side||content|authored|
+g10.geo.circle_angles|10|Geometry: Circles|Apply central and inscribed angle theorems|g7.geo.circle_circumference;g10.geo.triangle_angle_sum||content|authored|
+g10.geo.chord_tangent_secant|10|Geometry: Circles|Apply chord, tangent, and secant relationships|g10.geo.circle_angles;g10.geo.similar_proportion||content|authored|
+g10.geo.arc_sector|10|Geometry: Circles|Compute arc length and sector area|g7.geo.circle_area;g7.prop.solve_proportion;g3.frac.fraction_of_whole||content|authored|
+g10.trig.pythagorean_theorem|10|Geometry: Right Triangle Trigonometry|Apply the Pythagorean theorem to find a missing side|g8.geo.pythagorean_theorem;g8.num.evaluate_perfect_square_root;g8.num.approximate_irrational_root||content|authored|Answer may be left as an exact radical, an integer, or a decimal approximation - does NOT require radical simplification (user correction 2026-07-25)
+g10.trig.pythagorean_converse|10|Geometry: Right Triangle Trigonometry|Apply the converse of the Pythagorean theorem|g10.trig.pythagorean_theorem;g10.logic.converse_inverse_contrapositive||content|authored|
+g10.trig.special_right_triangles|10|Geometry: Right Triangle Trigonometry|Apply 45-45-90 and 30-60-90 relationships|g10.trig.pythagorean_theorem;g10.geo.isosceles_theorems||content|authored|
+g10.trig.define_ratios|10|Geometry: Right Triangle Trigonometry|Define sine, cosine, and tangent as side ratios|g10.geo.similarity_aa;g6.ratio.ratio_concept||content|authored|
+g10.trig.side_from_ratio|10|Geometry: Right Triangle Trigonometry|Solve for a side using a trig ratio|g10.trig.define_ratios;g9.lin.solve_literal_equation||content|authored|
+g10.trig.angle_from_inverse|10|Geometry: Right Triangle Trigonometry|Solve for an angle using an inverse trig function|g10.trig.side_from_ratio;g3.mult.division_as_inverse||content|authored|
+g10.trig.elevation_depression|10|Geometry: Right Triangle Trigonometry|Solve applied angle-of-elevation and depression problems|g10.trig.side_from_ratio;g10.trig.angle_from_inverse||content|authored|
+g10.coord.distance_formula|10|Geometry: Coordinate Geometry|Apply the distance formula|g8.geo.pythagorean_theorem;g5.coord.plot_point;g6.expr.evaluate_expression;g8.num.evaluate_perfect_square_root;g8.num.approximate_irrational_root||content|authored|Distance formula is the Pythagorean theorem, not a separate fact. Real demands are: recognize the task as diagonal distance, symbolize, substitute. Output form may be exact radical, integer, or decimal (user correction 2026-07-25)
+g10.coord.midpoint_formula|10|Geometry: Coordinate Geometry|Apply the midpoint formula|g5.coord.plot_point;g1.geo.partition_halves_fourths|g6.stat.mean|content|authored|Geometric/measurement sense: halfway between. Roots in G1 partitioning into halves. At higher grades, after mean is taught (G6), midpoint is EXPLAINED as the average of two values - a resemblance used instructionally, not a gate (user, 2026-07-25)
+g10.coord.circle_equation|10|Geometry: Coordinate Geometry|Write the equation of a circle from center and radius|g10.coord.distance_formula;g9.quad.complete_square||content|authored|
+g10.coord.coordinate_proof|10|Geometry: Coordinate Geometry|Prove properties of figures using coordinates|g10.coord.distance_formula;g10.coord.midpoint_formula;g9.lin.parallel_perpendicular_slopes;g10.logic.two_column_proof||content|authored|
+g10.coord.partition_segment|10|Geometry: Coordinate Geometry|Partition a segment in a given ratio|g10.coord.midpoint_formula;g6.ratio.ratio_concept||content|authored|
+g10.area.polygon_area|10|Geometry: Area & Volume|Compute area of triangles, quadrilaterals, and regular polygons|g6.geo.composite_area;g10.geo.polygon_angle_sums;g10.trig.special_right_triangles||content|authored|
+g10.area.surface_area_solids|10|Geometry: Area & Volume|Compute surface area of prisms, cylinders, pyramids, cones, and spheres|g6.geo.surface_area;g10.area.polygon_area||content|authored|
+g10.area.volume_solids|10|Geometry: Area & Volume|Compute volume of prisms, cylinders, pyramids, cones, and spheres|g6.geo.volume_composite;g10.area.polygon_area||content|authored|
+g10.area.composite_solids|10|Geometry: Area & Volume|Compute surface area and volume of composite solids|g10.area.volume_solids;g10.area.surface_area_solids||content|authored|
+g10.area.cross_sections|10|Geometry: Area & Volume|Identify cross sections of solids|g10.area.volume_solids;g1.geo.compose_shapes||content|authored|
+g9.lin.solve_both_sides|9|Algebra I: Linear Equations|Solve a linear equation with the variable on both sides|g7.eq.multi_step_equations||content|authored|
+g9.lin.solve_with_distribution|9|Algebra I: Linear Equations|Solve a linear equation requiring distribution|g9.lin.solve_both_sides;g6.expr.write_expression||content|authored|
+g9.lin.solve_literal_equation|9|Algebra I: Linear Equations|Solve a literal equation for a specified variable|g9.lin.solve_with_distribution;g7.prop.constant_of_proportionality||content|authored|
+g9.lin.slope_intercept_from_point|9|Algebra I: Linear Functions|Write an equation in slope-intercept form from a slope and a point|g8.lin.slope_from_two_points;g8.lin.solve_linear_equation||content|authored|
+g9.lin.point_slope_form|9|Algebra I: Linear Functions|Write an equation in point-slope form|g9.lin.slope_intercept_from_point||content|authored|
+g9.lin.convert_forms|9|Algebra I: Linear Functions|Convert among slope-intercept, point-slope, and standard form|g9.lin.point_slope_form;g9.lin.solve_literal_equation||ambiguous|authored|
+g9.lin.graph_from_slope_intercept|9|Algebra I: Linear Functions|Graph a line from slope-intercept form|g8.lin.graph_linear_function;g5.coord.plot_point||content|authored|
+g9.lin.intercepts_algebraically|9|Algebra I: Linear Functions|Find x- and y-intercepts algebraically|g9.lin.solve_both_sides;g9.lin.graph_from_slope_intercept||content|authored|
+g9.lin.parallel_perpendicular_slopes|9|Algebra I: Linear Functions|Determine parallel and perpendicular relationships from slopes|g8.lin.slope_from_two_points;g6.ns.negative_numbers;g6.ns.divide_fraction_by_fraction||content|authored|
+g9.sys.solve_by_graphing|9|Algebra I: Systems|Solve a two-variable system by graphing|g8.sys.two_variable_systems;g9.lin.graph_from_slope_intercept||content|authored|
+g9.sys.solve_by_substitution|9|Algebra I: Systems|Solve a two-variable system by substitution|g8.sys.two_variable_systems;g9.lin.solve_literal_equation||content|authored|
+g9.sys.solve_by_elimination|9|Algebra I: Systems|Solve a two-variable system by elimination|g9.sys.solve_by_substitution;g9.lin.convert_forms||content|authored|
+g9.sys.classify_solutions|9|Algebra I: Systems|Classify a system as having one, none, or infinitely many solutions|g9.sys.solve_by_graphing;g9.lin.parallel_perpendicular_slopes||content|authored|
+g9.ineq.graph_two_variable|9|Algebra I: Inequalities|Graph a two-variable linear inequality|g7.eq.solve_inequality;g9.lin.graph_from_slope_intercept||content|authored|
+g9.ineq.graph_system|9|Algebra I: Inequalities|Graph a system of linear inequalities|g9.ineq.graph_two_variable;g9.sys.solve_by_graphing||content|authored|
+g9.exp.product_of_powers|9|Algebra I: Exponents|Apply the product of powers rule|g8.exp.integer_exponent_rules;g2.mult.repeated_addition||content|authored|
+g9.exp.quotient_of_powers|9|Algebra I: Exponents|Apply the quotient of powers rule|g9.exp.product_of_powers;g3.mult.division_as_inverse||content|authored|
+g9.exp.power_of_power|9|Algebra I: Exponents|Apply the power of a power rule|g9.exp.product_of_powers;g3.mult.multiplication_facts||content|authored|
+g9.exp.zero_negative_exponents|9|Algebra I: Exponents|Apply zero and negative exponent rules|g9.exp.quotient_of_powers;g6.ns.negative_numbers||content|authored|
+g9.poly.add_subtract|9|Algebra I: Polynomials|Add and subtract polynomials by combining like terms|g6.expr.evaluate_expression;g7.rat.operations_with_negatives||content|authored|
+g9.poly.multiply_mono_poly|9|Algebra I: Polynomials|Multiply a monomial by a polynomial using the distributive property|g6.expr.write_expression;g9.exp.product_of_powers;g4.mult.multi_digit_multiplication||content|authored|Distributive property - the generalizable root the framework prefers over FOIL
+g9.poly.multiply_poly_poly|9|Algebra I: Polynomials|Multiply two polynomials by extending the distributive property|g9.poly.multiply_mono_poly||content|authored|Framework explicitly rejects FOIL here
+g9.poly.factor_gcf|9|Algebra I: Factoring|Factor out the greatest common factor|g9.poly.multiply_mono_poly;g4.frac.equivalent_fractions||content|authored|
+g9.poly.factor_trinomial_a1|9|Algebra I: Factoring|Factor a trinomial with leading coefficient 1|g9.poly.multiply_poly_poly;g9.poly.factor_gcf||content|authored|
+g9.poly.factor_trinomial_a_not_1|9|Algebra I: Factoring|Factor a trinomial with leading coefficient not 1|g9.poly.factor_trinomial_a1||content|authored|
+g9.poly.factor_difference_squares|9|Algebra I: Factoring|Factor a difference of squares|g9.poly.factor_trinomial_a1;g9.poly.multiply_poly_poly||content|authored|
+g9.poly.factor_by_grouping|9|Algebra I: Factoring|Factor by grouping|g9.poly.factor_gcf;g9.poly.factor_trinomial_a_not_1||content|authored|
+g9.quad.identify_standard_form|9|Algebra I: Quadratic Functions|Identify a quadratic in standard form|g9.poly.add_subtract;g9.exp.power_of_power||content|authored|
+g9.quad.solve_by_factoring|9|Algebra I: Quadratic Functions|Solve a quadratic by factoring and the zero product property|g9.poly.factor_trinomial_a_not_1;g9.lin.solve_both_sides||content|authored|
+g9.quad.solve_by_square_roots|9|Algebra I: Quadratic Functions|Solve a quadratic by taking square roots|g8.num.irrational_numbers;g9.quad.identify_standard_form||content|authored|
+g9.quad.complete_square|9|Algebra I: Quadratic Functions|Solve a quadratic by completing the square|g9.quad.solve_by_square_roots;g9.poly.factor_trinomial_a1;g4.frac.equivalent_fractions||content|authored|
+g9.quad.quadratic_formula|9|Algebra I: Quadratic Functions|Apply the quadratic formula|g9.quad.complete_square;g9.lin.solve_literal_equation||content|authored|Derived FROM completing the square - see flags
+g9.quad.discriminant|9|Algebra I: Quadratic Functions|Compute and interpret the discriminant|g9.quad.quadratic_formula;g6.ns.negative_numbers||content|authored|
+g9.quad.vertex_axis|9|Algebra I: Quadratic Functions|Find the vertex and axis of symmetry|g9.quad.complete_square;g1.geo.partition_halves_fourths|g10.coord.midpoint_formula|content|authored|Axis of symmetry sits halfway between the two roots - draws on the early geometric halving sense, not the G10 coordinate formula. Claude inference from user ruling on midpoint
+g9.quad.graph_parabola|9|Algebra I: Quadratic Functions|Graph a parabola from standard or vertex form|g9.quad.vertex_axis;g9.quad.solve_by_factoring;g5.coord.plot_point||content|authored|
+g9.quad.convert_to_vertex_form|9|Algebra I: Quadratic Functions|Convert standard form to vertex form|g9.quad.complete_square;g9.quad.vertex_axis||ambiguous|authored|
+g9.fn.is_relation_a_function|9|Algebra I: Function Notation|Determine whether a relation is a function|g8.fn.function_concept||content|authored|
+g9.fn.evaluate_function|9|Algebra I: Function Notation|Evaluate a function at a value|g8.fn.function_concept;g6.expr.evaluate_expression||content|authored|
+g9.fn.domain_range_from_graph|9|Algebra I: Function Notation|Identify domain and range from a graph|g9.fn.is_relation_a_function;g5.coord.plot_point||content|authored|
+g9.fn.function_notation_in_context|9|Algebra I: Function Notation|Interpret function notation in context|g9.fn.evaluate_function;g8.lin.interpret_rate_in_context||content|authored|
+g8.lin.solve_linear_equation|8|Grade 8|Solve a linear equation in one variable|||content|stub|
+g8.lin.slope_from_two_points|8|Grade 8|Compute slope from two points|||content|stub|HIGH-TRAFFIC NODE
+g8.lin.interpret_rate_in_context|8|Grade 8|Interpret slope as a rate of change in context|||content|stub|HIGH-TRAFFIC NODE
+g8.lin.graph_linear_function|8|Grade 8|Graph a linear function|||content|stub|
+g8.fn.function_concept|8|Grade 8|Understand the formal concept of a function|||content|stub|HIGH-TRAFFIC NODE
+g8.sys.two_variable_systems|8|Grade 8|Solve a two-variable system of equations|||content|stub|
+g8.geo.pythagorean_theorem|8|Grade 8|Apply the Pythagorean theorem|||content|stub|HIGH-TRAFFIC NODE
+g8.geo.transformations|8|Grade 8|Perform and describe geometric transformations|||content|stub|
+g8.geo.congruence|8|Grade 8|Determine congruence via transformations|||content|stub|
+g8.geo.similarity|8|Grade 8|Determine similarity via transformations|||content|stub|HIGH-TRAFFIC NODE
+g8.num.irrational_numbers|8|Grade 8|Recognize a number as irrational|||content|stub|
+g8.num.evaluate_perfect_square_root|8|Grade 8|Evaluate the square root of a perfect square|||content|stub|Split out from the former combined irrational-numbers stub
+g8.num.approximate_irrational_root|8|Grade 8|Approximate an irrational square root as a decimal|||content|stub|Split out from the former combined irrational-numbers stub
+g8.exp.integer_exponent_rules|8|Grade 8|Apply integer exponent rules and scientific notation|||content|stub|HIGH-TRAFFIC NODE
+g7.prop.constant_of_proportionality|7|Grade 7|Identify the constant of proportionality|||content|stub|
+g7.prop.solve_proportion|7|Grade 7|Set up and solve a proportion|||content|stub|HIGH-TRAFFIC NODE
+g7.prop.percent_problems|7|Grade 7|Solve percent problems proportionally|||content|stub|
+g7.rat.operations_with_negatives|7|Grade 7|Operate on rational numbers including negatives|||content|stub|
+g7.eq.multi_step_equations|7|Grade 7|Solve multi-step equations|||content|stub|
+g7.eq.solve_inequality|7|Grade 7|Solve and graph inequalities|||content|stub|
+g7.geo.scale_drawings|7|Grade 7|Work with scale drawings|||content|stub|
+g7.geo.angle_relationships|7|Grade 7|Apply angle relationships|||content|stub|
+g7.geo.circle_circumference|7|Grade 7|Compute circumference of a circle|||content|stub|
+g7.geo.circle_area|7|Grade 7|Compute area of a circle|||content|stub|
+g7.prob.probability_models|7|Grade 7|Construct and use probability models|||content|stub|
+g7.stat.sampling|7|Grade 7|Draw a representative sample|||content|stub|
+g7.stat.inference_from_sample|7|Grade 7|Draw an inference from a sample|||content|stub|
+g6.ratio.ratio_concept|6|Grade 6|Understand ratio and unit rate|||content|stub|HIGH-TRAFFIC NODE
+g6.ns.negative_numbers|6|Grade 6|Work with negative numbers and integers|||content|stub|HIGH-TRAFFIC NODE
+g6.ns.divide_fraction_by_fraction|6|Grade 6|Divide a fraction by a fraction|||content|stub|
+g6.expr.write_expression|6|Grade 6|Write an algebraic expression|||content|stub|HIGH-TRAFFIC NODE
+g6.expr.evaluate_expression|6|Grade 6|Evaluate an algebraic expression|||content|stub|
+g6.geo.composite_area|6|Grade 6|Compute area of composite figures|||content|stub|
+g6.geo.surface_area|6|Grade 6|Compute surface area|||content|stub|
+g6.geo.volume_composite|6|Grade 6|Compute volume of composite figures|||content|stub|
+g6.stat.variability|6|Grade 6|Describe statistical variability|||content|stub|
+g6.stat.distributions|6|Grade 6|Read and describe a distribution|||content|stub|
+g5.coord.plot_point|5|Grade 5|Plot a point on the coordinate plane|||content|stub|HIGH-TRAFFIC NODE
+g5.frac.add_unlike_denominators|5|Grade 5|Add and subtract fractions with unlike denominators|||content|stub|
+g5.dec.four_operations|5|Grade 5|Perform all four operations with decimals|||content|stub|
+g5.vol.volume_as_multiplication|5|Grade 5|Understand volume as multiplication in three dimensions|||content|stub|
+g4.mult.multi_digit_multiplication|4|Grade 4|Multiply multi-digit numbers|||content|stub|
+g4.div.multi_digit_division|4|Grade 4|Divide multi-digit numbers by long division|||content|stub|
+g4.frac.equivalent_fractions|4|Grade 4|Generate and recognize equivalent fractions|||content|stub|HIGH-TRAFFIC NODE
+g4.frac.compare_fractions|4|Grade 4|Compare fractions|||content|stub|
+g4.geo.angle_types|4|Grade 4|Identify angle types|||content|stub|
+g4.geo.classify_by_angle_side|4|Grade 4|Classify shapes by angle and side properties|||content|stub|
+g3.mult.multiplication_facts|3|Grade 3|Recall multiplication facts|||content|stub|
+g3.mult.division_as_inverse|3|Grade 3|Understand division as the inverse of multiplication|||content|stub|HIGH-TRAFFIC NODE - inverse-operation root
+g3.frac.fraction_of_whole|3|Grade 3|Understand a fraction as part of a whole|||content|stub|
+g3.area.area_as_multiplication|3|Grade 3|Understand area as an extension of multiplication|||content|stub|
+g3.geo.categorize_by_attributes|3|Grade 3|Categorize shapes by shared attributes|||content|stub|
+g2.mult.repeated_addition|2|Grade 2|Understand multiplication as repeated addition of equal groups|||content|stub|
+g2.data.read_bar_graph|2|Grade 2|Read a picture graph and bar graph|||content|stub|
+g1.geo.compose_shapes|1|Grade 1|Compose 2D and 3D shapes from smaller shapes|||content|stub|
+pk.pattern.extend_repeating|0|Pre-K|Recognize and extend a simple repeating pattern|||content|stub|ROOT NODE - reasoning entry point
+g1.geo.partition_halves_fourths|1|Grade 1|Partition shapes into halves and fourths|||content|stub|Named in the progression at Grade 1. Earliest form of the halfway-between idea
+g6.stat.mean|6|Grade 6|Compute and interpret the mean (average) as a measure of center|||content|stub|Added to the progression 2026-07-25 by user ruling. Anchors the midpoint-as-average resemblance
