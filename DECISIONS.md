@@ -232,10 +232,18 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 
 **Context:** Named as an open item. This is closely related to the stage-tag granularity question (#8) but is about observable readiness signals, not the tagging mechanism.
 
-**Options:** _(not yet articulated)_
+**Options:** _(resolved below — see Decision)_
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided.** Doc's ruling: readiness is determined via assessment, at three distinct tiers, each answering a different question —
+
+1. **General expectation** — what students of a given age/grade *should* be able to do, per literature and curricular materials.
+2. **Anecdotal expectation** — what students *typically* are able to do at that point, per teachers' classroom experience.
+3. **Individual reality** — where *this* student actually is in their progression, which can only come from directly assessing them (formal or informal, formative or summative).
+
+Only the third tier tells you about the individual in front of you; the first two set the general expectation against which that assessment is interpreted. This is durable guiding content, not just a process ruling — promoted to `framework.md`'s Derived Principles as "Readiness is determined by assessment, not assumption."
+
+**Decision:** The three-tier assessment model above. See `framework.md` § Derived Principles for the full write-up.
+**Date:** 2026-07-26
 
 ---
 
@@ -245,9 +253,11 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 
 **Context:** Named in the Vision as part of the four-part arc (post-K-12 self-sufficiency) but not yet developed.
 
-**Options:** _(not yet articulated)_
+**Options:** _(first pass below — Doc flagged this as still being workshopped, not a final ruling)_
 
-**Decision:** _(pending)_
+**Status: open, in progress — not yet Decided.** Doc's first-pass framing, 2026-07-26: the K-12 aim is for students to leave with a general skill set for scrutinizing situations and making quantitative decisions, so they can pursue a life of their choosing with purpose and direction. That general aim doesn't fit every student the same way — for some, the standard math curriculum is *over-training* relative to what they'll actually use; for others headed toward mathematically technical pursuits (engineering, mathematics, science), it's *under-training*. How the framework should actually extend past Grade 12 to address that spread is the part still to be worked out — this entry stays open rather than being marked Decided or promoted into `framework.md` until that's settled.
+
+**Decision:** _(pending — first-pass framing recorded above, further workshop needed)_
 **Date:** _(pending)_
 
 ---
@@ -258,7 +268,9 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 
 **Context:** The project is currently scoped to foundational documentation for the math curriculum specifically (per the 2026-07-25 scoping decision), with the framework layer as a premise underneath it. This item asks whether that containment still makes sense as the framework layer grows.
 
-**Options:** _(not yet articulated — likely depends on how large the framework layer gets relative to #10-13 above)_
+**Options:** _(resolved below — see Decision)_
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: eventually, yes — not now.** Doc's ruling: the framework can eventually be its own project, but for now it stays part of the math curriculum project because it's what situates the curriculum with a foundation and guiding principles. Alongside that, Doc articulated the guiding stance itself, which is durable content rather than a scoping call: reject "math for math's sake" in favor of **"math for strongly supported reasoning"** — focusing on applications of inductive and deductive reasoning, and on how mathematical tools (algebra, statistics, geometry, etc.) leverage and amplify that reasoning for reason-based conclusions, in contrast to feelings- or instinct-based conclusions. Promoted to `framework.md`'s Derived Principles as "Math for strongly supported reasoning, not math for math's sake."
+
+**Decision:** Stays part of this project for now; may split out later. The reasoning-based stance itself is recorded in `framework.md` § Derived Principles.
+**Date:** 2026-07-26
