@@ -17,6 +17,7 @@ This file tracks *process* — decisions, progress, and open work. The content d
 | `build.py` | Generator: `skills.csv` → `prerequisite-map.md` | Low | Yes |
 | `prerequisite-map.md` | Generated analysis | Every build | **No — never hand-edit** |
 | `ROADMAP.md` | Process tracker | Every session | Yes |
+| `DECISIONS.md` | Pending decisions, expanded for human judgment | As decisions resolve | Yes |
 
 Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in the map — full chains, reverse index, traffic counts, convention onsets — is derived.
 

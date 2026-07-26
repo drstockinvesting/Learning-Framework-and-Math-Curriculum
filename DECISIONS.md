@@ -1,0 +1,242 @@
+# Decisions Needed
+### Companion file to `ROADMAP.md`, `prerequisite-map.md` §4b/§5, `framework.md`, and `math-curriculum.md`
+
+This file holds **pending decisions only** — the subset of `ROADMAP.md`'s Backlog that are genuine judgment calls, expanded with the question, why it matters, the relevant facts, and the actual options and tradeoffs. `ROADMAP.md` tracks status; this file is where you decide.
+
+**The rule:** once an item below is decided, (1) fill in its Decision/Date, (2) add a one-line entry to `ROADMAP.md`'s Decision Log, and (3) flip the matching `ROADMAP.md` Backlog row to Done. Leave the entry here rather than deleting it — decided items stay, marked **Decided**, so this file also works as an audit trail of *why*.
+
+Not every open backlog row has an entry here. Rows that are pure authoring work with no judgment call (e.g., "assign onset points as further conventions are named") aren't decisions — there's nothing to weigh, just work to do when it comes up. What's below is everything that *is* a call.
+
+---
+
+## How to use this document
+
+The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does not apply the simple/certain/generalizable filter unilaterally — methods are brought one at a time, your call. The four entries in the next section are the methods already flagged by that pass through `prerequisite-map.md` §5. As the filter continues through the rest of the Linear Progression, new flagged methods get added here the same way — question, context, options — rather than left as a one-line flag buried in the generated map.
+
+---
+
+## Method filter (simple / certain / generalizable)
+*From `prerequisite-map.md` §5. These four already have the most fleshed-out tradeoffs of anything in this file.*
+
+### 1. Synthetic division (Grade 11)
+
+**Question:** Keep synthetic division in the progression, cut it, or demote it to optional?
+
+**Why it matters:** It's currently an authored node with its own prerequisites and downstream edges (remainder/factor theorems).
+
+**Context:** Flagged **FAILS generalizable**. It only works when the divisor is linear — the moment the divisor is quadratic, a separate procedure is needed. Polynomial long division covers every case, including this one, and is a direct structural extension of the Grade 4 numeric long division the framework already endorses. Same failure shape as the FOIL rejection already on record.
+
+**Options:**
+- **Cut it** — long division carries the full load already; removes a non-generalizable method entirely.
+- **Keep it as optional/supplementary** — acknowledge it's a common shortcut students will encounter, but don't make it load-bearing.
+- **Keep it as taught content** — against the filter's recommendation, if there's a reason (e.g., prevalence in standardized tests) that outweighs the generalizability failure.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 2. Special right triangles (Grade 10)
+
+**Question:** Keep special right triangles (45-45-90, 30-60-90) as a taught skill, or cut it in favor of general trig ratios?
+
+**Why it matters:** Exact-value fluency on the unit circle (Grade 11) leans on it downstream.
+
+**Context:** Flagged **AMBIGUOUS**. It's certain and simple, but it's a memorized special case — trig ratios generalize to all triangles and subsume it. Its real value is downstream, not in itself.
+
+**Options:**
+- **Keep it** — the downstream payoff (unit-circle exact values) is worth the one non-generalizable detour.
+- **Cut it** — let trig ratios cover the case directly; re-derive exact values from trig ratios when Grade 11 needs them, no dedicated memorized-case node.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 3. Quadratic formula ordering (Grade 9)
+
+**Question:** Should the quadratic formula be taught only after completing the square, or can it stand independently?
+
+**Why it matters:** This is a sequencing call, not an inclusion call — the method passes the filter outright.
+
+**Context:** Flagged **PASSES**, with a note. The map shows the quadratic formula *depends on* completing the square, since the formula is that method's general result. Teaching the formula first inverts the actual dependency and turns it into an arbitrary artifact to memorize rather than a derived result.
+
+**Options:**
+- **Enforce the order** — completing the square first, formula presented as its generalization. Matches the graph's actual dependency.
+- **No enforced order** — treat them as parallel/interchangeable tools, accept the formula being memorized rather than derived for students who reach it first.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 4. Long division as a load-bearing node (Grade 4)
+
+**Question:** Does the numeric long-division procedure actually transfer into polynomial long division, or is the edge between them an inference worth testing?
+
+**Why it matters:** Long division is the framework's positive worked example (the anti-FOIL case). The map shows it as a prerequisite for polynomial long division (G11), which itself gates the remainder/factor theorems — so if the transfer claim is wrong, that's a real structural gap, not a cosmetic one.
+
+**Context:** Flagged **AMBIGUOUS**. The dependency strengthens the framework's existing claim about long division *if* the transfer is real, but the map's author notes this specific inference — that students transfer the numeric procedure to the polynomial one rather than re-learning it fresh — hasn't been tested against classroom experience.
+
+**Options:**
+- **Confirm the edge as-is** — accept the transfer claim, no change to the graph.
+- **Weaken/annotate the edge** — keep long division taught but mark the polynomial connection as an assumption pending evidence, not a settled dependency.
+- **Investigate further** — before ruling, look for evidence (classroom experience, pedagogy literature) on whether the numeric-to-polynomial transfer actually happens.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+## Curriculum & dependency graph
+
+### 5. Telling time (Grade 1)
+
+**Question:** Does telling time to the hour and half-hour earn its place in the graph?
+
+**Why it matters:** It's the last orphaned skill below Grade 6 — nothing downstream depends on it — and the honest test case for the necessity question, since every other orphaned elementary skill (unit conversion, perimeter, money) was found a genuine consumer in the 2026-07-25 pass and this one wasn't.
+
+**Context:** The candidates considered for a downstream link (rates, unit rate) were ruled rationalizations rather than real dependencies. It stays terminal.
+
+**Options:**
+- **Keep it** — treat it as a legitimate life-skill inclusion the mathematical-reasoning graph can't see a dependency for, but that belongs anyway.
+- **Cut it** — apply the necessity standard strictly: no downstream consumer means it doesn't belong in a graph whose stated purpose is stripping non-essential content.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 6. Scientific notation (Grade 8)
+
+**Question:** Does scientific notation earn its place, given nothing in Grades 9-12 uses it?
+
+**Why it matters:** It's authored because the progression names it, but the graph shows it as terminal.
+
+**Context:** No entry in `prerequisite-map.md` links it forward into any Grade 9-12 skill.
+
+**Options:**
+- **Keep it** — standard scope-and-sequence content with real-world utility (measurement, science contexts) the math graph doesn't capture.
+- **Cut it** — same necessity standard as telling time: no downstream consumer, doesn't belong.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 7. "Letter as unknown" node below Grade 6
+
+**Question:** Should a new node be authored for the concept of using a letter to represent an unknown, at some grade below 6?
+
+**Why it matters:** *Write an algebraic expression* (Grade 6) currently has no earlier anchor for its actual conceptual move — using a symbol to stand in for an unknown quantity. This surfaced during the Grade 6 authoring pass and wasn't resolved even after Pre-K-5 was subsequently authored.
+
+**Context:** No existing skill in Pre-K-5 captures this move; it appears to be introduced cold at Grade 6.
+
+**Options:**
+- **Author a new node** — name and place an earlier skill (e.g., using a blank/box/question-mark placeholder for an unknown, which some elementary progressions include before letters) and wire it as a prerequisite to *write an algebraic expression*.
+- **Leave it as-is** — treat Grade 6 as the genuine, deliberate introduction point; no earlier anchor needed.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 8. Piagetian stage-tag granularity
+
+**Question:** Should stage tags be finer-grained than per-band (grade-level)?
+
+**Why it matters:** Every skill currently inherits its band's stage tag from the progression. The readiness check (no skill may require a later stage than what it feeds) is only as sharp as those tags — a coarse tag could mask a real readiness violation or flag a false one.
+
+**Context:** No specific violation is currently known; this is a question about whether the current resolution is adequate, not a response to a found problem.
+
+**Options:**
+- **Keep per-band** — matches how the source progression itself is organized; simpler to maintain, consistent with "boundaries are fuzzy by design" from the Premise layer.
+- **Go finer (per-skill)** — more precise readiness checking, at the cost of tagging all 280 skills individually and re-running the backward-developmental-edge audit.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 9. Grade 10 logic block placement
+
+**Question:** Should formal proof's placement in the progression (currently Grade 10, under Geometry) be revisited?
+
+**Why it matters:** `State a conditional` ranks near the top of the direct-uses traffic table (10th, 59 downstream skills), and `hypothesis testing` (Grade 12 Statistics) resolves back to it. If that holds up, formal proof isn't a geometry topic that happens to sit in Grade 10 by curricular convention — it's structurally the framework's "conscious-awareness milestone" named in the Vision section (bringing innate reasoning to conscious awareness).
+
+**Context:** This is a structural observation from `prerequisite-map.md` §5, not a flagged method failure — nothing here fails the simple/certain/generalizable filter. It's a question of whether the *placement* reflects what the graph shows about the skill's actual role.
+
+**Options:**
+- **Leave placement as-is** — Grade 10 Geometry is a reasonable home regardless of the graph's traffic numbers; no change needed.
+- **Revisit placement/framing** — treat formal logic's introduction as a deliberate developmental milestone rather than an incidental geometry unit, which could mean re-sequencing or at minimum re-framing it in `math-curriculum.md`.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+## Framework layer
+*No fleshed-out options exist yet in any source document for these five — they haven't been worked through the way the curriculum-layer items above have. Context states what's known; Options is a prompt to articulate the actual choice, not a pre-written set of tradeoffs.*
+
+### 10. Pattern recognition & spatial reasoning placement
+
+**Question:** Where does pattern recognition and spatial reasoning sit relative to number sense in the developmental sequence?
+
+**Context:** Named as an open item in `framework.md`/`ROADMAP.md` with no further elaboration yet.
+
+**Options:** _(not yet articulated — needs a first pass at what the actual choice is)_
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 11. Symbolic vs. conceptual language timeline
+
+**Question:** What's the timeline distinction between symbolic language (numerals, operators) and conceptual language (more/less/same)?
+
+**Context:** Named as an open item with no further elaboration yet.
+
+**Options:** _(not yet articulated)_
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 12. Readiness markers
+
+**Question:** How do you know a concept can be introduced with reasonable expectation of learning?
+
+**Context:** Named as an open item. This is closely related to the stage-tag granularity question (#8) but is about observable readiness signals, not the tagging mechanism.
+
+**Options:** _(not yet articulated)_
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 13. Extension into post-12 reasoning
+
+**Question:** How does the framework extend into post-Grade-12 reasoning, given frontal lobe development continues to roughly age 25?
+
+**Context:** Named in the Vision as part of the four-part arc (post-K-12 self-sufficiency) but not yet developed.
+
+**Options:** _(not yet articulated)_
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
+
+---
+
+### 14. Does the framework warrant its own project?
+
+**Question:** Should the general framework (applicable to life broadly, per the Vision) be split into its own project, separate from the math curriculum?
+
+**Context:** The project is currently scoped to foundational documentation for the math curriculum specifically (per the 2026-07-25 scoping decision), with the framework layer as a premise underneath it. This item asks whether that containment still makes sense as the framework layer grows.
+
+**Options:** _(not yet articulated — likely depends on how large the framework layer gets relative to #10-13 above)_
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
