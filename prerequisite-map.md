@@ -464,6 +464,7 @@
 **Read and write sigma notation**  `g11.seq.sigma_notation`  · *Formal Operational*
 - *Requires:* Find the nth term of a sequence (Grade 11); Evaluate an algebraic expression (Grade 6)
 - *Used by:* nothing downstream in framework (terminal skill)
+- *Note:* CONVENTION with a Grade 11 onset - it has prerequisites of its own but no consumer edges, per the skills-become-conventions rule. Riemann sums (G12) express a definite integral as a sum conceptually but do not depend on sigma notation as a gate, per the output-form principle; the notation becomes a standing expectation for reading/writing sums from Grade 12 onward rather than a prerequisite
 
 #### Algebra II: Trigonometric Functions
 
@@ -15094,7 +15095,7 @@
 *Either genuinely terminal, or a signal the skill is orphaned and worth questioning on necessity grounds — which is the framework's stated goal of stripping out the non-essential.*
 
 - **Grade 12:** Verify a trigonometric identity; Apply half-angle and power-reducing identities; Define inverse trig functions with restricted domains; Solve a trig equation over all real numbers (general solution); Model periodic phenomena with a sinusoid; Convert between polar and rectangular coordinates; Graph a polar equation; Write the equation of a parabola from focus and directrix; Write the equation of an ellipse or hyperbola from foci and vertices; Identify a conic from general form and convert to standard form; Evaluate a limit by direct substitution; Apply the product and quotient rules; Differentiate trig, exponential, and logarithmic functions; Solve a related-rates problem; Solve an optimization problem; Sketch a curve using first and second derivatives; Compute area between two curves; Construct and interpret a confidence interval; Carry out a t-test for a mean; Interpret r and r-squared; Construct and read a residual plot; Recognize the limits of extrapolation
-- **Grade 11:** Apply the remainder and factor theorems; Count roots using the Fundamental Theorem of Algebra; Solve a rational equation and check for extraneous solutions; Convert between radical and rational-exponent form; Solve a radical equation and check for extraneous solutions; Identify growth versus decay from the base; Solve a logarithmic equation and check the domain; Model compound interest and half-life; Write a recursive formula; Evaluate an infinite geometric series when the ratio is less than one; Read and write sigma notation; Graph the tangent function; Apply the Law of Cosines
+- **Grade 11:** Apply the remainder and factor theorems; Count roots using the Fundamental Theorem of Algebra; Solve a rational equation and check for extraneous solutions; Convert between radical and rational-exponent form; Solve a radical equation and check for extraneous solutions; Identify growth versus decay from the base; Solve a logarithmic equation and check the domain; Model compound interest and half-life; Write a recursive formula; Evaluate an infinite geometric series when the ratio is less than one; Graph the tangent function; Apply the Law of Cosines
 - **Grade 10:** Distinguish inductive from deductive reasoning; Write a paragraph or flow proof; Apply CPCTC; Apply scale factor to length, area, and volume ratios; Apply the exterior angle theorem; Apply the triangle inequality; Identify centroid, incenter, circumcenter, and orthocenter; Apply properties of parallelograms, rectangles, rhombi, and trapezoids; Apply chord, tangent, and secant relationships; Compute arc length and sector area; Apply the converse of the Pythagorean theorem; Solve applied angle-of-elevation and depression problems; Write the equation of a circle from center and radius; Prove properties of figures using coordinates; Partition a segment in a given ratio; Compute surface area and volume of composite solids; Identify cross sections of solids
 - **Grade 9:** Find x- and y-intercepts algebraically; Solve a two-variable system by elimination; Classify a system as having one, none, or infinitely many solutions; Graph a system of linear inequalities; Apply zero and negative exponent rules; Factor a difference of squares; Compute and interpret the discriminant; Convert standard form to vertex form
 - **Grade 8:** Express and operate on numbers in scientific notation
@@ -15152,6 +15153,15 @@
 - **In force for:** 44 authored skills in later grades
 - **Audit:** clean — nothing depends on it in either phase
 - *Note:* REPRESENTATION REFINEMENT, not an answer gate. Converts sqrt(50) to 5*sqrt(2) - a simplified but still exact form. Nothing that merely produces a radical output depends on this
+
+### Read and write sigma notation
+
+- **Content at:** Grade 11 — taught here as a skill in its own right, resting on 2 prerequisite(s)
+- **Convention from:** Grade 12 onward
+- **Not expected of:** 184 authored skills in earlier grades
+- **In force for:** 44 authored skills in later grades
+- **Audit:** clean — nothing depends on it in either phase
+- *Note:* CONVENTION with a Grade 11 onset - it has prerequisites of its own but no consumer edges, per the skills-become-conventions rule. Riemann sums (G12) express a definite integral as a sum conceptually but do not depend on sigma notation as a gate, per the output-form principle; the notation becomes a standing expectation for reading/writing sums from Grade 12 onward rather than a prerequisite
 
 
 ### Ambiguous: convention or content?
