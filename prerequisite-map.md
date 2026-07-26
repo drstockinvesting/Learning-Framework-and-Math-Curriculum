@@ -5,7 +5,7 @@
 
 **Generated file — do not hand-edit.** Every section below is produced by `build.py` from `skills.csv`. Edits made here are lost on the next build.
 
-**Status of this pass:** every grade authored at atomic grain (280 skills). No stubs remain.
+**Status of this pass:** every grade authored at atomic grain (279 skills). No stubs remain.
 
 **Epistemic status:** Every dependency edge in this file is **Claude's inference**, derived from (a) the internal logic of the Linear Progression in the framework doc and (b) general knowledge of how U.S. math sequences are structured. None of it is citable as established fact. There is no authoritative prerequisite map for this sequence. Edges marked in the QA section below are the ones most in need of the user's classroom judgment.
 
@@ -23,31 +23,31 @@
 
 | Rank | Skill | Grade | Direct uses | Total downstream |
 |---|---|---|---|---|
-| 1 | Understand division as the inverse of multiplication | Grade 3 | 14 | 231 |
-| 2 | Plot a point on the coordinate plane | Grade 5 | 14 | 180 |
-| 3 | Generate and recognize equivalent fractions | Grade 4 | 11 | 197 |
-| 4 | Recall multiplication facts | Grade 3 | 10 | 240 |
-| 5 | Work with negative numbers and integers | Grade 6 | 10 | 156 |
+| 1 | Understand division as the inverse of multiplication | Grade 3 | 14 | 230 |
+| 2 | Plot a point on the coordinate plane | Grade 5 | 14 | 179 |
+| 3 | Generate and recognize equivalent fractions | Grade 4 | 11 | 196 |
+| 4 | Recall multiplication facts | Grade 3 | 10 | 239 |
+| 5 | Work with negative numbers and integers | Grade 6 | 10 | 155 |
 | 6 | Set up and solve a proportion | Grade 7 | 10 | 48 |
-| 7 | Perform all four operations with decimals | Grade 5 | 9 | 167 |
-| 8 | Understand multiplication as repeated addition of equal groups | Grade 2 | 8 | 243 |
-| 9 | Understand place value to 1000 | Grade 2 | 8 | 249 |
-| 10 | Write an algebraic expression | Grade 6 | 8 | 190 |
+| 7 | Perform all four operations with decimals | Grade 5 | 9 | 166 |
+| 8 | Understand multiplication as repeated addition of equal groups | Grade 2 | 8 | 242 |
+| 9 | Understand place value to 1000 | Grade 2 | 8 | 248 |
+| 10 | Write an algebraic expression | Grade 6 | 8 | 189 |
 | 11 | Compute slope from two points | Grade 8 | 7 | 45 |
 | 12 | Factor out the greatest common factor | Grade 9 | 7 | 53 |
 | 13 | Solve a quadratic by completing the square | Grade 9 | 7 | 14 |
-| 14 | Compose 2D and 3D shapes from smaller shapes | Grade 1 | 6 | 244 |
-| 15 | Understand area as an extension of multiplication | Grade 3 | 6 | 129 |
-| 16 | Multiply multi-digit numbers | Grade 4 | 6 | 188 |
+| 14 | Compose 2D and 3D shapes from smaller shapes | Grade 1 | 6 | 243 |
+| 15 | Understand area as an extension of multiplication | Grade 3 | 6 | 128 |
+| 16 | Multiply multi-digit numbers | Grade 4 | 6 | 187 |
 | 17 | Understand ratio as a multiplicative comparison | Grade 6 | 6 | 124 |
 | 18 | Identify the constant of proportionality | Grade 7 | 6 | 117 |
-| 19 | Apply integer exponent rules | Grade 8 | 6 | 88 |
+| 19 | Apply integer exponent rules | Grade 8 | 6 | 87 |
 | 20 | Evaluate the square root of a perfect square | Grade 8 | 6 | 56 |
 | 21 | Evaluate a function at a value | Grade 9 | 6 | 37 |
-| 22 | Multiply two polynomials by extending the distributive property | Grade 9 | 6 | 54 |
+| 22 | Multiply two polynomials by extending the distributive property | Grade 9 | 6 | 53 |
 | 23 | Apply the Pythagorean theorem to find a missing side | Grade 10 | 6 | 26 |
-| 24 | State the total after counting a set (cardinality) | Kindergarten | 5 | 258 |
-| 25 | Understand a fraction as part of a whole | Grade 3 | 5 | 208 |
+| 24 | State the total after counting a set (cardinality) | Kindergarten | 5 | 257 |
+| 25 | Understand a fraction as part of a whole | Grade 3 | 5 | 207 |
 
 ### By total downstream — reach through the whole graph
 
@@ -55,33 +55,33 @@
 
 | Rank | Skill | Grade | Direct uses | Total downstream |
 |---|---|---|---|---|
-| 1 | Rote count 1-10 | Pre-K | 3 | 264 |
-| 2 | Match one number word to one object (one-to-one correspondence) | Pre-K | 1 | 261 |
-| 3 | Count to 20+ with one-to-one correspondence | Kindergarten | 3 | 260 |
-| 4 | Subitize 1-4 objects without counting | Pre-K | 1 | 259 |
-| 5 | State the total after counting a set (cardinality) | Kindergarten | 5 | 258 |
-| 6 | Recognize numerals 0-10 | Pre-K | 1 | 254 |
-| 7 | Write numerals 0-20 | Kindergarten | 1 | 253 |
-| 8 | Sort objects by one attribute | Pre-K | 3 | 252 |
-| 9 | Compose and decompose numbers to 10 using objects | Kindergarten | 1 | 252 |
-| 10 | Understand tens and ones | Grade 1 | 3 | 252 |
-| 11 | Add and subtract within 10 using objects or fingers | Kindergarten | 1 | 251 |
-| 12 | Name basic shapes: circle, square, triangle | Pre-K | 1 | 250 |
-| 13 | Add and subtract within 20 with concrete objects | Grade 1 | 1 | 250 |
-| 14 | Name and describe 2D shapes | Kindergarten | 3 | 249 |
-| 15 | Add and subtract within 20 on a number line | Grade 1 | 2 | 249 |
-| 16 | Understand place value to 1000 | Grade 2 | 8 | 249 |
-| 17 | Use positional language: up/down, in/out, over/under | Pre-K | 3 | 248 |
-| 18 | Add and subtract within 20 using mental strategies | Grade 1 | 1 | 248 |
-| 19 | Add and subtract within 100 with regrouping | Grade 2 | 3 | 247 |
-| 20 | Name 3D shapes: cube, sphere, cone | Kindergarten | 1 | 245 |
-| 21 | Compose 2D and 3D shapes from smaller shapes | Grade 1 | 6 | 244 |
-| 22 | Understand multiplication as repeated addition of equal groups | Grade 2 | 8 | 243 |
-| 23 | Represent multiplication with arrays | Grade 2 | 3 | 241 |
-| 24 | Recall multiplication facts | Grade 3 | 10 | 240 |
-| 25 | Understand division as the inverse of multiplication | Grade 3 | 14 | 231 |
+| 1 | Rote count 1-10 | Pre-K | 3 | 263 |
+| 2 | Match one number word to one object (one-to-one correspondence) | Pre-K | 1 | 260 |
+| 3 | Count to 20+ with one-to-one correspondence | Kindergarten | 3 | 259 |
+| 4 | Subitize 1-4 objects without counting | Pre-K | 1 | 258 |
+| 5 | State the total after counting a set (cardinality) | Kindergarten | 5 | 257 |
+| 6 | Recognize numerals 0-10 | Pre-K | 1 | 253 |
+| 7 | Write numerals 0-20 | Kindergarten | 1 | 252 |
+| 8 | Sort objects by one attribute | Pre-K | 3 | 251 |
+| 9 | Compose and decompose numbers to 10 using objects | Kindergarten | 1 | 251 |
+| 10 | Understand tens and ones | Grade 1 | 3 | 251 |
+| 11 | Add and subtract within 10 using objects or fingers | Kindergarten | 1 | 250 |
+| 12 | Name basic shapes: circle, square, triangle | Pre-K | 1 | 249 |
+| 13 | Add and subtract within 20 with concrete objects | Grade 1 | 1 | 249 |
+| 14 | Name and describe 2D shapes | Kindergarten | 3 | 248 |
+| 15 | Add and subtract within 20 on a number line | Grade 1 | 2 | 248 |
+| 16 | Understand place value to 1000 | Grade 2 | 8 | 248 |
+| 17 | Use positional language: up/down, in/out, over/under | Pre-K | 3 | 247 |
+| 18 | Add and subtract within 20 using mental strategies | Grade 1 | 1 | 247 |
+| 19 | Add and subtract within 100 with regrouping | Grade 2 | 3 | 246 |
+| 20 | Name 3D shapes: cube, sphere, cone | Kindergarten | 1 | 244 |
+| 21 | Compose 2D and 3D shapes from smaller shapes | Grade 1 | 6 | 243 |
+| 22 | Understand multiplication as repeated addition of equal groups | Grade 2 | 8 | 242 |
+| 23 | Represent multiplication with arrays | Grade 2 | 3 | 240 |
+| 24 | Recall multiplication facts | Grade 3 | 10 | 239 |
+| 25 | Understand division as the inverse of multiplication | Grade 3 | 14 | 230 |
 
-**Caveat on reading these tables.** Every band is now authored, so the counts are complete — but completeness changes what *total downstream* measures. With no stub boundary left to stop the chains, that column now largely tracks proximity to the root: 10 of the top 10 sit at Grade 1 or below, and every Pre-K skill scores near the 280-node ceiling simply because the whole graph descends from it. That is arithmetically true and analytically empty — nobody chooses a *method* for rote counting. Rank by **direct uses** when the question is where a teaching decision does the most damage; use total downstream only to confirm that a skill is genuinely load-bearing rather than incidental.
+**Caveat on reading these tables.** Every band is now authored, so the counts are complete — but completeness changes what *total downstream* measures. With no stub boundary left to stop the chains, that column now largely tracks proximity to the root: 10 of the top 10 sit at Grade 1 or below, and every Pre-K skill scores near the 279-node ceiling simply because the whole graph descends from it. That is arithmetically true and analytically empty — nobody chooses a *method* for rote counting. Rank by **direct uses** when the question is where a teaching decision does the most damage; use total downstream only to confirm that a skill is genuinely load-bearing rather than incidental.
 
 ---
 
@@ -315,13 +315,8 @@
 
 **Divide polynomials by long division**  `g11.poly.long_division`  · *Formal Operational*
 - *Requires:* Divide multi-digit numbers by long division (Grade 4); Multiply two polynomials by extending the distributive property (Grade 9); Add and subtract polynomials by combining like terms (Grade 9)
-- *Used by:* Apply the remainder and factor theorems (Grade 11); Divide by a linear factor using synthetic division (Grade 11)
+- *Used by:* Apply the remainder and factor theorems (Grade 11)
 - *Note:* Direct structural extension of numeric long division
-
-**Divide by a linear factor using synthetic division**  `g11.poly.synthetic_division`  · *Formal Operational*
-- *Requires:* Divide polynomials by long division (Grade 11)
-- *Used by:* nothing downstream in framework (terminal skill)
-- *Note:* FILTER FLAG - see flags section
 
 **Apply the remainder and factor theorems**  `g11.poly.remainder_factor_theorem`  · *Formal Operational*
 - *Requires:* Divide polynomials by long division (Grade 11); Evaluate a function at a value (Grade 9)
@@ -5021,62 +5016,6 @@
           - Understand area as an extension of multiplication — *Grade 3*
     - Add and subtract fractions with unlike denominators — *Grade 5*
       - Add and subtract fractions with like denominators — *Grade 4*
-
-**Divide by a linear factor using synthetic division** — chain depth 23, 53 total prerequisite skills
-
-- Divide polynomials by long division — *Grade 11*
-  - Divide multi-digit numbers by long division — *Grade 4*
-    - Use the multiplication-division relationship (fact families) — *Grade 3*
-      - Understand division as the inverse of multiplication — *Grade 3*
-        - Recall multiplication facts — *Grade 3*
-          - Understand multiplication as repeated addition of equal groups — *Grade 2*
-            - Add and subtract within 100 with regrouping — *Grade 2*
-              - Add and subtract within 20 using mental strategies — *Grade 1*
-                - Add and subtract within 20 on a number line — *Grade 1*
-                  - Add and subtract within 20 with concrete objects — *Grade 1*
-                    - Add and subtract within 10 using objects or fingers — *Kindergarten*
-                      - Compose and decompose numbers to 10 using objects — *Kindergarten*
-                        - State the total after counting a set (cardinality) — *Kindergarten*
-                          - Count to 20+ with one-to-one correspondence — *Kindergarten*
-                            - Match one number word to one object (one-to-one correspondence) — *Pre-K*
-                              - Rote count 1-10 — *Pre-K*
-                          - Subitize 1-4 objects without counting — *Pre-K*
-                - Understand tens and ones — *Grade 1*
-                  - Write numerals 0-20 — *Kindergarten*
-                    - Recognize numerals 0-10 — *Pre-K*
-              - Understand place value to 1000 — *Grade 2*
-          - Represent multiplication with arrays — *Grade 2*
-            - Compose 2D and 3D shapes from smaller shapes — *Grade 1*
-              - Name 3D shapes: cube, sphere, cone — *Kindergarten*
-                - Name and describe 2D shapes — *Kindergarten*
-                  - Name basic shapes: circle, square, triangle — *Pre-K*
-                    - Sort objects by one attribute — *Pre-K*
-                - Use positional language: up/down, in/out, over/under — *Pre-K*
-    - Multiply multi-digit numbers — *Grade 4*
-  - Multiply two polynomials by extending the distributive property — *Grade 9*
-    - Multiply a monomial by a polynomial using the distributive property — *Grade 9*
-      - Write an algebraic expression — *Grade 6*
-      - Apply the product of powers rule — *Grade 9*
-        - Apply integer exponent rules — *Grade 8*
-          - Work with negative numbers and integers — *Grade 6*
-            - Compare fractions — *Grade 4*
-              - Generate and recognize equivalent fractions — *Grade 4*
-                - Understand a fraction as part of a whole — *Grade 3*
-                  - Partition shapes into halves and fourths — *Grade 1*
-              - Locate a fraction on a number line — *Grade 3*
-            - Plot a point on the coordinate plane — *Grade 5*
-  - Add and subtract polynomials by combining like terms — *Grade 9*
-    - Evaluate an algebraic expression — *Grade 6*
-      - Perform all four operations with decimals — *Grade 5*
-        - Understand decimal notation as an extension of fraction notation — *Grade 4*
-          - Work with money — *Grade 2*
-    - Operate on rational numbers including negatives — *Grade 7*
-      - Divide a fraction by a fraction — *Grade 6*
-        - Divide fractions by whole numbers and whole numbers by fractions — *Grade 5*
-          - Multiply fractions — *Grade 5*
-            - Understand area as an extension of multiplication — *Grade 3*
-      - Add and subtract fractions with unlike denominators — *Grade 5*
-        - Add and subtract fractions with like denominators — *Grade 4*
 
 **Apply the remainder and factor theorems** — chain depth 23, 58 total prerequisite skills
 
@@ -15155,7 +15094,7 @@
 *Either genuinely terminal, or a signal the skill is orphaned and worth questioning on necessity grounds — which is the framework's stated goal of stripping out the non-essential.*
 
 - **Grade 12:** Verify a trigonometric identity; Apply half-angle and power-reducing identities; Define inverse trig functions with restricted domains; Solve a trig equation over all real numbers (general solution); Model periodic phenomena with a sinusoid; Convert between polar and rectangular coordinates; Graph a polar equation; Write the equation of a parabola from focus and directrix; Write the equation of an ellipse or hyperbola from foci and vertices; Identify a conic from general form and convert to standard form; Evaluate a limit by direct substitution; Apply the product and quotient rules; Differentiate trig, exponential, and logarithmic functions; Solve a related-rates problem; Solve an optimization problem; Sketch a curve using first and second derivatives; Compute area between two curves; Construct and interpret a confidence interval; Carry out a t-test for a mean; Interpret r and r-squared; Construct and read a residual plot; Recognize the limits of extrapolation
-- **Grade 11:** Divide by a linear factor using synthetic division; Apply the remainder and factor theorems; Count roots using the Fundamental Theorem of Algebra; Solve a rational equation and check for extraneous solutions; Convert between radical and rational-exponent form; Solve a radical equation and check for extraneous solutions; Identify growth versus decay from the base; Solve a logarithmic equation and check the domain; Model compound interest and half-life; Write a recursive formula; Evaluate an infinite geometric series when the ratio is less than one; Read and write sigma notation; Graph the tangent function; Apply the Law of Cosines
+- **Grade 11:** Apply the remainder and factor theorems; Count roots using the Fundamental Theorem of Algebra; Solve a rational equation and check for extraneous solutions; Convert between radical and rational-exponent form; Solve a radical equation and check for extraneous solutions; Identify growth versus decay from the base; Solve a logarithmic equation and check the domain; Model compound interest and half-life; Write a recursive formula; Evaluate an infinite geometric series when the ratio is less than one; Read and write sigma notation; Graph the tangent function; Apply the Law of Cosines
 - **Grade 10:** Distinguish inductive from deductive reasoning; Write a paragraph or flow proof; Apply CPCTC; Apply scale factor to length, area, and volume ratios; Apply the exterior angle theorem; Apply the triangle inequality; Identify centroid, incenter, circumcenter, and orthocenter; Apply properties of parallelograms, rectangles, rhombi, and trapezoids; Apply chord, tangent, and secant relationships; Compute arc length and sector area; Apply the converse of the Pythagorean theorem; Solve applied angle-of-elevation and depression problems; Write the equation of a circle from center and radius; Prove properties of figures using coordinates; Partition a segment in a given ratio; Compute surface area and volume of composite solids; Identify cross sections of solids
 - **Grade 9:** Find x- and y-intercepts algebraically; Solve a two-variable system by elimination; Classify a system as having one, none, or infinitely many solutions; Graph a system of linear inequalities; Apply zero and negative exponent rules; Factor a difference of squares; Compute and interpret the discriminant; Convert standard form to vertex form
 - **Grade 8:** Express and operate on numbers in scientific notation
@@ -15185,7 +15124,7 @@
 - **Content at:** Grade 5 — taught here as a skill in its own right, resting on 3 prerequisite(s)
 - **Convention from:** Grade 6 onward
 - **Not expected of:** 52 authored skills in earlier grades
-- **In force for:** 221 authored skills in later grades
+- **In force for:** 220 authored skills in later grades
 - **Audit:** clean — nothing depends on it in either phase
 - *Note:* CONVENTION with a Grade 5 onset - it has prerequisites of its own but deliberately no consumer edges, per the skills-become-conventions rule. The progression introduces it 'as a convention, not yet as abstract structure'. CLASSIFICATION NEEDS DOC'S CONFIRMATION
 
@@ -15194,7 +15133,7 @@
 - **Content at:** Grade 9 — taught here as a skill in its own right, resting on 2 prerequisite(s)
 - **Convention from:** Grade 10 onward
 - **Not expected of:** 101 authored skills in earlier grades
-- **In force for:** 139 authored skills in later grades
+- **In force for:** 138 authored skills in later grades
 - **Audit:** clean — nothing depends on it in either phase
 
 ### Rationalize a denominator
@@ -15225,13 +15164,13 @@
 
 *Required by project rules: every method introduced gets checked against **simple / certain / generalizable**. Flags only — the judgment is the user's.*
 
-**FAILS generalizable — Synthetic division (G11).** Works only when the divisor is linear. Polynomial long division covers every case including that one, and is a direct structural extension of the G4 numeric long division the framework already endorses. Synthetic division is a notational shortcut with a separate procedure that must be set aside the moment the divisor is quadratic. Same failure shape as FOIL. Recommend cutting it or demoting it to optional; long division carries the load.
+**RESOLVED 2026-07-26, cut — Synthetic division (G11).** Worked only when the divisor is linear; polynomial long division covers every case including that one and is a direct structural extension of the G4 numeric long division the framework already endorses. Same failure shape as FOIL. Doc's ruling (`DECISIONS.md` #1): confirmed zero downstream connections in `skills.csv` before cutting, per the rule that an unconnected fail-generalizable node gets cut. Removed from the graph; long division carries the load.
 
-**AMBIGUOUS — Special right triangles (G10).** *Certain* and *simple*, but it is a memorized special case. Trig ratios generalize to all triangles and subsume it. Its real value is downstream: exact values on the unit circle (G11) lean on it. Keep or cut is a judgment call about whether exact-value fluency is worth a non-generalizable detour.
+**RESOLVED 2026-07-26, kept — Special right triangles (G10).** Certain and simple, and was flagged as a memorized special case since trig ratios generalize to all triangles and subsume it. Doc's ruling (`DECISIONS.md` #2): special right triangles are the Pythagorean theorem specialized — the "special" part is PT's relationship collapsing from three variables to two, not an unrelated method — and grounding the unit circle (G11) in a familiar concrete case is a real instructional advantage. Kept.
 
-**PASSES, with an ordering note — Quadratic formula (G9).** Simple, certain, generalizable to every quadratic. But the map shows it *depends on* completing the square, since the formula is that method's general result. Teaching the formula first inverts the dependency and makes it an arbitrary artifact to memorize. Order matters more than inclusion here.
+**RESOLVED 2026-07-26, order confirmed — Quadratic formula (G9).** Simple, certain, generalizable to every quadratic; the map shows it *depends on* completing the square, since the formula is that method's general result. Doc's ruling (`DECISIONS.md` #3): the pedagogical progression — linear methods fail on quadratics, factoring succeeds via the zero-product property but only for factorable cases, completing the square generalizes further, and deriving the formula from the general quadratic is the intended payoff of that method — confirms the existing edge is correct. No change; order enforced as authored.
 
-**PASSES and worth naming — Distributive property (G9).** The map ranks `multiply monomial by polynomial` at 61 downstream skills, 22% of the graph. This is the quantitative case for the framework's existing FOIL rejection: the distributive route feeds a large share of the graph, FOIL feeds a dead end.
+**PASSES and worth naming — Distributive property (G9).** The map ranks `multiply monomial by polynomial` at 60 downstream skills, 22% of the graph. This is the quantitative case for the framework's existing FOIL rejection: the distributive route feeds a large share of the graph, FOIL feeds a dead end.
 
 **AMBIGUOUS — Long division as a load-bearing node (G4).** The framework's positive example turns out to be a prerequisite for polynomial long division (G11), which is itself a prerequisite for the remainder/factor theorems. That strengthens the framework's existing claim, but it is my inference that students actually transfer the numeric procedure to the polynomial one rather than learning it fresh. Worth testing against your classroom experience before treating it as established.
 

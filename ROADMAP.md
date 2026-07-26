@@ -39,7 +39,7 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 ## Active Work
 *What's currently being built or decided right now.*
 
-- **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 280 skills, 596 edges, max chain depth 30. No stubs remain.
+- **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 279 skills, 595 edges, max chain depth 30. No stubs remain. (Synthetic division cut 2026-07-26, see Decision Log.)
 - **Integrity:** zero unresolved references, zero cycles, zero backward-in-time edges, zero backward-developmental edges.
 - **Next pass:** the simple/certain/generalizable filter, method by method, starting at the top of §1's direct-uses ranking. No authoring or rulings outstanding.
 - **Blocked queue: cleared 2026-07-25.** All six items ruled.
@@ -66,7 +66,7 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 | Decide whether telling time (G1) earns its place | Not Started — the last orphaned skill below Grade 6, and the honest test case for the necessity question. For the filter pass |
 | Decide whether scientific notation (G8) earns its place | Not Started — authored because the progression names it, but it is terminal: nothing in Grades 9–12 uses it |
 | Apply the simple/certain/generalizable filter to the Linear Progression | Not Started — Doc's call; methods brought one at a time, not pre-filtered |
-| Rule on the §5 filter flags raised so far (synthetic division, special right triangles, quadratic formula ordering, long division) | Not Started — Doc's call |
+| Rule on the §5 filter flags raised so far (synthetic division, special right triangles, quadratic formula ordering, long division) | In Progress — synthetic division, special right triangles, and quadratic formula ordering ruled 2026-07-26 (see `DECISIONS.md` #1-3); long division (#4) still open |
 | Decide whether Piagetian stage tags should be finer than per-band | Not Started — every skill currently inherits its band's tag from the progression; the readiness check is only as sharp as those tags |
 
 *Superseded: "Granular skill breakdowns below the current progression grain (if needed later)". That item was the parent of the whole decomposition effort and was still marked Not Started while the graph was already 179 nodes deep. Replaced by the per-band rows above.*
@@ -116,6 +116,7 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Ruled the four §4b form-transformation skills. Simplify a rational expression, radical ↔ rational-exponent conversion, and standard → vertex form are content. Converting among linear forms is a convention with a Grade 9 onset, so its edge into solve-by-elimination comes out.
 - **2026-07-25** — The orphaned measurement skills were under-connected rather than peripheral. Circumference rests on perimeter (circumference *is* perimeter generalized to a curve), decimal notation on money (a child's first two-place decimal), scale drawings on unit conversion. Telling time had no link that held up and remains terminal, deliberately, rather than being given a rationalized edge.
 - **2026-07-25** — Removed the edge from half-angle identities to simplify-a-radical. Half-angle *produces* a radical rather than consuming a simplified one, so the edge violated the output-form principle — the same error the √50 / distance-formula ruling corrected. Caught by the new after-onset half of the convention audit.
+- **2026-07-26** — Ruled the first three §5 filter flags, via `DECISIONS.md`. Synthetic division (G11): cut — confirmed zero downstream connections in `skills.csv`, per Doc's own rule that an unconnected fail-generalizable node gets cut. Special right triangles (G10): kept — they're the Pythagorean theorem specialized to two variables, and ground the unit circle in a familiar concrete case. Quadratic formula ordering (G9): confirmed as already correct — completing the square before the formula, since deriving the formula from the general quadratic is the intended payoff of the completing-the-square method, not a separate memorized artifact.
 
 ---
 
@@ -137,4 +138,5 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Added Kindergarten to the grade encoding (Pre-K → -1, K → 0) and a `stage` column to `skills.csv`, with a `build.py` check for edges that run backward developmentally. The check came up clean across all 497 existing edges.
 - **2026-07-25** — Authored Pre-K through Grade 5 to atomic grain. 24 stubs authored in place plus 35 new nodes, including the entire Kindergarten band. Graph went 245 → 280 nodes, 221 → 280 authored, 497 → 595 edges, chain depth 14 → 30. **No stubs remain — the graph is complete.**
 - **2026-07-25** — Reworked §1 to rank by direct uses as well as total downstream, and excluded conventions from the terminal-skills list since they are terminal by construction rather than orphaned.
+- **2026-07-26** — Removed synthetic division (G11) from `skills.csv` per the §5 filter ruling in `DECISIONS.md` #1 — confirmed zero downstream connections before cutting. Graph: 280 → 279 nodes, 596 → 595 edges. `prerequisite-map.md` regenerated; rebuild clean.
 - **2026-07-25** — Cleared the blocked queue. Added the `onset` column and rewrote §4b around the two-phase model, stating for each skill the grade it is content and the grade from which it is a convention. The audit now checks both phases; its new after-onset half immediately caught a real violation (half-angle → simplify a radical), which was removed. Added three measurement edges, dropped the convert-linear-forms edge, and rewrote §5's orphan observation now that one skill rather than four is affected. Graph: 595 → 596 edges; `kind=convention` and `kind=ambiguous` no longer appear in the schema.

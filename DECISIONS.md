@@ -31,8 +31,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Keep it as optional/supplementary** — acknowledge it's a common shortcut students will encounter, but don't make it load-bearing.
 - **Keep it as taught content** — against the filter's recommendation, if there's a reason (e.g., prevalence in standardized tests) that outweighs the generalizability failure.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Cut.** Doc's ruling: simple and consistent, but the generalizability failure needed a check before ruling — specifically, whether it's a genuine dead end or has downstream uses the filter pass missed. Checked `skills.csv`: `g11.poly.synthetic_division` appears exactly once, as its own row, and no other row lists it in `prereqs`. Zero downstream connections, confirming the terminal-skill listing in `prerequisite-map.md` §4. Per Doc's own rule ("if no connections exist, cut it"), the node is removed. Long division carries the full load, unchanged.
+
+**Decision:** Cut — removed from `skills.csv`; `prerequisite-map.md` regenerated (280→279 nodes, 596→595 edges, clean rebuild).
+**Date:** 2026-07-26
 
 ---
 
@@ -48,8 +50,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Keep it** — the downstream payoff (unit-circle exact values) is worth the one non-generalizable detour.
 - **Cut it** — let trig ratios cover the case directly; re-derive exact values from trig ratios when Grade 11 needs them, no dedicated memorized-case node.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Keep.** Doc's ruling: special right triangles are the Pythagorean theorem specialized — what makes them "special" is that PT's three-variable relationship collapses to two variables (or is bypassed entirely), not a separate unrelated method. Grounding trig ratios and the unit circle in something concrete and familiar (right triangles already known from PT) is a real instructional advantage, not just a memorized shortcut. Kept.
+
+**Decision:** Keep.
+**Date:** 2026-07-26
 
 ---
 
@@ -65,8 +69,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Enforce the order** — completing the square first, formula presented as its generalization. Matches the graph's actual dependency.
 - **No enforced order** — treat them as parallel/interchangeable tools, accept the formula being memorized rather than derived for students who reach it first.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Enforce the order.** Doc's ruling, with a full pedagogical progression: quadratics have two seeds. Seed one — students first try to solve a quadratic (e.g. `x²+5x+6=0`) using only what they know from linear equations, and discover integer roots are findable by persistence but irrational/complex roots aren't — opening their minds to needing a new method. Seed two — factoring by GCF alone is limited (`2x²+10x+12` only reduces to `2(x²+5x+6)`); factoring by grouping is needed to reach `2(x+2)(x+3)`. With both seeds planted, the zero-product property turns factoring into a solving method that succeeds where guess-and-check failed. Non-factorable quadratics then motivate completing the square — slow and clunky, but general. Finally, having students complete the square on the *general* quadratic `ax²+bx+c=0` produces the quadratic formula themselves, as the payoff of the repetitive method rather than a memorized artifact. Confirms the graph is already correct: `g9.quad.quadratic_formula` depends on `g9.quad.complete_square` in `skills.csv` (row 171, noted "Derived FROM completing the square"). No change needed to the graph — the ordering was already encoded correctly; this decision documents *why*.
+
+**Decision:** Enforce the order — completing the square before the quadratic formula, per the existing edge.
+**Date:** 2026-07-26
 
 ---
 

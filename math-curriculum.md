@@ -163,6 +163,6 @@ Open work for this layer is tracked in `ROADMAP.md` under
 drifted apart, so this document now holds content only, per the roadmap's own stated rule.
 
 As of 2026-07-25 the dependency graph in `skills.csv` is **complete**: every band from
-Pre-K through Grade 12 is decomposed to atomic grain — 280 skills, 595 edges — with no
+Pre-K through Grade 12 is decomposed to atomic grain — 279 skills, 595 edges — with no
 stubs remaining. Kindergarten, which the progression names below but which had no slot in
 the graph's grade encoding until that pass, is now represented.

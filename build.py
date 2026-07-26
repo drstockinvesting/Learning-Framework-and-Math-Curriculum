@@ -457,22 +457,27 @@ w("")
 w("*Required by project rules: every method introduced gets checked against **simple / certain / "
   "generalizable**. Flags only — the judgment is the user's.*")
 w("")
-w("**FAILS generalizable — Synthetic division (G11).** Works only when the divisor is linear. "
-  "Polynomial long division covers every case including that one, and is a direct structural "
-  "extension of the G4 numeric long division the framework already endorses. Synthetic division "
-  "is a notational shortcut with a separate procedure that must be set aside the moment the "
-  "divisor is quadratic. Same failure shape as FOIL. Recommend cutting it or demoting it to "
-  "optional; long division carries the load.")
+w("**RESOLVED 2026-07-26, cut — Synthetic division (G11).** Worked only when the divisor is "
+  "linear; polynomial long division covers every case including that one and is a direct "
+  "structural extension of the G4 numeric long division the framework already endorses. Same "
+  "failure shape as FOIL. Doc's ruling (`DECISIONS.md` #1): confirmed zero downstream "
+  "connections in `skills.csv` before cutting, per the rule that an unconnected fail-"
+  "generalizable node gets cut. Removed from the graph; long division carries the load.")
 w("")
-w("**AMBIGUOUS — Special right triangles (G10).** *Certain* and *simple*, but it is a "
-  "memorized special case. Trig ratios generalize to all triangles and subsume it. Its real "
-  "value is downstream: exact values on the unit circle (G11) lean on it. Keep or cut is a "
-  "judgment call about whether exact-value fluency is worth a non-generalizable detour.")
+w("**RESOLVED 2026-07-26, kept — Special right triangles (G10).** Certain and simple, and "
+  "was flagged as a memorized special case since trig ratios generalize to all triangles and "
+  "subsume it. Doc's ruling (`DECISIONS.md` #2): special right triangles are the Pythagorean "
+  "theorem specialized — the \"special\" part is PT's relationship collapsing from three "
+  "variables to two, not an unrelated method — and grounding the unit circle (G11) in a "
+  "familiar concrete case is a real instructional advantage. Kept.")
 w("")
-w("**PASSES, with an ordering note — Quadratic formula (G9).** Simple, certain, generalizable "
-  "to every quadratic. But the map shows it *depends on* completing the square, since the "
-  "formula is that method's general result. Teaching the formula first inverts the dependency "
-  "and makes it an arbitrary artifact to memorize. Order matters more than inclusion here.")
+w("**RESOLVED 2026-07-26, order confirmed — Quadratic formula (G9).** Simple, certain, "
+  "generalizable to every quadratic; the map shows it *depends on* completing the square, "
+  "since the formula is that method's general result. Doc's ruling (`DECISIONS.md` #3): "
+  "the pedagogical progression — linear methods fail on quadratics, factoring succeeds via "
+  "the zero-product property but only for factorable cases, completing the square generalizes "
+  "further, and deriving the formula from the general quadratic is the intended payoff of that "
+  "method — confirms the existing edge is correct. No change; order enforced as authored.")
 w("")
 _dist = "g9.poly.multiply_mono_poly"
 if _dist in nodes:
