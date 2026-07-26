@@ -47,7 +47,6 @@ g11.poly.classify_degree|11|FO|Algebra II: Polynomial Functions|Classify a polyn
 g11.poly.end_behavior|11|FO|Algebra II: Polynomial Functions|Determine end behavior from degree and leading coefficient|g11.poly.classify_degree;g6.ns.negative_numbers||content||authored|
 g11.poly.zeros_by_factoring|11|FO|Algebra II: Polynomial Functions|Find zeros of a higher-degree polynomial by factoring|g9.poly.factor_by_grouping;g9.quad.solve_by_factoring;g9.poly.factor_gcf||content||authored|
 g11.poly.long_division|11|FO|Algebra II: Polynomial Functions|Divide polynomials by long division|g4.div.multi_digit_division;g9.poly.multiply_poly_poly;g9.poly.add_subtract||content||authored|Direct structural extension of numeric long division
-g11.poly.synthetic_division|11|FO|Algebra II: Polynomial Functions|Divide by a linear factor using synthetic division|g11.poly.long_division||content||authored|FILTER FLAG - see flags section
 g11.poly.remainder_factor_theorem|11|FO|Algebra II: Polynomial Functions|Apply the remainder and factor theorems|g11.poly.long_division;g9.fn.evaluate_function||content||authored|
 g11.poly.multiplicity|11|FO|Algebra II: Polynomial Functions|Determine multiplicity and its effect on the graph|g11.poly.zeros_by_factoring;g9.quad.graph_parabola||content||authored|
 g11.poly.sketch_from_zeros|11|FO|Algebra II: Polynomial Functions|Sketch a polynomial graph from zeros and end behavior|g11.poly.end_behavior;g11.poly.multiplicity;g5.coord.plot_point||content||authored|

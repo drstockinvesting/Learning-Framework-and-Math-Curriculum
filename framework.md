@@ -180,6 +180,42 @@ carries different diagnostic information before and after onset.
 operations is introduced there "as a convention, not yet as abstract structure." The
 onset model supplies machinery for a distinction the curriculum was already making.
 
+### Readiness is determined by assessment, not assumption
+
+*Doc's ruling, 2026-07-26.*
+
+Whether a concept can be introduced with reasonable expectation of learning is answered
+at three distinct tiers, each carrying different weight:
+
+1. **General expectation** — what students of a given age or grade should be able to do,
+   per literature and curricular materials.
+2. **Anecdotal expectation** — what students typically are able to do at that point, per
+   teachers' classroom experience.
+3. **Individual reality** — where a specific student actually is in their progression,
+   which can only be known by assessing that student directly (formal or informal,
+   formative or summative).
+
+The first two tiers set the general expectation. Only the third tells you about the
+learner in front of you. Readiness is a property of the individual, established by
+assessing the individual — the other two tiers inform the expectation against which
+that assessment is interpreted, not a substitute for it.
+
+### Math for strongly supported reasoning, not math for math's sake
+
+*Doc's ruling, 2026-07-26.*
+
+The aim of K-12 math is not mathematics as an end in itself. It is to leave students
+able to pursue a life of their choosing with purpose and direction — which, for math
+specifically, means a general skill set for scrutinizing situations and making
+quantitative decisions.
+
+Mathematical tools — algebra, statistics, geometry, and the rest — are the means of
+leveraging and amplifying inductive and deductive reasoning that a student already
+possesses by default (see Vision). The framework's stance is **reason-based
+concluding**, arrived at through those tools, in contrast to feelings-based or
+instinct-based concluding. This is the standard against which content decisions —
+what to keep, cut, or reorder — are ultimately made.
+
 ---
 
 ## Open Items

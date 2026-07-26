@@ -17,6 +17,7 @@ This file tracks *process* — decisions, progress, and open work. The content d
 | `build.py` | Generator: `skills.csv` → `prerequisite-map.md` | Low | Yes |
 | `prerequisite-map.md` | Generated analysis | Every build | **No — never hand-edit** |
 | `ROADMAP.md` | Process tracker | Every session | Yes |
+| `DECISIONS.md` | Pending decisions, expanded for human judgment | As decisions resolve | Yes |
 
 Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in the map — full chains, reverse index, traffic counts, convention onsets — is derived.
 
@@ -38,7 +39,7 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 ## Active Work
 *What's currently being built or decided right now.*
 
-- **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 280 skills, 596 edges, max chain depth 30. No stubs remain.
+- **Graph state:** **complete.** Every band Pre-K through Grade 12 authored at atomic grain — 279 skills, 595 edges, max chain depth 30. No stubs remain. (Synthetic division cut 2026-07-26, see Decision Log.)
 - **Integrity:** zero unresolved references, zero cycles, zero backward-in-time edges, zero backward-developmental edges.
 - **Next pass:** the simple/certain/generalizable filter, method by method, starting at the top of §1's direct-uses ranking. No authoring or rulings outstanding.
 - **Blocked queue: cleared 2026-07-25.** All six items ruled.
@@ -60,13 +61,13 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 | Rule on the 4 skills ambiguous between convention and content (`prerequisite-map.md` §4b) | Done — 2026-07-25. Three ruled content; convert-linear-forms ruled a convention with a Grade 9 onset, dropping its edge into solve-by-elimination |
 | Confirm order of operations as a Grade 5 convention | Done — 2026-07-25. Ruled content at introduction, convention thereafter; this refined the model for every convention, not just this one |
 | Assign onset points to any further conventions named in the progression | Not Started — four carry onsets now: order of operations (G5), convert linear forms (G9), simplify a radical (G11), rationalize a denominator (G11) |
-| Name a node for "letter as unknown" below Grade 6 | Not Started — surfaced by the G6 pass; *write an algebraic expression* still has no earlier anchor for its actual move, even now that Pre-K–5 is authored |
+| Name a node for "letter as unknown" below Grade 6 | Done — 2026-07-26. Ruled leave as-is: Grade 6 is likely the genuine inception point; no new node authored. See `DECISIONS.md` #7 |
 | Rule on the orphaned measurement strand | Done — 2026-07-25. Ruled under-connected; three edges added. Telling time did not hold up and stays terminal |
-| Decide whether telling time (G1) earns its place | Not Started — the last orphaned skill below Grade 6, and the honest test case for the necessity question. For the filter pass |
-| Decide whether scientific notation (G8) earns its place | Not Started — authored because the progression names it, but it is terminal: nothing in Grades 9–12 uses it |
+| Decide whether telling time (G1) earns its place | Done — 2026-07-26. Kept: time-based word problems root back to telling time, even though no downstream skill currently expresses that in the graph. Remains terminal — see `DECISIONS.md` #5 |
+| Decide whether scientific notation (G8) earns its place | Done — 2026-07-26. Kept: bridges exponent properties to practical/calculator use and conceptually to logarithms, though the logarithm tie is conceptual, not a solving prerequisite. Remains terminal — see `DECISIONS.md` #6 |
 | Apply the simple/certain/generalizable filter to the Linear Progression | Not Started — Doc's call; methods brought one at a time, not pre-filtered |
-| Rule on the §5 filter flags raised so far (synthetic division, special right triangles, quadratic formula ordering, long division) | Not Started — Doc's call |
-| Decide whether Piagetian stage tags should be finer than per-band | Not Started — every skill currently inherits its band's tag from the progression; the readiness check is only as sharp as those tags |
+| Rule on the §5 filter flags raised so far (synthetic division, special right triangles, quadratic formula ordering, long division) | Done — 2026-07-26. Synthetic division cut, special right triangles kept, quadratic formula ordering confirmed, long division edge confirmed as-is. See `DECISIONS.md` #1-4 |
+| Decide whether Piagetian stage tags should be finer than per-band | Done — 2026-07-26. Ruled keep per-band. See `DECISIONS.md` #8 |
 
 *Superseded: "Granular skill breakdowns below the current progression grain (if needed later)". That item was the parent of the whole decomposition effort and was still marked Not Started while the graph was already 179 nodes deep. Replaced by the per-band rows above.*
 
@@ -74,11 +75,11 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 
 | Item | Status |
 |---|---|
-| Pattern recognition & spatial reasoning — placement relative to number sense | Not Started |
-| Symbolic language (numerals, operators) vs. conceptual language (more/less/same) — timeline distinction | Not Started |
-| Readiness markers — how to know a concept can be introduced with reasonable expectation of learning | Not Started |
-| Extension into post-12 reasoning (frontal lobe development continues to ~25) | Not Started |
-| Does the framework eventually warrant its own project, separate from the mathematics curriculum? | Not Started |
+| Pattern recognition & spatial reasoning — placement relative to number sense | Done — 2026-07-26. Ruled: both run parallel to number sense at Pre-K, not dependent on it; confirmed already modeled that way in `skills.csv`. Numeric pattern recognition would be the exception, needing number sense as a prerequisite. See `DECISIONS.md` #10 |
+| Symbolic language (numerals, operators) vs. conceptual language (more/less/same) — timeline distinction | Done — 2026-07-26. Ruled: conceptual language precedes symbolic language developmentally; comparison symbols (>, <, =, ≠) come later still, curricularly. See `DECISIONS.md` #11 |
+| Readiness markers — how to know a concept can be introduced with reasonable expectation of learning | Done — 2026-07-26. Ruled: a three-tier assessment model (general expectation, anecdotal expectation, individual assessment). Promoted to `framework.md` § Derived Principles. See `DECISIONS.md` #12 |
+| Extension into post-12 reasoning (frontal lobe development continues to ~25) | In Progress — Doc's first-pass framing recorded 2026-07-26 (over-training vs. under-training depending on the student's path), explicitly flagged as still being workshopped. See `DECISIONS.md` #13 |
+| Does the framework eventually warrant its own project, separate from the mathematics curriculum? | Done — 2026-07-26. Ruled: eventually yes, stays part of this project for now. The "math for strongly supported reasoning, not math for math's sake" stance promoted to `framework.md` § Derived Principles. See `DECISIONS.md` #14 |
 
 ---
 
@@ -115,6 +116,10 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Ruled the four §4b form-transformation skills. Simplify a rational expression, radical ↔ rational-exponent conversion, and standard → vertex form are content. Converting among linear forms is a convention with a Grade 9 onset, so its edge into solve-by-elimination comes out.
 - **2026-07-25** — The orphaned measurement skills were under-connected rather than peripheral. Circumference rests on perimeter (circumference *is* perimeter generalized to a curve), decimal notation on money (a child's first two-place decimal), scale drawings on unit conversion. Telling time had no link that held up and remains terminal, deliberately, rather than being given a rationalized edge.
 - **2026-07-25** — Removed the edge from half-angle identities to simplify-a-radical. Half-angle *produces* a radical rather than consuming a simplified one, so the edge violated the output-form principle — the same error the √50 / distance-formula ruling corrected. Caught by the new after-onset half of the convention audit.
+- **2026-07-26** — Ruled the first three §5 filter flags, via `DECISIONS.md`. Synthetic division (G11): cut — confirmed zero downstream connections in `skills.csv`, per Doc's own rule that an unconnected fail-generalizable node gets cut. Special right triangles (G10): kept — they're the Pythagorean theorem specialized to two variables, and ground the unit circle in a familiar concrete case. Quadratic formula ordering (G9): confirmed as already correct — completing the square before the formula, since deriving the formula from the general quadratic is the intended payoff of the completing-the-square method, not a separate memorized artifact.
+- **2026-07-26** — Ruled the fourth §5 filter flag and the two remaining orphaned-skill questions, via `DECISIONS.md`. Long division (G4): confirmed as-is — numeric and polynomial long division are the same algorithm, taught by direct reference back to the numeric procedure, not an inferred transfer. Telling time (G1): kept — time-based problems root back to it, though no downstream skill currently expresses that dependency; stays terminal. Scientific notation (G8): kept — bridges exponents to practical/calculator use and conceptually to logarithms, but the logarithm tie is conceptual (shared ancestor in integer exponent rules), not a solving prerequisite; stays terminal, no `related_to` edge added without a specific request to add one.
+- **2026-07-26** — Ruled five more items via `DECISIONS.md`. "Letter as unknown" (#7): leave as-is — Grade 6 is likely the genuine inception point, no earlier node authored. Stage-tag granularity (#8): keep per-band. Grade 10 logic block placement (#9): leave as-is — informal statement-reason proof happens before Grade 10, but *formal* given-prove proof belongs there specifically because geometry at that level is uniquely tangible/definition-heavy in a way algebra isn't yet; the node's high traffic argues Grade 10 is the right home, not that it should move. Pattern recognition & spatial reasoning (#10): both run parallel to number sense at Pre-K (spatial reasoning clarified as positional/spatial vocabulary); confirmed `pk.pattern.extend_repeating` and `pk.geo.positional_language` are already independent roots in `skills.csv`, so no change was needed. Symbolic vs. conceptual language (#11): conceptual language (more/less/same) precedes symbolic language (numerals/operators) developmentally, with comparison symbols (>, <, =, ≠) coming later still, curricularly.
+- **2026-07-26** — Ruled the final three framework-layer items via `DECISIONS.md`, closing out the original Backlog. Readiness markers (#12): a three-tier assessment model (general expectation from literature/curricular materials, anecdotal expectation from teacher experience, individual reality from direct assessment) — promoted to `framework.md` § Derived Principles as durable guiding content, not just a process ruling. Post-12 extension (#13): Doc explicitly flagged this as a first-pass framing still being workshopped (over-training vs. under-training depending on the student's eventual path) — left open, not promoted, not marked Done. Framework-as-own-project (#14): ruled eventually yes, stays part of this project for now; the underlying stance — "math for strongly supported reasoning," not "math for math's sake," applying and amplifying inductive/deductive reasoning via mathematical tools for reason-based rather than feelings-based conclusions — promoted to `framework.md` § Derived Principles alongside #12.
 
 ---
 
@@ -136,4 +141,5 @@ Edit `skills.csv`, re-run `python3 build.py` from the repo root. Everything in t
 - **2026-07-25** — Added Kindergarten to the grade encoding (Pre-K → -1, K → 0) and a `stage` column to `skills.csv`, with a `build.py` check for edges that run backward developmentally. The check came up clean across all 497 existing edges.
 - **2026-07-25** — Authored Pre-K through Grade 5 to atomic grain. 24 stubs authored in place plus 35 new nodes, including the entire Kindergarten band. Graph went 245 → 280 nodes, 221 → 280 authored, 497 → 595 edges, chain depth 14 → 30. **No stubs remain — the graph is complete.**
 - **2026-07-25** — Reworked §1 to rank by direct uses as well as total downstream, and excluded conventions from the terminal-skills list since they are terminal by construction rather than orphaned.
+- **2026-07-26** — Removed synthetic division (G11) from `skills.csv` per the §5 filter ruling in `DECISIONS.md` #1 — confirmed zero downstream connections before cutting. Graph: 280 → 279 nodes, 596 → 595 edges. `prerequisite-map.md` regenerated; rebuild clean.
 - **2026-07-25** — Cleared the blocked queue. Added the `onset` column and rewrote §4b around the two-phase model, stating for each skill the grade it is content and the grade from which it is a convention. The audit now checks both phases; its new after-onset half immediately caught a real violation (half-angle → simplify a radical), which was removed. Added three measurement edges, dropped the convert-linear-forms edge, and rewrote §5's orphan observation now that one skill rather than four is affected. Graph: 595 → 596 edges; `kind=convention` and `kind=ambiguous` no longer appear in the schema.
