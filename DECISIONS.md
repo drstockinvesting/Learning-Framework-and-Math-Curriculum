@@ -148,8 +148,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Author a new node** — name and place an earlier skill (e.g., using a blank/box/question-mark placeholder for an unknown, which some elementary progressions include before letters) and wire it as a prerequisite to *write an algebraic expression*.
 - **Leave it as-is** — treat Grade 6 as the genuine, deliberate introduction point; no earlier anchor needed.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Leave as-is.** Doc's ruling: Grade 6 is likely the genuine inception point for "letter as unknown" — no earlier anchor needed. `write an algebraic expression` stays as authored, without a new Pre-K-5 node.
+
+**Decision:** Leave as-is — no new node.
+**Date:** 2026-07-26
 
 ---
 
@@ -165,8 +167,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Keep per-band** — matches how the source progression itself is organized; simpler to maintain, consistent with "boundaries are fuzzy by design" from the Premise layer.
 - **Go finer (per-skill)** — more precise readiness checking, at the cost of tagging all 280 skills individually and re-running the backward-developmental-edge audit.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Keep per-band.** Doc's ruling: no change to the tagging mechanism.
+
+**Decision:** Keep per-band.
+**Date:** 2026-07-26
 
 ---
 
@@ -182,8 +186,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Leave placement as-is** — Grade 10 Geometry is a reasonable home regardless of the graph's traffic numbers; no change needed.
 - **Revisit placement/framing** — treat formal logic's introduction as a deliberate developmental milestone rather than an incidental geometry unit, which could mean re-sequencing or at minimum re-framing it in `math-curriculum.md`.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Leave placement as-is**, with a substantive distinction Doc drew that's worth recording rather than just the verdict. There is room for proof prior to Grade 10 geometry, but "formal" is the key word: before this point, an informal statement-reason model of proof is taught; the given-prove model of *formal* proof is reserved for Grade 10 specifically because geometry at that level has a tangible, conceptual nature that algebra doesn't yet have — not because the rest of math is somehow less definition-heavy. The high traffic/role this node has doesn't argue for moving it; it argues that Grade 10 geometry is genuinely the right home for the formal-proof milestone.
+
+**Decision:** Leave placement as-is — Grade 10 geometry is the deliberate home for *formal* (given-prove) proof, distinct from informal statement-reason proof taught earlier.
+**Date:** 2026-07-26
 
 ---
 
@@ -194,12 +200,14 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 
 **Question:** Where does pattern recognition and spatial reasoning sit relative to number sense in the developmental sequence?
 
-**Context:** Named as an open item in `framework.md`/`ROADMAP.md` with no further elaboration yet.
+**Context:** Named as an open item in `framework.md`/`ROADMAP.md` with no further elaboration yet. Asked Doc to clarify what "spatial reasoning" meant here; answer: positional/spatial vocabulary (over/under, in/out, near/far, up/down) — the already-authored Pre-K node `pk.geo.positional_language`.
 
-**Options:** _(not yet articulated — needs a first pass at what the actual choice is)_
+**Options:** _(resolved below rather than needed — see Decision)_
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Runs parallel to number sense; leave as-is.** Doc's ruling: at Pre-K and other early levels, pattern recognition (shape or word patterns) and spatial reasoning run parallel to number sense — they are not built on top of it. The exception is pattern recognition that specifically involves numbers, which does have number sense as a genuine prerequisite. Checked `skills.csv` against this: `pk.pattern.extend_repeating` (pattern recognition) has no prerequisites, resting on sorting (`pk.sort.one_attribute`), not on number sense; `pk.geo.positional_language` (spatial/positional vocabulary) is also a ROOT node with no prerequisites. Both are already modeled exactly as parallel, independent roots — no numeric-pattern node exists that's currently misattached to number sense either. The graph already reflects the ruling; no change needed.
+
+**Decision:** Leave as-is — pattern recognition and positional/spatial vocabulary are correctly modeled as parallel to number sense, not dependent on it.
+**Date:** 2026-07-26
 
 ---
 
@@ -209,10 +217,12 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 
 **Context:** Named as an open item with no further elaboration yet.
 
-**Options:** _(not yet articulated)_
+**Options:** _(resolved below — see Decision)_
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided.** Doc's ruling: conceptual language (more/less/same) develops before symbolic language (numerals, operators) in terms of human development. Numerals and operators are the first point, from a curricular standpoint, where formality is brought to arithmetic structure. Comparison notation (>, <, =, ≠) for comparing quantities comes later still, curricularly — after both conceptual language and basic symbolic language (numerals/operators) are established. This gives a three-stage curricular timeline: conceptual language → symbolic language (numerals/operators) → comparison symbols.
+
+**Decision:** Conceptual language precedes symbolic language (numerals/operators) developmentally; comparison symbols (>, <, =, ≠) come later still, curricularly.
+**Date:** 2026-07-26
 
 ---
 
