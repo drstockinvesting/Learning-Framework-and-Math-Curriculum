@@ -89,8 +89,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Weaken/annotate the edge** — keep long division taught but mark the polynomial connection as an assumption pending evidence, not a settled dependency.
 - **Investigate further** — before ruling, look for evidence (classroom experience, pedagogy literature) on whether the numeric-to-polynomial transfer actually happens.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Confirm the edge as-is.** Doc's ruling: numeric long division and polynomial long division are the same algorithm applied to a different kind of dividend — not an analogy but an exact structural match — and the polynomial version is taught by direct reference back to the numeric procedure. The transfer isn't inferred, it's how the lesson is actually given. No change to the graph; the edge from `g4.div.multi_digit_division` into `g11.poly.long_division` stands as authored.
+
+**Decision:** Confirm the edge as-is — no change.
+**Date:** 2026-07-26
 
 ---
 
@@ -108,8 +110,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Keep it** — treat it as a legitimate life-skill inclusion the mathematical-reasoning graph can't see a dependency for, but that belongs anyway.
 - **Cut it** — apply the necessity standard strictly: no downstream consumer means it doesn't belong in a graph whose stated purpose is stripping non-essential content.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Keep.** Doc's ruling: telling time gives students context for the passage of time and for comparing durations — any word problem scenario involving time roots back to being able to tell time in the first place. That's a real necessity claim, just one the current dependency graph doesn't have a node to express: the progression has no authored "elapsed time" or time-based rate/word-problem skill for `tell_time` to gate. Kept as-is, still terminal in the graph for now — same status as the practical-life-skill option, not a rationalized edge. If a downstream time-based skill (e.g. elapsed time, or rate problems phrased in clock time) is authored later, it should take `g1.meas.tell_time` as a prerequisite; that's a future authoring item, not part of this ruling.
+
+**Decision:** Keep — no graph change; remains terminal until a downstream time-based skill is authored.
+**Date:** 2026-07-26
 
 ---
 
@@ -125,8 +129,10 @@ The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does no
 - **Keep it** — standard scope-and-sequence content with real-world utility (measurement, science contexts) the math graph doesn't capture.
 - **Cut it** — same necessity standard as telling time: no downstream consumer, doesn't belong.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decided: Keep.** Doc's ruling: scientific notation bridges properties of exponents to practical uses — reading calculator/science output — and connects to logarithms taught later in the 9-12 band. Checked the graph for that logarithm tie: `skills.csv` shows `g8.exp.scientific_notation` and the logarithm skills (`g11.explog.evaluate_log`, `log_properties`, etc.) share a common ancestor, `g8.exp.integer_exponent_rules`, but scientific notation is not itself in the logarithm chain — evaluating or solving logs doesn't require reading/writing a x 10^n notation first. The connection is real but conceptual (both are about orders of magnitude in the exponent), not a solving prerequisite, which is the same distinction the graph already draws elsewhere with `related_to` (e.g. midpoint/mean). Kept; no prerequisite edge added, since none would be honest. If the conceptual tie to logarithms is worth making visible in the map, that's a `related_to` entry to add as a follow-up, not part of this ruling.
+
+**Decision:** Keep — no graph change; remains terminal, logarithm connection is conceptual rather than a prerequisite.
+**Date:** 2026-07-26
 
 ---
 
