@@ -287,8 +287,9 @@ than the modest grade level suggests.
   algebraic modelling needs.
 - **Alternative:** model the situation before choosing an operation — bar models or a
   part-whole number bond at Grades 1–5, an explicit expression at Grade 6 and after. This
-  is the same part-whole structure already adopted at `k.compose.decompose_to_10_objects`, and
-  it feeds directly into `g6.expr.write_expression` (8 direct uses / 189 downstream),
+  is the same part-whole structure already adopted at
+  `k.compose.decompose_to_10_objects`, and it feeds directly into
+  `g6.expr.write_expression` (8 direct uses / 189 downstream),
   where reading for structure is the whole skill.
 - **Graph:** no node; it competes with the modelling that feeds
   `g6.expr.write_expression` (8 / 189).
@@ -1688,35 +1689,460 @@ on the framework's stated purpose rather than only on geometry.
 
 ### Right-triangle trigonometry (Grade 10)
 
-_(not yet surveyed)_
+*Chain: similar triangles (G8–G10) → trig ratios as side ratios (G10) → solving for a
+side and an angle (G10) → the unit circle (G11).*
+
+#### Trig ratios as constants determined by the angle  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 10 — the similarity-based derivation is standard in better
+  treatments; in practice the ratios are often presented as definitions to accept.
+- **Used for:** defining sine, cosine, and tangent.
+- **Role:** terminal.
+- **Simple:** passes. Three ratios of two sides each.
+- **Certain:** passes.
+- **Generalizable:** passes, and the derivation is what makes it so. All right triangles
+  with a given acute angle are similar, so the ratio of any two sides depends on the angle
+  alone — which is why the ratio is a *function* of the angle, and why a table or a
+  calculator can hold it. That is the whole conceptual content of the topic, and it is one
+  sentence built entirely on `g10.geo.similarity_aa`, which the student already has.
+- **Longitudinal:** stated this way, the unit circle at Grade 11 is a re-expression rather
+  than a redefinition — set the hypotenuse to 1 and the ratios *become* the coordinates.
+  Stated as three definitions to memorize, the unit circle looks like a second, unrelated
+  definition of the same words, and students routinely treat it as one.
+- **Graph:** `g10.trig.define_ratios` → `g10.trig.side_from_ratio`,
+  `g10.trig.angle_from_inverse` → `g11.trig.unit_circle_definition`.
+
+#### SOHCAHTOA  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 10 — universal mnemonic for the three ratios.
+- **Used for:** recalling which ratio is which.
+- **Role:** terminal in practice.
+- **Simple:** passes.
+- **Certain:** passes — it encodes the definitions correctly, which distinguishes it from
+  most mnemonics in this catalog. It is not false and it does not collide with a
+  neighbouring rule.
+- **Generalizable:** it names the three ratios and nothing else. It says nothing about why
+  the ratio depends only on the angle, and it stops at the right triangle — there is no
+  SOHCAHTOA for an obtuse angle, which is exactly where Grade 11 goes.
+- **Longitudinal:** the honest reading is that this is a *labelling* aid for a method that
+  passes on its own, not a substitute method — closer to "Does McDonald's Sell
+  Cheeseburgers" for long division than to FOIL. A student who understands the similarity
+  argument and also remembers the acronym has lost nothing. A student who has only the
+  acronym has the same problem as a student with only the log rules.
+- **The tension:** whether a mnemonic attached to a passing method is in scope for the
+  filter at all. If it is, the rule-versus-reason class covers it; if the filter evaluates
+  methods rather than aids, SOHCAHTOA is simply not the kind of thing it judges. This is
+  the cleanest instance of that boundary question in the catalog, which is why it is
+  flagged here rather than folded into the class.
+- **Alternative:** none as such; the similarity derivation is the method, with or without
+  the acronym.
+- **Graph:** no node; it attaches to `g10.trig.define_ratios`.
 
 ### The unit circle & identities (Grade 11)
 
-_(not yet surveyed)_
+*Chain: radians and standard position (G11) → unit circle definition (G11) → special
+angles and reference angles (G11) → graphs (G11) → identities (G11) → general solutions
+and inverse functions (G12).*
+
+#### The unit circle derived from special right triangles  ·  **PASSES (provisional)**
+
+*Rests on Doc's ruling at `DECISIONS.md` #2, which kept special right triangles precisely
+for this downstream payoff.*
+
+- **Commonly taught:** Grade 11 — the derivation is standard in better courses; the
+  memorized chart is more common.
+- **Used for:** exact values at the special angles, and the definition of the trig
+  functions beyond acute angles.
+- **Role:** terminal.
+- **Simple:** passes. One circle, one radius, coordinates read off.
+- **Certain:** passes.
+- **Generalizable:** passes. Setting the hypotenuse to 1 turns the Grade 10 ratios into
+  coordinates, which extends the definitions to any angle — obtuse, reflex, negative, or
+  beyond one revolution — without changing them. That is what right-triangle trigonometry
+  cannot do and what everything after Grade 11 requires.
+- **Longitudinal:** Doc's ruling on special right triangles named exactly this: grounding
+  the unit circle in a familiar concrete case is a real instructional advantage, and the
+  45-45-90 and 30-60-90 triangles are the Pythagorean theorem specialized rather than an
+  unrelated memorized fact. The chain is Pythagorean theorem → special right triangles →
+  unit circle exact values, with nothing unlearned at any step.
+- **Graph:** `g11.trig.unit_circle_definition` → `g11.trig.evaluate_special_angles`,
+  `g11.trig.reference_angles`.
+
+#### The memorized unit-circle chart  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 11 — sixteen angles and their coordinates, memorized as a
+  table; near-universal as a test-preparation practice.
+- **Used for:** producing exact values quickly.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes while remembered, and it is a large amount to remember with no
+  internal structure to recover it from.
+- **Generalizable:** **fails.** Sixteen memorized pairs cover sixteen angles. The chart
+  says nothing about any other angle, nothing about why the values are what they are, and
+  nothing that transfers — whereas the two special triangles plus reference angles produce
+  every one of the sixteen and extend to angles the chart does not list.
+- **Longitudinal:** a dead end that displaces a live chain. It also breaks the specific
+  payoff Doc's `DECISIONS.md` #2 ruling was made to secure: special right triangles were
+  kept *because* the unit circle would ground itself in them, and a memorized chart
+  discards that link at the moment it was supposed to pay off.
+- **Alternative:** the two special triangles plus reference angles and quadrant signs,
+  which reconstruct the whole circle from two facts the student already has.
+- **Graph:** no node; it competes with `g11.trig.evaluate_special_angles` and
+  `g11.trig.reference_angles`.
+
+#### "All Students Take Calculus" (ASTC)  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 11 — universal mnemonic for which functions are positive in
+  which quadrant.
+- **Used for:** determining the sign of a trig value by quadrant.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes as stated, but it is one more unmotivated four-item sequence in a
+  year already dense with them, and it is regularly misremembered by rotation.
+- **Generalizable:** **fails.** It covers sign only, and only for the three primary
+  functions. It gives nothing for the reciprocal functions, nothing for the graphs,
+  nothing for the identities, and nothing beyond Grade 11.
+- **Longitudinal:** the fact it encodes is immediate from the definition the student has
+  just been given: on the unit circle, cosine *is* the x-coordinate and sine *is* the
+  y-coordinate, so the signs are the signs of the coordinates in that quadrant — which the
+  student has known since Grade 6. The mnemonic replaces a one-step deduction from the
+  current definition with a memorized list, at the exact moment the definition is being
+  established.
+- **Alternative:** read the signs off the coordinates, from
+  `g11.trig.unit_circle_definition` and `g6.ns.negative_numbers` (10 / 155).
+- **Graph:** no node; it competes with `g11.trig.reference_angles`.
+
+#### Pythagorean identities derived from the unit circle  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 11 — standard, though frequently presented as three
+  identities to memorize.
+- **Used for:** simplifying and verifying trigonometric expressions.
+- **Simple:** passes. One identity, with two corollaries obtained by dividing through.
+- **Certain:** passes.
+- **Generalizable:** passes. sin²θ + cos²θ = 1 *is* x² + y² = 1 for a point on the unit
+  circle — the Pythagorean theorem, unchanged, in new notation. Dividing through by cos²θ
+  or sin²θ gives the other two, so there is one fact and two derivations rather than three
+  facts.
+- **Role:** terminal.
+- **Longitudinal:** this is the Grade 8 Pythagorean theorem doing work three grades later
+  without modification, which is the pattern Longitudinal Alignment is built to reward.
+  Memorized as three separate identities it is three more items in the Grade 11 pile;
+  derived, it is one item the student already had.
+- **Graph:** `g11.trig.pythag_identities`; rests on `g8.geo.pythagorean_theorem`
+  (6 / 26) and `g11.trig.unit_circle_definition`.
 
 ### Limits & derivatives (Grade 12)
 
-_(not yet surveyed)_
+*Chain: slope and rate of change (G8) → average versus instantaneous rate (G12) → the
+limit definition of the derivative (G12) → the differentiation rules (G12).*
+
+#### The derivative introduced as the limit of a difference quotient  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 12 — standard in AP Calculus and every serious treatment.
+- **Used for:** defining the derivative.
+- **Role:** both — the definition, and the tool for the handful of derivatives computed
+  from it directly.
+- **Simple:** passes as a definition. It is one quotient and one limit.
+- **Certain:** passes.
+- **Generalizable:** passes. Every differentiation rule is a theorem about this one
+  definition, so the rules are consequences rather than a second list to learn — and the
+  definition is what makes the derivative mean something when the function is given by a
+  table or a graph rather than a formula.
+- **Longitudinal:** `non-negotiable-skills.md` Track 3 identifies
+  `derivative_definition` as the single node every downstream calculus skill passes
+  through, and `prerequisite-map.md` traces it back to Grade 8 slope. The whole of
+  calculus is Grade 8 rate of change with the interval taken to zero — which is why the
+  Grade 8 method choice matters at Grade 12, and why "rise over run" taught as a rate
+  rather than a mnemonic pays here.
+- **Graph:** `g12p.lim.avg_vs_inst_rate` → `g12p.lim.derivative_definition` →
+  `g12c.der.from_definition`; rests on `g8.lin.slope_from_two_points` (7 / 45).
+
+#### The differentiation rules taught before the definition  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 12 — common in courses under time pressure and in
+  non-AP treatments: the power, product, quotient, and chain rules presented as
+  procedures, with the limit definition mentioned and moved past.
+- **Used for:** computing derivatives quickly.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** **fails** in the same shape as the exponent-rule and log-rule cases,
+  but with a sharper consequence. A student who has the rules without the definition can
+  differentiate a formula and cannot say what a derivative *is* — so they cannot
+  differentiate a function given as a table, cannot interpret the result in context, and
+  cannot set up a related-rates or optimization problem, which is where the rules are
+  supposed to be going.
+- **Longitudinal:** fails retroactively at Grade 12, which is late enough that there is no
+  later grade to repair it. It is also the exact inversion Doc already ruled against at
+  `DECISIONS.md` #3 for the quadratic formula: the general result taught before the method
+  it is the general result *of*, turning a derived fact into an artifact to memorize.
+- **Alternative:** the limit definition first, with the power rule derived from it and the
+  remaining rules stated as theorems about it — the same ordering Doc enforced for
+  completing the square and the quadratic formula.
+- **Graph:** the ordering is already correct in the graph —
+  `g12c.der.from_definition` precedes `g12c.der.power_rule`,
+  `g12c.der.product_quotient`, and `g12c.der.chain_rule`.
+
+#### Related rates and optimization taught as problem templates  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 12 — the ladder problem, the cone problem, the fence problem,
+  each with a memorized setup.
+- **Used for:** applied derivative problems.
+- **Role:** terminal.
+- **Simple:** passes per template — and the template count is the problem, since there is
+  one per problem type.
+- **Certain:** passes on problems matching a template, fails on any that does not, with no
+  way for the student to tell which they are looking at.
+- **Generalizable:** **fails.** It is the key-word strategy from Grade 2, wearing a cap
+  and gown: pattern-match the surface features of a word problem to a remembered procedure
+  rather than model the situation. It degrades exactly as problems get less standard,
+  which is the same failure curve.
+- **Longitudinal:** these problems are where the framework's stated purpose actually
+  lands — *math for strongly supported reasoning*, scrutinizing a situation and making a
+  quantitative decision. Taught as templates they are the opposite: reasoning replaced by
+  recognition, at the last point in K–12 where it could have been exercised.
+- **Alternative:** model the situation — name the quantities, write the relationship
+  between them, differentiate the relationship — which is one method for every problem and
+  is the same modelling move the tape diagram introduced at Grade 6.
+- **Graph:** `g12c.der.related_rates`, `g12c.der.optimization`.
 
 ### Integrals (Grade 12)
 
-_(not yet surveyed)_
+*Chain: area as multiplication (G3) → finite series (G11) → Riemann sums (G12) →
+the definite integral (G12); and division as inverse (G3) → antiderivatives (G12). The
+two meet at the Fundamental Theorem.*
+
+#### The integral introduced as a limit of Riemann sums  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 12 — standard.
+- **Used for:** defining the definite integral.
+- **Role:** both.
+- **Simple:** passes as a definition.
+- **Certain:** passes.
+- **Generalizable:** passes. Defined as a limit of sums, the integral means the same thing
+  for area, distance, volume, work, and probability density — the applications are one
+  idea, not a list. Defined as "the opposite of a derivative," it means nothing until the
+  Fundamental Theorem arrives and cannot be applied to anything that is not a formula.
+- **Longitudinal:** this is the Grade 3 area-as-multiplication chain arriving at its
+  destination — a Riemann sum is rectangles of width × height, summed, which is what area
+  has meant since Grade 3, and `non-negotiable-skills.md` Track 3 traces exactly that
+  path. Nine grades of the same idea, unmodified.
+- **Graph:** `g12c.int.riemann_sum` → `g12c.int.ftc`; rests on
+  `g3.area.area_as_multiplication` (6 / 128) and `g11.seq.infinite_geometric`.
+
+#### The antiderivative as the undo of the derivative  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 12 — universal.
+- **Used for:** finding antiderivatives.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** passes. It is the final stage of the division-as-inverse chain —
+  `skills.csv` records it as "undo generalized to operators," the last call-back in the
+  widest chain in the graph, running from Grade 3 arrays to Grade 12 without a break.
+- **Longitudinal:** the constant of integration is the one place this needs care: it is
+  not a decoration but the consequence of undoing an operation that lost information,
+  which is the same reason squaring both sides can introduce extraneous solutions at
+  Grade 11. Taught that way it is one more instance of a structure the student has;
+  taught as "+ C, don't forget," it is a mark-scheme rule.
+- **Graph:** `g12c.int.antiderivative` → `g12c.int.ftc`; rests on
+  `g3.mult.division_as_inverse` (14 / 230).
+
+#### u-substitution taught as pattern recognition  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 12 — "look for a function and its derivative," with a
+  catalogue of recognizable forms.
+- **Used for:** integrating composite functions.
+- **Role:** terminal.
+- **Simple:** passes once the pattern is seen; the seeing is the hard part and is not
+  itself a procedure.
+- **Certain:** **fails as a general method** — there is no algorithm that decides what to
+  substitute, and a student can spend a long time on a substitution that leads nowhere.
+  Integration is genuinely not algorithmic in the way differentiation is.
+- **Generalizable:** passes as far as it goes. It is the chain rule reversed, and stating
+  it that way is what lets the student *predict* which substitutions might work rather
+  than recognize which ones have worked before.
+- **The tension:** this is the catalog's one case where the certainty criterion may be
+  asking for something the mathematics does not have. No method for integration is certain
+  in the sense long division is; the search is irreducible. So either the criterion has a
+  scope limit at genuinely non-algorithmic content, or a large and legitimate part of
+  Grade 12 fails it. Doc's call — and unlike the rule-versus-reason class, this one is not
+  about how a method is taught but about what the criterion can demand.
+- **Alternative:** state it as the chain rule reversed rather than as a pattern
+  catalogue — which does not make it certain, but makes the search informed.
+- **Graph:** `g12c.int.antiderivative`; rests on `g12c.der.chain_rule`.
 
 ---
 
 ## Part 4: Statistics & Probability
 
+*Per `non-negotiable-skills.md` Track 4, this track has a shape the others do not:
+thin-rooted and late-blooming, almost entirely Grade 12 content resting on a handful of
+Grade 2, 6, and 7 seeds — a **delayed failure** pattern, where a weak link produces no
+visible symptom for years and then collapses all at once. That raises the stakes on the
+early method choices below out of proportion to their grade level.*
+
 ### Data display & measures of center (Grade 2–6)
 
-_(not yet surveyed)_
+*Chain: picture and bar graphs (G2) → statistical variability and distributions (G6) →
+mean (G6) → shape, center, and spread (G12) → the normal model (G12).*
+
+#### The mean computed as fair-sharing, then as a balance point  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 6 — the levelling or fair-share model is standard in Eureka
+  and the *Progressions*; the balance-point reading is less common and arrives later.
+- **Used for:** defining and computing the mean.
+- **Role:** both.
+- **Simple:** passes. Total shared equally.
+- **Certain:** passes.
+- **Generalizable:** passes. Fair-sharing *is* division, so the mean is a call-back to
+  `g3.mult.division_as_inverse` rather than a new formula — `non-negotiable-skills.md`
+  confirms it as the third instance of that call-back, after Tracks 1 and 3. The
+  balance-point reading is what makes standard deviation and the sampling distribution
+  legible at Grade 12: deviations from the mean sum to zero because the mean is where the
+  distribution balances.
+- **Longitudinal:** taught as "add them up and divide," the mean is a recipe, and Grade 12
+  standard deviation arrives as an unrelated and much worse recipe. Taught as a balance
+  point, standard deviation is the natural next question — how far from the balance point,
+  typically? — and the Grade 12 formula answers a question the student already has.
+- **Graph:** `g6.stat.mean` → `g12s.desc.mean_sd` → `g12s.norm.z_scores`.
+
+#### Mean, median, and mode taught as a set of three to compute  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 6–8 — near-universal; the three are introduced together as
+  "measures of center," each with its procedure, and exercises ask for all three.
+- **Used for:** summarizing a data set.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes as computation.
+- **Generalizable:** **fails**, because computing all three answers no question. The only
+  reason to have three measures is that they respond differently to skew and outliers —
+  which is *why* median income is reported and mean income is not, and which is the entire
+  point. A student who can compute all three and cannot say which to use has the
+  procedures and none of the judgment.
+- **Longitudinal:** this is where the framework's stated purpose bears most directly.
+  *Math for strongly supported reasoning* means "a general skill set for scrutinizing
+  situations and making quantitative decisions," and choosing a summary statistic
+  appropriate to a distribution's shape is one of the few places K–12 asks exactly that.
+  Grade 12 shape-center-spread assumes the judgment was built; delivered as three
+  procedures, it was not.
+- **Alternative:** introduce the three against distributions where they disagree, so the
+  question is always *which one and why* rather than *compute all three*.
+- **Graph:** `g6.stat.mean`; `g12s.desc.shape_center_spread`.
 
 ### Probability models & sampling (Grade 7–12)
 
-_(not yet surveyed)_
+*Chain: probability models (G7) → sampling and inference from samples (G7) → sampling
+methods and bias (G12) → the sampling distribution and the Central Limit Theorem (G12).*
+
+#### Probability from experiments before formulas  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 7 — standard in the *Progressions* and in Eureka: estimate a
+  probability from repeated trials, then compare with the theoretical model.
+- **Used for:** introducing probability.
+- **Role:** bridge.
+- **Simple:** passes.
+- **Certain:** passes as a method, while producing estimates that vary — which is the
+  content, not a defect.
+- **Generalizable:** passes, and it is the only route that reaches Grade 12. Watching
+  experimental proportions converge on the theoretical value as trials increase *is* the
+  Law of Large Numbers, and it is the intuition the sampling distribution and the Central
+  Limit Theorem rest on entirely.
+- **Longitudinal:** the delayed-failure shape makes this the highest-leverage choice in
+  Track 4. A student who met probability only as counting favourable outcomes over total
+  outcomes arrives at Grade 12 with no reason to expect a sample statistic to behave
+  predictably, and inference becomes formula-following at the exact moment it should
+  become reasoning.
+- **Graph:** `g7.prob.probability_models` → `g12s.samp.sampling_distribution`.
+
+#### Sampling taught without bias as the organizing idea  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 7–12 — sampling methods presented as a vocabulary list to
+  identify (simple random, stratified, cluster, convenience, systematic).
+- **Used for:** naming sampling designs.
+- **Role:** terminal.
+- **Simple:** passes as vocabulary.
+- **Certain:** passes as identification.
+- **Generalizable:** **fails.** Naming a design is not the skill; recognizing what a
+  design does to the conclusion is. A student who can label a sample "convenience" and
+  cannot say which way its bias points, or that a biased sample cannot be rescued by
+  making it larger, has learned terminology instead of the reasoning it was meant to
+  carry.
+- **Longitudinal:** this is the single most transferable content in the statistics track
+  and the most likely to be used in adult life — every poll, study, and claim from data
+  the student meets afterward turns on it. Delivered as vocabulary it transfers nowhere.
+- **Alternative:** organize the whole topic around what could make this sample
+  unrepresentative and which way that would push the answer, with the design names
+  attached to worked cases rather than defined in advance.
+- **Graph:** `g12s.samp.methods_bias` → `g12s.samp.sampling_distribution`.
 
 ### Inference & regression (Grade 12)
 
-_(not yet surveyed)_
+*Chain: conditionals and logic (G10) → hypothesis test logic (G12); linear equations
+(G8–G9) → least-squares regression (G12).*
+
+#### Hypothesis testing rooted in the contrapositive  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 12 — the logical structure is standard in good AP Statistics
+  teaching; the calculator procedure below is what happens more often.
+- **Used for:** stating hypotheses and interpreting a p-value.
+- **Role:** terminal.
+- **Simple:** passes. Assume the null, ask how surprising the data would be, reject if
+  surprising enough.
+- **Certain:** passes as a procedure.
+- **Generalizable:** passes. It is proof by contradiction with a probability attached, and
+  the asymmetry students find hardest — why one can reject a null hypothesis but never
+  accept it — is exactly the converse-versus-contrapositive distinction from Grade 10.
+- **Longitudinal:** `prerequisite-map.md` §5 already traced this edge:
+  `hypothesis_test_logic` resolves back to `g10.logic.conditional_statements`, which is
+  why §5 raised the question of whether the Grade 10 logic block is a geometry topic at
+  all. Taught as the same reasoning in a new setting, Grade 12 inference is a re-expression
+  of Grade 10. Taught as its own machinery, it is the hardest topic in the course.
+- **Graph:** `g12s.inf.hypothesis_test_logic` → `g12s.inf.t_test`,
+  `g12s.inf.confidence_interval`; rests on `g10.logic.conditional_statements`
+  (59 downstream).
+
+#### Inference as a calculator procedure  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 12 — enter the data, choose the test from a menu, read the
+  p-value, compare with 0.05, write the canned conclusion sentence.
+- **Used for:** producing test results.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes at producing a number, and produces one just as readily when the
+  test's conditions are violated and the number is meaningless.
+- **Generalizable:** **fails.** It transfers to a different calculator and nowhere else.
+  The student cannot say what the p-value is the probability *of* — the standard
+  misreading, that it is the probability the null hypothesis is true, survives this
+  treatment intact — cannot check whether the test applies, and cannot interpret a result
+  outside the template sentence.
+- **Longitudinal:** the terminal failure of the whole track. Track 4's delayed-failure
+  shape means everything upstream was building toward this, and a procedure here converts
+  six years of groundwork into button-pressing. It is also the sharpest violation of the
+  framework's stance in the entire catalog: *reason-based concluding* is the stated
+  standard, and this is conclusion-generation with the reasoning removed.
+- **Alternative:** the logical structure above, with the calculator used for arithmetic
+  after the reasoning is stated — the same relationship the curriculum already assumes
+  between long division and a calculator.
+- **Graph:** no node; it competes with `g12s.inf.hypothesis_test_logic`.
+
+#### Correlation taught alongside residuals and the limits of extrapolation  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 12 — r and r² are universal; residual plots and extrapolation
+  limits are frequently compressed or skipped.
+- **Used for:** fitting and evaluating a linear model.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** passes, and the three belong together because r alone is misleading
+  without them — a high r² on a curved relationship is exactly the case a residual plot
+  catches and the correlation coefficient does not.
+- **Longitudinal:** the graph already carries all four nodes, which is the curriculum
+  taking the position that evaluating a model is part of fitting one. That is the same
+  reason-based-concluding stance as the hypothesis-testing entry: the skill worth having
+  is knowing when the line does not describe the data.
+- **Graph:** `g12s.reg.least_squares_line` → `g12s.reg.correlation`,
+  `g12s.reg.residuals`, `g12s.reg.extrapolation`; rests on the Grade 8–9 linear spine.
 
 ---
 
