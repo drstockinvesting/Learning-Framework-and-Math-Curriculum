@@ -11,6 +11,8 @@
 > - `framework.md` — premise layer; developmental logic and design philosophy, general to any subject
 > - `prerequisite-map.md` — generated atomic skill dependency graph, chains, and traffic analysis
 > - `skills.csv` — source of truth for the dependency graph; edit this, then re-run `build.py`
+> - `teaching-methods.md` — the surveyed inventory of teaching methods, assessed against
+>   the filter as refined by § Method Selection below
 > - `ROADMAP.md` — settled vs. open, changelog, decision log
 >
 > **Revision rate:** High. This is the development layer and is expected to grow and be
@@ -90,6 +92,10 @@ is that **longitudinal alignment of methods, across the full span a concept recu
 what maximizes learning efficiency.** A concept taught right once and re-expressed rather
 than re-taught from scratch at each later grade is the efficiency this curriculum exists
 to capture.
+
+**Where this gets applied.** This section holds the standard; `teaching-methods.md` holds
+its application — the surveyed inventory of methods commonly used to teach each topic,
+each assessed against the filter and against the two constraints above.
 
 ---
 

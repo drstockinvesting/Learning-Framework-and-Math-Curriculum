@@ -13,6 +13,8 @@ Not every open backlog row has an entry here. Rows that are pure authoring work 
 
 The standing instruction from `framework.md`/`ROADMAP.md` is that Claude does not apply the simple/certain/generalizable filter unilaterally — methods are brought one at a time, your call. The four entries in the next section are the methods already flagged by that pass through `prerequisite-map.md` §5. As the filter continues through the rest of the Linear Progression, new flagged methods get added here the same way — question, context, options — rather than left as a one-line flag buried in the generated map.
 
+**Amended 2026-07-27.** The one-at-a-time intake changed at Doc's request: Claude now surveys the methods commonly used to teach each Pre-K–12 topic into `teaching-methods.md`, assembles the evidence, and Doc selects from that list. What changed is *who assembles the candidate list* — not who rules. Claude still does not apply the filter unilaterally, and every verdict in that file is marked `(provisional)` until Doc rules. Entries reach *this* file only by escalation: every AMBIGUOUS verdict, plus any FAILS whose removal carries a real cost worth weighing. A PASSES verdict does not get its own entry here — it is ratified in batch, one Decision Log line per strand, or this file would swamp its own stated purpose with sixty entries that have nothing to weigh.
+
 ---
 
 ## Method filter (simple / certain / generalizable)
@@ -274,3 +276,23 @@ Only the third tier tells you about the individual in front of you; the first tw
 
 **Decision:** Stays part of this project for now; may split out later. The reasoning-based stance itself is recorded in `framework.md` § Derived Principles.
 **Date:** 2026-07-26
+
+---
+
+### 15. Does the filter apply to concrete bridges the same way it applies to terminal algorithms? (Grades 3–11)
+
+**Question:** When a method is taught as a temporary concrete representation — used to establish *why* something works, then set down — rather than as the procedure the student will compute with from then on, is it evaluated against all three criteria equally, or primarily against generalizability and Longitudinal Alignment?
+
+**Why it matters:** This gates roughly a dozen entries in `teaching-methods.md` and cannot be settled silently by Claude, because it is doctrine rather than a single method call. The class includes arrays for multiplication, number lines for integer arithmetic, fraction bars, base-ten blocks for regrouping, algebra tiles for factoring, bar models, and the drawn unit circle — every one of them a genuine concrete instance of the general structure, and every one of them a poor thing to compute with forever. Until it is ruled, all of them are marked AMBIGUOUS with the tension stated, which is safe but leaves the catalog less decisive than it could be.
+
+**Context:** The box/area model is the sharp case, and it is sharp because the two readings give *opposite* verdicts. Doc's stated position is that box-method multiplication breaks simplicity — and as a terminal algorithm it plainly does: a 3-digit by 2-digit product means drawing and tracking six cells before any adding starts, and the moving parts grow as the *product* of the digit counts rather than their sum. But the box is the distributive property drawn as a rectangle partition, and `framework.md` § Design Philosophy *adopts* the distributive property as the generalizable root that replaces FOIL. The curriculum is already built on the same structure elsewhere: `g3.area.area_as_multiplication` (6 direct uses / 128 downstream) is authored as the Grade 3 concrete anchor, and volume-as-multiplication at Grade 5 is noted in `skills.csv` as "the same move again." Rejecting the area model wholesale would reject a bridge the graph already rests on. Meanwhile `framework.md`'s concrete-to-abstract pipeline *requires* concrete bridges, and Longitudinal Alignment's first constraint requires the first method taught to be developmentally reachable — which at Grade 3 usually means concrete, and concrete usually means more moving parts, not fewer.
+
+**Options:**
+
+- **Evaluate bridges against all three criteria, same as terminal algorithms** — one standard, no category to argue about, and it keeps the filter simple. But it puts the simplicity criterion in direct tension with the concrete-to-abstract pipeline: nearly every concrete representation has more moving parts than the abstract procedure it introduces, so this reading would fail most bridges on a criterion they were never meant to satisfy.
+- **Evaluate bridges against generalizability and Longitudinal Alignment; apply simplicity to the terminal algorithm** — matches how the pipeline actually works, and preserves the bridges the graph already depends on. Requires the catalog to carry a `Role` field and requires Doc to accept that "simple" means something different at the two ends of a chain. Risk: "it's just a bridge" becomes an excuse that lets a weak method through.
+- **Do not distinguish; a method taught is a method taught** — strictest reading, and defensible on the grounds that students do not reliably set a bridge down when the teacher intends them to. The area model taught in Grade 4 often *is* what the student still uses in Grade 7. If a bridge in practice becomes a terminal algorithm, evaluating it as one is the honest call.
+- **Distinguish, but require an explicit hand-off** — a bridge is evaluated leniently on simplicity *only if* the catalog names the grade at which it hands off and the terminal method it hands off to. An unnamed hand-off means it is being taught as a terminal algorithm, whatever the intent, and it gets evaluated as one.
+
+**Decision:** _(pending)_
+**Date:** _(pending)_
