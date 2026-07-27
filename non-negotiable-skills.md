@@ -292,10 +292,68 @@ Fundamental Theorem of Calculus.*
 
 ---
 
-## Not yet curated
+## Track 4: Statistics & Probability
 
-- **Track 4: Statistics & Probability**, if it warrants a separate spine — not yet
-  discussed with Doc.
+*Curated 2026-07-27. This track reads differently from the other three: it is
+thin-rooted and late-blooming. Almost the entire content lives in Grade 12, resting on
+only a handful of Grade 2, 6, and 7 seeds. That shape makes weak mastery here a **delayed
+failure** rather than an immediate one — the other tracks punish a weak link right away
+(a student who never learned multiplication facts struggles visibly at fractions, a year
+or two later). A student with a shaky Grade 6 grasp of mean and variability can coast for
+five years with no visible symptom, then hit Grade 12 Statistics and find nothing makes
+sense at once. That delay is worth naming as its own kind of non-negotiability — the
+damage is real even though it is invisible for years.*
+
+**Data & measures of center (Grade 2, 6)** — the seeds
+- Read a picture graph and bar graph (14 downstream) — first exposure to organizing
+  data, not just counting objects.
+- Compute and interpret the mean (13 downstream, 3 direct uses) — built directly on
+  division as the inverse of multiplication (Track 1): "a total shared equally," per the
+  note already on this node. Another instance of the same call-back that surfaced in
+  Tracks 1 and 3.
+- Read and describe a distribution (12) → describe statistical variability (10, 3 direct
+  uses)
+- A student who computes a mean mechanically without grasping "division = fair share"
+  cannot later make sense of standard deviation, z-scores, or what a sampling
+  distribution's spread even represents. The entire inferential half of statistics is
+  "how much does this vary" — introduced here, in plain language, not in Grade 12.
+
+**Sampling & probability (Grade 7)** — the conceptual seed of Inference
+- Construct and use probability models (7 downstream, 2 direct uses) → draw a
+  representative sample (6, 2 direct uses) → draw an inference from a sample (5)
+- "Does this sample represent the population, and what can I honestly conclude from it"
+  is asked here in plain language, years before confidence intervals and hypothesis
+  tests formalize the same question numerically.
+
+**Descriptive statistics & the normal model (Grade 12)**
+- Describe a distribution by shape/center/spread and compute mean/standard deviation
+  both trace directly back to Grade 6 variability and mean — Grade 12 does not
+  introduce a new concept of "spread," it formalizes the Grade 6 one numerically.
+- Compute z-scores and use the normal model, built on mean/standard deviation.
+
+**Sampling distributions & Inference (Grade 12)** — the payoff of the Grade 7 seed
+- Identify sampling methods and sources of bias ← draws directly on Grade 7 sampling and
+  inference-from-sample.
+- Describe a sampling distribution and apply the Central Limit Theorem — converges
+  descriptive statistics, sampling methods, *and* probability models. The most joints of
+  any single node in this track.
+- Construct and interpret a confidence interval → state hypotheses and interpret a
+  p-value → carry out a t-test for a mean.
+- Hypothesis testing draws directly on Logic & Proof (Track 2) — `conditional
+  statements` and `counterexample` are named prerequisites. A hypothesis test *is* a
+  conditional argument (if the null hypothesis were true, how surprising is this
+  sample), so statistical inference isn't a new kind of reasoning, it's the Grade 10
+  logic chain applied to data.
+
+**Regression (Grade 12)** — statistics merges back into the algebra spine
+- Least-squares regression line ← slope from two points and slope-intercept form
+  (Track 1, Grade 8-9) plus interpreting rate in context.
+- Interpret r and r-squared → construct and read a residual plot (which reads back
+  against `read a bar graph`, the very first data-display skill in this track) →
+  recognize the limits of extrapolation.
+- A regression line is literally a line — found from data instead of two chosen points —
+  and everything about reading its meaning was already taught for lines in general back
+  in Track 1. Nothing here is a new mathematical object, only a new source for one.
 
 ---
 
@@ -308,3 +366,11 @@ Fundamental Theorem of Calculus.*
   structure like Geometry: right-triangle trig ratios and functions converge at the
   unit circle and at Limits, respectively; Calculus itself has a second convergence
   inside it, derivatives and integrals meeting at the Fundamental Theorem of Calculus.
+- **2026-07-27** — Added Track 4 (Statistics & Probability), completing all four tracks.
+  Structurally different from the other three: thin-rooted and late-blooming, almost
+  entirely Grade 12 content resting on a handful of Grade 2/6/7 seeds (bar graphs, mean,
+  variability, sampling, probability models). Named this a **delayed failure** shape —
+  unlike the other tracks, a weak link here produces no visible symptom for years, then
+  collapses all at once in Grade 12. Mean confirmed as a third instance of the
+  division-as-inverse call-back (after Tracks 1 and 3). Hypothesis testing traced to
+  Logic & Proof (Track 2). Regression traced to the linear-equations spine (Track 1).
