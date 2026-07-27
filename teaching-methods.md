@@ -1392,11 +1392,120 @@ ruling documented why.*
 
 ### Shape, spatial sense & measurement (Pre-K–Grade 4)
 
-_(not yet surveyed)_
+*Chain: naming shapes (Pre-K–K) → composing and partitioning shapes (G1) → categorizing
+by shared attributes (G3) → classifying by angle and side properties (G4) → formal
+congruence and similarity (G10).*
+
+#### Naming shapes by defining attributes rather than by appearance  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Pre-K–Grade 3 — the attribute-based approach is standard in the
+  *Progressions* and in Eureka; appearance-based naming is what happens by default when
+  it is not taught deliberately.
+- **Used for:** identifying and classifying shapes.
+- **Role:** terminal.
+- **Simple:** passes. A triangle is a closed figure with three straight sides — one
+  sentence, no exceptions.
+- **Certain:** passes, and this is where it separates from the alternative. Attribute
+  definitions classify the "upside-down" triangle and the very long thin rectangle
+  correctly; visual prototypes do not.
+- **Generalizable:** passes. Defining by attributes is the same move Grade 3 makes
+  categorizing by shared attributes, Grade 4 makes classifying by angle and side, and
+  Grade 10 makes with congruence criteria and quadrilateral properties. It is also the
+  first place a child meets a *definition* as mathematics uses the word, which is what
+  Grade 10 proof rests on.
+- **Longitudinal:** the alternative — the equilateral triangle sitting on its base as the
+  mental image of "triangle" — has to be unlearned, and the unlearning is well documented
+  as a persistent difficulty into secondary school. Under Longitudinal Alignment that is a
+  retroactive failure at Pre-K.
+- **Graph:** `k.geo.name_2d_shapes` (3 direct uses / 248 downstream) →
+  `g3.geo.categorize_by_attributes` → `g4.geo.classify_by_angle_side`.
+
+#### Composing and partitioning shapes  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 1 — pattern blocks and tangrams; universal.
+- **Used for:** building shapes from smaller shapes; partitioning into halves and fourths.
+- **Role:** bridge.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** passes. Partitioning a shape into equal parts is the concrete
+  ancestor of fractions at Grade 3, and composing is the ancestor of composite area at
+  Grade 6 and composite solids at Grade 10 — decomposing a hard figure into easy ones is
+  the same move throughout.
+- **Longitudinal:** unusually load-bearing for a Grade 1 skill — `g1.geo.compose_shapes`
+  sits at 6 direct uses and 243 downstream, which is Grade-3-level branching two grades
+  early. The decompose-into-known-pieces habit it builds is what makes composite area and
+  volume routine rather than novel.
+- **Graph:** `g1.geo.compose_shapes` (6 / 243), `g1.geo.partition_halves_fourths`.
 
 ### Area, perimeter & volume (Grade 3–10)
 
-_(not yet surveyed)_
+*Chain: area as an extension of multiplication (G3) → perimeter (G3) → composite area
+(G6) → circle area (G7) → volume as multiplication in three dimensions (G5) → surface
+area and volume of solids (G10).*
+
+#### Area as an extension of multiplication  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 3 — the Linear Progression names it exactly this way; tiling
+  a rectangle with unit squares and recognizing rows × columns.
+- **Used for:** establishing what area is and why the formula works.
+- **Role:** both.
+- **Simple:** passes. It is the array the student already has, filled in.
+- **Certain:** passes.
+- **Generalizable:** passes. Every later area result is this one decomposed —
+  a triangle is half a rectangle, a parallelogram is a rectangle rearranged, a trapezoid
+  is two triangles, a circle is the limit of a rearrangement, and a composite figure is a
+  sum. Volume at Grade 5 is the same move with a third dimension, noted in `skills.csv`
+  as exactly that.
+- **Longitudinal:** the alternative — area as a formula list to memorize — needs a new
+  entry per shape and gives the student nothing when the shape is unfamiliar, which is
+  precisely the Grade 10 composite-solids task.
+- **Graph:** `g3.area.area_as_multiplication` (6 direct uses / 128 downstream) →
+  `g5.vol.volume_as_multiplication` → `g6.geo.composite_area` → `g10.area.polygon_area`.
+
+#### Formula memorization without derivation  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 6–10 — the dominant practice for area, surface area, and
+  volume; a reference sheet of formulas, often supplied on the assessment itself.
+- **Used for:** computing area, surface area, and volume of standard figures.
+- **Role:** terminal.
+- **Simple:** passes — a lookup.
+- **Certain:** passes, given the right formula.
+- **Generalizable:** the formulas generalize within their shapes; the *list* does not.
+  A student with a list and no derivations cannot handle a composite solid, cannot tell
+  whether a half-remembered formula is right, and cannot answer why a cone is one third
+  of its cylinder — a fact the list asserts and nothing explains.
+- **Longitudinal:** the derivations are cheap and mutually reinforcing (parallelogram
+  from rectangle, triangle from parallelogram, trapezoid from triangles), and every one of
+  them calls back `g3.area.area_as_multiplication`. Where the list is genuinely
+  unavoidable — the sphere, before calculus — it is worth saying so, which itself teaches
+  something about what a derivation is.
+- **The tension:** this is the third appearance of the rule-versus-reason question, after
+  "count the decimal places" and the exponent and log rules. It is the same question in a
+  third strand, which is itself the finding: if the filter reaches manner-of-teaching, it
+  reaches a large body of standard practice across the whole curriculum. Doc's call, and
+  probably one ruling covering all three.
+- **Alternative:** derive from area-as-multiplication where the derivation is within
+  reach; state plainly where it is not.
+- **Graph:** `g10.area.polygon_area`, `g10.area.volume_solids`,
+  `g10.area.surface_area_solids`.
+
+#### Perimeter and area taught together as contrasting quantities  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 3–4 — standard, and the confusion between the two is one of
+  the best-documented persistent errors in elementary geometry.
+- **Used for:** distinguishing the distance around from the space inside.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** passes, and it earns its place by what it prevents. Holding the two
+  side by side — same perimeter, different areas — makes them different *kinds* of
+  quantity rather than two formulas to confuse, which is the distinction Grade 10 needs
+  for scale factor, where lengths scale by k, areas by k², and volumes by k³.
+- **Longitudinal:** `skills.csv` already records perimeter's genuine consumer —
+  circumference *is* perimeter generalized to a curve — which is why the Grade 3 skill
+  survived the orphan review of 2026-07-25.
+- **Graph:** `g3.area.perimeter` → `g7.geo.circle_circumference`;
+  `g10.geo.scale_factor_ratios`.
 
 ### The coordinate plane & coordinate geometry (Grade 5–10)
 
@@ -1431,11 +1540,147 @@ it; the ruling and its reasoning are unchanged.*
 
 ### Transformations, congruence & similarity (Grade 8–10)
 
-_(not yet surveyed)_
+*Chain: rigid motions (G8) → congruence via transformations (G8) → dilation and
+similarity (G8) → formal congruence and similarity criteria (G10) → CPCTC (G10).*
+
+#### Congruence defined by rigid motions  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 8 — the transformation-first definition, standard since the
+  Common Core; two figures are congruent when one maps onto the other by translation,
+  reflection, and rotation.
+- **Used for:** defining congruence and similarity.
+- **Role:** terminal.
+- **Simple:** passes. One definition covering every figure, rather than a criterion per
+  shape.
+- **Certain:** passes.
+- **Generalizable:** passes. The same definition handles similarity by adding dilation,
+  which makes similarity congruence-with-scaling rather than a separate topic — and
+  scale factor then explains why area scales by k² and volume by k³, since a dilation
+  scales each dimension.
+- **Longitudinal:** the older alternative — congruence as "same shape, same size," with
+  SSS/SAS/ASA arriving at Grade 10 as unexplained criteria — leaves the criteria
+  unmotivated. Defined by rigid motions, the criteria become results: they are the
+  minimum information determining a unique triangle up to rigid motion.
+- **Graph:** `g8.geo.transformations` → `g8.geo.congruence` → `g8.geo.similarity` and
+  `g8.geo.dilation` → `g10.geo.congruence_criteria`, `g10.geo.similarity_aa`.
+
+#### "Same shape, same size" as the definition of congruence  ·  **FAILS — certain (provisional)**
+
+- **Commonly taught:** Grade 4–8 — the traditional informal definition, still widespread.
+- **Used for:** introducing congruence.
+- **Role:** terminal, in courses that never replace it.
+- **Simple:** passes.
+- **Certain:** **fails.** "Same shape" is undefined — it is exactly the word *similar*
+  means, so the phrase conflates the two ideas it is meant to separate, and students
+  routinely call similar figures congruent as a result.
+- **Generalizable:** fails. It supports no proof and no criterion. A student cannot use
+  it to establish congruence in any particular case, which is what Grade 10 asks of them.
+- **Longitudinal:** must be replaced rather than extended, so it fails retroactively.
+- **Alternative:** congruence by rigid motions, above, which is available at Grade 8 and
+  informally reachable earlier through physically sliding, flipping, and turning cut-out
+  shapes — well within the concrete-to-abstract pipeline.
+- **Graph:** no node; it competes with `g8.geo.congruence`.
+
+#### Mnemonic-only congruence criteria (SSS, SAS, ASA, AAS, HL)  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 10 — universal as abbreviations; the question is whether the
+  student knows why the list is what it is, and why SSA is not on it.
+- **Used for:** establishing triangle congruence in proofs.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes as a list — but the notorious failure is students inventing SSA,
+  which the list format invites, since nothing in it explains what makes a combination
+  sufficient.
+- **Generalizable:** the criteria generalize; the list does not explain itself. The
+  underlying idea — which combinations of three measurements determine a triangle
+  uniquely — is one idea, and it also explains the ambiguous case in the Law of Sines at
+  Grade 11, which is SSA reappearing under another name.
+- **Longitudinal:** the payoff is specific and late: a student who understood *why* SSA
+  fails at Grade 10 meets the ambiguous case at Grade 11 as the same fact, not a new one.
+- **The tension:** the same rule-versus-reason question again, in a fourth strand. Noted
+  here rather than argued, since Doc will likely rule on the class rather than the
+  instances.
+- **Alternative:** derive the list by asking which three measurements pin a triangle down,
+  with SSA as the worked counterexample.
+- **Graph:** `g10.geo.congruence_criteria` → `g10.geo.cpctc`.
 
 ### Logic & proof (Grade 10)
 
-_(not yet surveyed)_
+*Chain: conditionals (G10) → converse/inverse/contrapositive (G10) → detachment and
+syllogism (G10) → counterexamples (G10) → justifying a step (G10) → two-column proof
+(G10) → paragraph and flow proof (G10) → hypothesis testing (G12 Statistics).*
+
+Per `prerequisite-map.md` §5, this block is not merely a Grade 10 geometry topic:
+`state a conditional` ranks tenth in traffic with 59 downstream skills, and Grade 12
+hypothesis testing resolves back to it. It is the curriculum's clearest marker of formal
+operational reasoning and, per the Vision, the point where reasoning the student has been
+doing instinctively is brought to conscious awareness. Method choice here bears directly
+on the framework's stated purpose rather than only on geometry.
+
+#### Two-column proof  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 10 — the dominant US format; statements in the left column,
+  reasons in the right.
+- **Used for:** writing formal geometric proofs.
+- **Role:** bridge, with an explicit hand-off named below.
+- **Simple:** passes. Two columns and one rule: every statement gets a reason.
+- **Certain:** passes. The format itself enforces the discipline — a statement with an
+  empty reason cell is visibly incomplete, which is exactly the error beginners make.
+- **Generalizable:** passes, on the reading that matters. What generalizes is not the
+  table but the invariant it enforces: *every claim carries a justification*. That is what
+  proof is, in any format and any field, and the two-column layout is the same structure
+  with the justification made positionally unavoidable.
+- **Longitudinal:** this is a genuine bridge with a real hand-off — the graph already
+  names it, since `g10.logic.paragraph_flow_proof` follows two-column proof rather than
+  competing with it. Mathematics past Grade 10 is written in paragraphs, so a student who
+  never makes that transition has learned a format rather than an argument. But the
+  transition is a change of presentation, not of structure, so nothing is unlearned.
+- **Graph:** `g10.logic.two_column_proof` → `g10.logic.paragraph_flow_proof`; rests on
+  `g10.logic.justify_step` and `g10.logic.conditional_statements` (59 downstream).
+
+#### Two-column proof taught as the terminal form  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 10 — the common failure mode of the method above: the course
+  ends without the hand-off, and two-column is the only proof the student has ever
+  written.
+- **Used for:** the same task, stopped one step early.
+- **Role:** terminal — which is the defect.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** **fails.** No mathematics after Grade 10 is written in two columns.
+  A student whose only proof form is the table has a format tied to one course, and reads
+  the paragraph proofs in every later text as something other than what they have done.
+  The rigid format also makes proofs that are genuinely non-linear — proof by cases, proof
+  by contradiction — awkward or impossible to express.
+- **Longitudinal:** this is a clean illustration of Longitudinal Alignment's structure:
+  the same method passes as a bridge and fails as a terminal form, and the difference is
+  entirely whether the hand-off happens. It is the strongest argument in the catalog for
+  the "require an explicit hand-off" option in `DECISIONS.md` #15 — here the hand-off is
+  not a nicety, it is what separates a pass from a fail.
+- **Alternative:** two-column as the introduction, with paragraph proof as the named
+  destination — which is how the graph is already authored.
+- **Graph:** `g10.logic.two_column_proof`, when `g10.logic.paragraph_flow_proof` never
+  follows.
+
+#### The contrapositive taught alongside converse and inverse  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 10 — standard; all three variants introduced together.
+- **Used for:** understanding what does and does not follow from a conditional.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** passes, and it is the highest-value hour in the geometry course.
+  That the contrapositive is equivalent and the converse is not is the single most
+  transferable fact in secondary mathematics — it is why proof by contradiction works, why
+  "necessary" and "sufficient" differ, and why Grade 12 hypothesis testing can reject a
+  null hypothesis but never accept one.
+- **Longitudinal:** `prerequisite-map.md` §5 already flags this block as possibly
+  misplaced by curricular convention rather than by developmental necessity — if formal
+  proof is the framework's conscious-awareness milestone from the Vision rather than a
+  geometry topic, this is the content that makes it so. That question is Doc's; the method
+  itself is not in doubt.
+- **Graph:** `g10.logic.converse_inverse_contrapositive`,
+  `g10.logic.inductive_vs_deductive`, `g10.logic.counterexample`.
 
 ---
 
