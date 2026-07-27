@@ -41,6 +41,58 @@ framework.)*
 
 ---
 
+## Method Selection: Longitudinal Alignment
+
+*Doc's ruling, 2026-07-27. Refines how the simple/certain/generalizable filter
+(`framework.md` § Design Philosophy) applies specifically to teaching methods across this
+curriculum's grade span. Math-specific, so recorded here rather than in `framework.md`.*
+
+The filter is applied to a skill's full teaching *sequence*, not to a single grade's
+method in isolation. A concept that recurs across grades — division as the inverse of
+multiplication, for instance, recurring through square roots, exponent rules, logarithms,
+inverse trig functions, and antiderivatives — is evaluated as a chain: does the method
+taught at first introduction remain valid, never requiring the student to unlearn it, as
+the same concept is called back and re-expressed at each later, more cognitively
+demanding stage?
+
+**Two constraints hold at once, and neither may be traded against the other:**
+
+- **Developmentally appropriate at first introduction.** The initial method must be
+  reachable at the learner's current stage — concrete before abstract, per the Pre-K-12
+  pipeline in `framework.md`. Choosing the most general form before the cognitive
+  machinery exists to support it is not a shortcut, it is premature.
+- **Never at the expense of later generalizability.** The concrete method taught first
+  must be a genuine instance of the same general structure that governs the concept at
+  its most abstract form — not an unrelated trick that happens to produce the right
+  answer. If the early method has to be discarded rather than built on once formal
+  reasoning comes online, it fails the filter retroactively, at whichever grade it was
+  introduced.
+
+**The call-back.** As a learner's cognitive development supports a more robust method,
+teaching returns to the concept and re-expresses it in that more general form — the same
+idea, not a new one. This is what makes concrete-to-abstract a *pipeline* rather than a
+sequence of disconnected topics.
+
+**Superior methods are welcome, on the same terms.** When a "better" method emerges —
+more efficient, more elegant, newly possible pedagogy — it must still clear both bars: it
+passes simple/certain/generalizable on its own merits, *and* it holds up in practice at
+the developmental stage where it would be introduced, not just in theory. A method that
+is formally superior but developmentally premature is not yet the right method for that
+grade.
+
+**Teaching methods otherwise welcome innovation.** Nothing here mandates one fixed method
+per concept for all time. What is fixed is the filter and developmental fit; how a given
+grade's method satisfies both is open to revision as better approaches are found,
+provided the change violates neither the filter nor the individual learner's development.
+
+**Why this is worth stating explicitly:** the point is not any single grade's method — it
+is that **longitudinal alignment of methods, across the full span a concept recurs in, is
+what maximizes learning efficiency.** A concept taught right once and re-expressed rather
+than re-taught from scratch at each later grade is the efficiency this curriculum exists
+to capture.
+
+---
+
 ## Linear Progression: Pre-K Through 12th Grade
 
 **Key:** cognitive stage shown parenthetically \= *minimum developmental requirement*, not guaranteed mastery age. S \= Sensorimotor, PO \= Preoperational, CO \= Concrete Operational, FO \= Formal Operational, PF \= Post-Formal (extension toward age 25). "→" within a line means concrete-to-abstract movement within the same skill.
