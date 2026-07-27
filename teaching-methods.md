@@ -61,6 +61,7 @@ judgment is the user's."* Not a new vocabulary.
 | Marker | Meaning |
 |---|---|
 | **PASSES (provisional)** | Clears all three criteria and holds across its full chain. |
+| **PASSES AS BRIDGE (provisional)** | Clears the filter as a concrete introduction under the `DECISIONS.md` #15 ruling. The entry **must** name the hand-off grade and the terminal method; a **Hand-off** field is mandatory. |
 | **FAILS — \<criterion\> (provisional)** | Breaks at least one criterion, named in the marker. An **Alternative** is mandatory. |
 | **AMBIGUOUS (provisional)** | A genuine tension. Both readings are stated and no recommendation is given. |
 | **RESOLVED \<date\>, \<verb\>.** | Doc has ruled. Replaces the provisional marker; carries a dated attribution. |
@@ -69,21 +70,41 @@ PASSES and FAILS are *assessments*. Adopt and reject would be *acts*, and the ac
 Doc's — which is why the vocabulary stops short of them. Every marker that is not
 RESOLVED carries the literal word `(provisional)`.
 
-### The `Role` field
+### The `Role` field, and the bridge ruling
 
 Each entry names whether the method is a **bridge** (a concrete representation used to
 establish why something works, then set down), a **terminal algorithm** (what the student
 computes with from then on), or **both**. This matters because the two readings can give
-opposite verdicts on the same method — the area model is the clearest case. Whether the
-simplicity criterion applies to bridges the same way it applies to terminal algorithms is
-an open doctrinal question, raised as `DECISIONS.md` #15. Until it is ruled, methods in
-that class are marked AMBIGUOUS with the tension stated rather than resolved silently.
+opposite verdicts on the same method — the area model is the clearest case.
+
+**Ruled 2026-07-27** (`DECISIONS.md` #15): a bridge is assessed on generalizability and
+Longitudinal Alignment, and leniently on simplicity — **but only if the entry names the
+grade at which it hands off and the terminal method it hands off to.** An unnamed hand-off
+means the method is functioning as a terminal algorithm whatever the intent, and it is
+assessed as one.
+
+So the leniency is not free. It is purchased by naming the exit, which is what keeps
+"it's just a bridge" from becoming the excuse that lets a weak method through. A bridge
+entry without a **Hand-off** field is not a bridge entry — it is an incomplete terminal
+one, and the verification sweep treats a missing hand-off as a defect rather than a
+formatting lapse.
+
+Two consequences worth stating plainly, because they look like inconsistencies otherwise:
+
+- **A bridge may be non-deterministic where a terminal algorithm may not.** Partial
+  quotients lets the student choose each multiple, so two correct workings differ. That
+  is disqualifying in something you compute with forever and arguably the *point* in
+  something whose job is to expose the reasoning.
+- **The same method can appear twice with opposite verdicts.** Two-column proof passes as
+  a bridge and fails as a terminal form. Before the ruling that pair read as a tension in
+  the catalog; after it, it is the rule working exactly as intended.
 
 ### Entry format
 
 Fixed field order, every field present on every entry. **Alternative** appears on FAILS
-and AMBIGUOUS entries only. **Graph** is never blank — an entry either names a node or
-says "no node," because a blank field is indistinguishable from an unchecked one.
+and AMBIGUOUS entries only. **Hand-off** appears on PASSES AS BRIDGE entries only, where
+it is mandatory. **Graph** is never blank — an entry either names a node or says "no
+node," because a blank field is indistinguishable from an unchecked one.
 
 ```
 #### <Method name>  ·  **<VERDICT>**
@@ -99,6 +120,7 @@ says "no node," because a blank field is indistinguishable from an unchecked one
 - **Longitudinal:** <the chain across grades; called back and re-expressed, or
   discarded and replaced>.
 - **Alternative:** <the method covering the same ground>.   [FAILS / AMBIGUOUS only]
+- **Hand-off:** <grade> → <named terminal method>.          [PASSES AS BRIDGE only]
 - **Graph:** `skill.id` (<direct uses>/<downstream>) — or "no node."
 ```
 
@@ -106,50 +128,67 @@ says "no node," because a blank field is indistinguishable from an unchecked one
 
 ## The list
 
-**87 methods surveyed: 39 PASSES, 30 FAILS, 13 AMBIGUOUS, 5 already RESOLVED.**
+**104 methods surveyed: 48 PASSES, 9 PASSES AS BRIDGE, 35 FAILS, 7 AMBIGUOUS, 5 already
+RESOLVED.**
 
 This is the selection list. Every verdict below is provisional except the five marked
 RESOLVED — those carry Doc's dated rulings and are settled. Full reasoning for each entry
 is in the body of the document, under the same name.
 
+**The nine PASSES AS BRIDGE entries are new**, created by the `DECISIONS.md` #15 ruling of
+2026-07-27. Each one names the grade at which the method hands off and the terminal method
+it hands off to — that naming is what the ruling requires, not a courtesy. AMBIGUOUS fell
+from 13 to 7 as a result; the seven that remain are a different question, about how hard
+the filter presses against memorized rules, and are still open.
+
 Nothing here is a recommendation to act. A FAILS verdict says the method broke a named
 criterion and that a method covering the same ground is named in its entry; it does not
 say the method has been removed from anything. That call is Doc's.
 
-**What this list does not yet cover.** The survey went where competing methods are, so
-coverage is deliberately uneven and a few Linear Progression strands are thin or absent.
-Named honestly rather than left to be discovered: **patterns** and **comparison and
-classification** (Pre-K); **measurement and data** as a strand — telling time, money, unit
-conversion, and picture and bar graphs (G1–G4); **sequences and series** (G11); **conic
-sections** and **polar coordinates** (G12 Precalculus); and the **circle theorems**
-(G10), which are surveyed only through the congruence and proof entries. Some of these
-are genuinely uncontested — there is no rival method for reading a bar graph — but that
-is a judgment this survey has not made explicitly for them, and it should not be assumed
-from their absence.
+**Coverage.** The gaps named in the first draft of this list are now closed. Six strands
+were added on 2026-07-27 — comparison and classification (Pre-K–K), patterns and early
+algebraic thinking (Pre-K–G11), measurement and data (G1–G4), sequences and series (G11),
+circles (G7–G10), and conic sections and polar coordinates (G12) — covering every Linear
+Progression band.
+
+Where a strand genuinely has no competing methods, the entry now **says so in a line**
+rather than being omitted: reading a bar graph is the clear case, and its entry states the
+absence of a rival explicitly. That was the point of flagging the gaps in the first place —
+a topic missing from a survey should never be readable as a topic the filter has cleared.
+
+Two under-connections surfaced while covering the new strands and are flagged for Doc
+rather than fixed here, since adding edges is a graph change: `g1.meas.tell_time` (0 direct
+uses / 0 downstream) and `g11.seq.sigma_notation` (0 / 0) are both leaves in the graph,
+and both are argued in their entries to have real downstream structure the graph does not
+currently record.
 
 **Part 1: Arithmetic → Algebra**
 
 | Method | Where | Verdict |
 |---|---|---|
 | Counting physical objects while touching them | PK–G2 | PASSES |
-| Ten frames and rekenreks | PK–G2 | AMBIGUOUS |
+| Ten frames and rekenreks | PK–G2 | PASSES AS BRIDGE |
 | Number bonds | PK–G2 | PASSES |
+| Sorting by one attribute, then by two | PK–K | PASSES |
+| The "alligator mouth" for `<` and `>` | PK–K | FAILS — generalizable |
+| Naming the rule rather than continuing the pattern | PK–G11 | PASSES |
+| "What comes next" as the whole of pattern work | PK–G11 | FAILS — generalizable |
 | The standard algorithm with regrouping | K–G4 | PASSES |
 | Counting on, make-a-ten, and doubles | K–G4 | PASSES |
-| Partial sums / expanded-form addition | K–G4 | AMBIGUOUS |
+| Partial sums / expanded-form addition | K–G4 | PASSES AS BRIDGE |
 | Counting up / number-line jumps for subtraction | K–G4 | FAILS — certain |
 | Key-word strategy for word problems | K–G4 | FAILS — certain, generalizable |
 | Long multiplication (standard algorithm) | G2–4 | PASSES |
 | Repeated addition, equal groups, and arrays | G2–4 | PASSES |
-| Box / area-model multiplication | G2–4 | AMBIGUOUS |
-| Partial products | G2–4 | AMBIGUOUS |
+| Box / area-model multiplication | G2–4 | PASSES AS BRIDGE |
+| Partial products | G2–4 | PASSES AS BRIDGE |
 | Lattice multiplication | G2–4 | FAILS — simple, generalizable |
 | "Add a zero" for multiplying by ten | G2–4 | FAILS — generalizable |
 | The nines finger trick | G2–4 | FAILS — generalizable |
 | Division as the inverse of multiplication — arrays, fact families, missing factor | G3–4 | RESOLVED 2026-07-27, confirmed as-is |
 | Long division | G3–4 | RESOLVED 2026-07-26, confirmed as-is |
-| Partial quotients division | G3–4 | FAILS — simple, certain |
-| Repeated subtraction | G3–4 | FAILS — simple |
+| Partial quotients division | G3–4 | PASSES AS BRIDGE |
+| Repeated subtraction | G3–4 | PASSES AS BRIDGE |
 | Equivalent fractions by multiplying by a form of one | G3–6 | PASSES |
 | The fraction number line | G3–6 | PASSES |
 | The butterfly method | G3–6 | FAILS — generalizable |
@@ -160,6 +199,11 @@ from their absence.
 | "Move the decimal point" | G4–7 | FAILS — generalizable |
 | "Count the decimal places" for decimal multiplication | G4–7 | AMBIGUOUS |
 | "Of means multiply" for percent problems | G4–7 | FAILS — certain, generalizable |
+| Unit conversion by multiplying by a form of one | G1–G4 | PASSES |
+| "Multiply to go to smaller units, divide to go to bigger" | G1–G4 | FAILS — certain, generalizable |
+| The analog clock read as a circular double number line | G1–G4 | PASSES |
+| Money taught as its own notation | G1–G4 | FAILS — generalizable |
+| Reading picture and bar graphs | G1–G4 | PASSES |
 | Ratio tables and scaling to a unit rate | G6–7 | PASSES |
 | Cross-multiplication for solving proportions | G6–7 | FAILS — generalizable |
 | Tape diagrams / bar models | G6–7 | PASSES |
@@ -167,14 +211,14 @@ from their absence.
 | Subtraction as adding the opposite | G6–7 | PASSES |
 | Keep-Change-Change / Same-Change-Change | G6–7 | FAILS — generalizable |
 | "Two negatives make a positive" | G6–7 | FAILS — certain |
-| Two-color counters and zero pairs | G6–7 | AMBIGUOUS |
+| Two-color counters and zero pairs | G6–7 | PASSES AS BRIDGE |
 | Doing the same thing to both sides | G6–9 | PASSES |
 | "Move it to the other side and change the sign" | G6–9 | FAILS — generalizable |
 | "Cancel" | G6–9 | FAILS — certain |
 | PEMDAS as an ordered list | G6–9 | FAILS — certain |
 | The function machine | G6–9 | PASSES |
 | Substitution and elimination taught as one idea | G8–9 | PASSES |
-| Solving a system by graphing | G8–9 | AMBIGUOUS |
+| Solving a system by graphing | G8–9 | PASSES AS BRIDGE |
 | Exponent rules derived from expanded form | G8–11 | PASSES |
 | Exponent and logarithm rules as memorized lists | G8–11 | AMBIGUOUS |
 | Logarithms as the inverse of exponentiation | G8–11 | PASSES |
@@ -187,6 +231,9 @@ from their absence.
 | "Slide and divide" / "bottoms up" / the AC method | G9–11 | FAILS — generalizable |
 | Guess-and-check factoring | G9–11 | FAILS — certain |
 | Completing the square, then the quadratic formula as its general result | G9–11 | RESOLVED 2026-07-26, order confirmed |
+| Explicit and recursive formulas taught as two views of one sequence | G11 | PASSES |
+| The four sequence formulas as a memorized set | G11 | FAILS — generalizable |
+| Sigma notation introduced with the sequence | G11 | PASSES |
 
 **Part 2: Geometry**
 
@@ -201,7 +248,9 @@ from their absence.
 | Congruence defined by rigid motions | G8–10 | PASSES |
 | "Same shape, same size" as the definition of congruence | G8–10 | FAILS — certain |
 | Mnemonic-only congruence criteria (SSS, SAS, ASA, AAS, HL) | G8–10 | AMBIGUOUS |
-| Two-column proof | G10 | PASSES |
+| The circle theorems derived from the inscribed-angle theorem | G7–10 | PASSES |
+| The circle theorems as a memorized list | G7–10 | FAILS — generalizable |
+| Two-column proof | G10 | PASSES AS BRIDGE |
 | Two-column proof taught as the terminal form | G10 | FAILS — generalizable |
 | The contrapositive taught alongside converse and inverse | G10 | PASSES |
 
@@ -215,6 +264,9 @@ from their absence.
 | The memorized unit-circle chart | G11 | FAILS — generalizable |
 | "All Students Take Calculus" (ASTC) | G11 | FAILS — generalizable |
 | Pythagorean identities derived from the unit circle | G11 | PASSES |
+| Conics from the focus–directrix definition | G12 | PASSES |
+| The four standard forms memorized | G12 | FAILS — generalizable |
+| Polar plotting as a genuine second coordinate system | G12 | PASSES |
 | The derivative introduced as the limit of a difference quotient | G12 | PASSES |
 | The differentiation rules taught before the definition | G12 | FAILS — generalizable |
 | Related rates and optimization taught as problem templates | G12 | FAILS — generalizable |
@@ -233,6 +285,7 @@ from their absence.
 | Hypothesis testing rooted in the contrapositive | G12 | PASSES |
 | Inference as a calculator procedure | G12 | FAILS — generalizable |
 | Correlation taught alongside residuals and the limits of extrapolation | G12 | PASSES |
+
 ---
 
 ## Part 1: Arithmetic → Algebra
@@ -264,7 +317,7 @@ place value (G1–G2) → every operation in the curriculum.*
 - **Graph:** `pk.count.one_to_one` (1 direct use / 260 downstream) →
   `k.count.cardinality` (5 / 257).
 
-#### Ten frames and rekenreks  ·  **AMBIGUOUS (provisional)**
+#### Ten frames and rekenreks  ·  **PASSES AS BRIDGE (provisional)**
 
 - **Commonly taught:** Kindergarten–Grade 2 — Eureka Math / EngageNY use both heavily;
   ten frames are near-universal, rekenreks are Dutch in origin and less widespread.
@@ -277,11 +330,14 @@ place value (G1–G2) → every operation in the curriculum.*
   Grade 2 formalizes.
 - **Longitudinal:** the tool is set down but what it teaches is not. Ten-structure carries
   directly into regrouping, and regrouping into every multi-digit algorithm.
-- **The tension.** Assessed as a bridge it is unambiguous. It is listed AMBIGUOUS only
-  because whether the simplicity criterion applies to bridges at all is open — see
-  `DECISIONS.md` #15. If #15 rules that bridges are assessed on generalizability and
-  longitudinal fit, this becomes a clean PASSES.
-- **Alternative:** none needed; the question is the doctrinal one, not this method.
+- **Resolved by the ruling.** This entry was AMBIGUOUS only because whether the simplicity
+  criterion applied to bridges at all was open. #15 ruled that it applies leniently given a
+  named hand-off, and this method never had a simplicity problem in the first place — it is
+  the cleanest case in the bridge class.
+- **Hand-off:** **Grade 2 → written place-value notation.** The tool is set down when
+  two-digit numbers are written as tens and ones rather than shown as filled frames
+  (`g2.add.within_100_regrouping`). What it establishes is not handed off at all —
+  ten-structure carries into regrouping and from there into every multi-digit algorithm.
 - **Graph:** no node for the tool; it serves `pk.count.subitize_4` (1 / 258) and
   `k.ops.add_subtract_within_10_objects` (1 / 250).
 
@@ -301,6 +357,113 @@ place value (G1–G2) → every operation in the curriculum.*
   same move as decomposing 47 into 40 and 7 to add, which is the same move as
   decomposing a quadratic's middle term to factor by grouping at Grade 9.
 - **Graph:** `k.compose.decompose_to_10_objects` (1 / 251).
+
+### Comparison & classification (Pre-K–Kindergarten)
+
+*Chain: sort by one attribute (Pre-K) → compare quantities as more/less/same (Pre-K) →
+compare numbers as greater/less/equal (K) → compare fractions (G4) → inequalities (G7) →
+compound and absolute-value inequalities (G9).*
+
+This strand is small and easy to skip, and it should not be. `pk.sort.one_attribute`
+carries **3 direct uses / 251 downstream** — one of the highest-traffic nodes in the entire
+graph, because classification is what makes every later "which of these is a …" question
+answerable. What follows is short because the methods are few, not because the strand is
+minor.
+
+#### Sorting by one attribute, then by two  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Pre-K–K — universal, in every early-years program. Physical objects
+  sorted by color, then shape, then two attributes at once.
+- **Used for:** establishing that objects have properties independent of the object.
+- **Role:** bridge in form, but what it teaches is never set down.
+- **Simple:** passes. One rule: does this object have the property or not.
+- **Certain:** passes, provided the attribute is chosen to be unambiguous — "big" is a bad
+  first attribute and "red" is a good one, which is a teaching detail rather than a defect
+  in the method.
+- **Generalizable:** passes, and further than it looks. Sorting by a stated attribute is
+  the concrete form of classification by defining attributes, which is exactly what
+  `g10.geo.quadrilateral_properties` asks a Grade 10 student to do with a rhombus.
+- **Longitudinal:** never discarded. It is called back at Grade 4 in
+  `g4.geo.classify_by_angle_side` and at Grade 10 throughout the quadrilateral hierarchy.
+- **Graph:** `pk.sort.one_attribute` (3 / 251).
+
+#### The "alligator mouth" for `<` and `>`  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** K–Grade 2 — near-universal as a mnemonic. The symbol is an
+  alligator's mouth, and the alligator eats the bigger number.
+- **Used for:** remembering which way the inequality symbol points.
+- **Role:** terminal — it is the student's only account of the symbol, which is the
+  problem.
+- **Simple:** passes, and this is why it spreads.
+- **Certain:** passes as a decoding rule.
+- **Generalizable:** **fails.** It attaches meaning to the symbol's *shape* rather than to
+  the relation it denotes. There is no alligator in `≤`, none in `a < b < c`, and none at
+  all when the inequality is between expressions rather than numbers. Worse, it does not
+  survive the move that matters most: at Grade 7 the student must reverse the symbol when
+  multiplying by a negative, and an alligator gives no account whatever of why a hungry
+  animal would change its mind.
+- **Longitudinal:** a dead end that has to be actively unlearned at exactly the point
+  inequalities stop being about two whole numbers. Same failure mode as Keep-Change-Change
+  and the butterfly method — a picture standing where a relation should be.
+- **Alternative:** read the symbol as a relation with a direction — "is less than" — and
+  ground it on the number line the curriculum already builds, where `a < b` means `a` is
+  to the left of `b`. That reading extends to negatives without modification, which is the
+  case where the alligator does most of its damage, and it is already how
+  `g6.ns.negative_numbers` is authored.
+- **Graph:** no node for the mnemonic; the concept is `k.compare.numbers` (1 / 15),
+  extending to `g4.frac.compare_fractions` and the Grade 7 inequality chain.
+
+### Patterns & early algebraic thinking (Pre-K–Grade 11)
+
+*Chain: extend a repeating pattern (Pre-K) → growing patterns and the rule behind them
+(G1–G4) → the function machine (G8) → sequences, arithmetic and geometric (G11).*
+
+The Pre-K node here is deliberately load-bearing at a distance:
+`g11.seq.identify_type` names `pk.pattern.extend_repeating` as a direct prerequisite, which
+is the longest single prerequisite span in the graph. That edge is a claim, and it is the
+claim this strand is assessed against.
+
+#### Naming the rule rather than continuing the pattern  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Pre-K–Grade 4 — the "what comes next" task is universal; asking for
+  the *rule* is much less so, and is the distinguishing move of stronger programs.
+- **Used for:** pattern work of every kind.
+- **Role:** both — the concrete pattern is a bridge, the rule is permanent.
+- **Simple:** passes. It adds one question to a task the student is already doing.
+- **Certain:** passes with a caveat worth naming: a finite pattern never determines a
+  unique rule, and "the rule" is a convention about the simplest fit. This is not a defect
+  to hide — it is the honest content of the topic and reappears verbatim in Grade 11
+  sequences, where "identify the type" carries the same tacit simplest-fit assumption.
+- **Generalizable:** passes, and it is the whole point. A rule is a function in everything
+  but notation. `g8.fn.function_concept` and `g11.seq.explicit_arithmetic` are the same act
+  performed with symbols.
+- **Longitudinal:** this is the strand's justification. Pattern-continuation alone stops at
+  Grade 4; the rule continues to the function machine at Grade 8, to explicit formulas at
+  Grade 11, and to closed forms after that.
+- **Graph:** `pk.pattern.extend_repeating` (2 / 13), which
+  `g11.seq.identify_type` (3 / 11) calls directly.
+
+#### "What comes next" as the whole of pattern work  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Pre-K–Grade 4 — the default, and often the entirety of the strand:
+  worksheets of red-blue-red-blue with a blank at the end.
+- **Used for:** pattern recognition.
+- **Role:** terminal, by omission rather than by design.
+- **Simple:** passes.
+- **Certain:** passes for the short repeating patterns it is used on.
+- **Generalizable:** **fails.** Continuing a pattern one step is a local operation, and it
+  can be done correctly by matching the immediately preceding items without ever forming a
+  rule. A student who can extend `red, blue, red, blue, ___` by pattern-matching has
+  learned nothing that transfers to "what is the 40th term," which is the question Grade 11
+  actually asks and the one that requires a rule.
+- **Longitudinal:** a dead end that looks like a foundation. The prerequisite edge from
+  `pk.pattern.extend_repeating` to `g11.seq.identify_type` is only honest if the Pre-K work
+  included naming the rule; taught as continuation alone, the edge is a claim the
+  curriculum has not earned.
+- **Alternative:** the same activity with the rule asked for out loud — the entry above.
+  The task does not change; the question at the end of it does.
+- **Graph:** no node for the task as distinct from the skill; the concept is
+  `pk.pattern.extend_repeating` (2 / 13).
 
 ### Addition & subtraction (Kindergarten–Grade 4)
 
@@ -346,28 +509,29 @@ than the modest grade level suggests.
   reason the algorithm makes sense rather than a competing procedure.
 - **Graph:** `g1.add.within_20_mental` (1 / 247).
 
-#### Partial sums / expanded-form addition  ·  **AMBIGUOUS (provisional)**
+#### Partial sums / expanded-form addition  ·  **PASSES AS BRIDGE (provisional)**
 
 - **Commonly taught:** Grade 2–4 — Everyday Mathematics and most reform programs, often
   taught before and sometimes instead of the standard algorithm. Add the hundreds, add
   the tens, add the ones, then total.
 - **Used for:** multi-digit addition.
-- **Role:** contested — bridge or terminal algorithm, depending on the program.
+- **Role:** **bridge.** Ruled 2026-07-27 (`DECISIONS.md` #15); terminal algorithm in
+  programs that never hand off, and assessed as one there.
 - **Simple:** fails as a terminal algorithm. It produces one intermediate line per place
   plus a final sum, so a 4-digit addition writes five lines where the standard algorithm
   writes one. Moving parts grow with digits *and* with the bookkeeping of holding
-  several unfinished partial sums at once.
+  several unfinished partial sums at once. Assessed leniently as a bridge.
 - **Certain:** passes. Nothing is estimated.
 - **Generalizable:** passes. It is place-value decomposition written out, and it extends
   to decimals and to polynomial addition without modification.
 - **Longitudinal:** as a bridge it is the same structure the standard algorithm compresses,
   so nothing is unlearned. As a terminal algorithm it never compresses, and the student
   carries the long form into contexts where the short one is expected.
-- **The tension.** This is the same shape as the box model, one operation earlier, and it
-  turns on the same question: whether simplicity is assessed against the bridge or the
-  algorithm it hands off to. See `DECISIONS.md` #15.
-- **Alternative:** the standard algorithm as the terminal method; partial sums' standing
-  as a bridge pending #15.
+- **Hand-off:** **Grade 4 → the standard addition algorithm with regrouping.** Earlier than
+  multiplication's Grade 5, because CCSS 4.NBT.B.4 puts standard-algorithm fluency for
+  addition and subtraction at Grade 4 — and because the compression is smaller here, so
+  less is being asked of the student at the transition. This is the same shape as the box
+  model, one operation earlier.
 - **Graph:** no node; the concept is `g2.add.within_100_regrouping` (3 / 246).
 
 #### Counting up / number-line jumps for subtraction  ·  **FAILS — certain (provisional)**
@@ -475,64 +639,75 @@ Doc's worked examples concentrate.
 - **Graph:** `g2.mult.repeated_addition` (8 / 242) → `g2.mult.arrays` (3 / 240) →
   `g3.mult.multiplication_facts` (10 / 239) and `g3.area.area_as_multiplication` (6 / 128).
 
-#### Box / area-model multiplication  ·  **AMBIGUOUS (provisional)**
+#### Box / area-model multiplication  ·  **PASSES AS BRIDGE (provisional)**
 
-*Doc named this one: "Box method multiplication breaks simplicity." That objection is
-recorded here as stated. What follows is the countervailing fact, not a rebuttal — the
-question is escalated, not answered.*
+*This was the entry that forced `DECISIONS.md` #15, and the ruling landed here first.
+Doc's original objection — "Box method multiplication breaks simplicity" — is preserved
+below rather than deleted, because under the ruling it is still true. It is true of the
+terminal reading, which is no longer the reading this method is assessed under.*
 
 - **Commonly taught:** Grade 3–5 — a reform-curriculum staple, in Everyday Mathematics,
   Investigations, and widely as a supplementary strategy elsewhere. A rectangle is
   partitioned by place value, each cell filled with a partial product, and the cells
   summed. Reappears at Grade 9 as the "box method" for multiplying polynomials.
 - **Used for:** multi-digit multiplication; later, polynomial multiplication.
-- **Role:** **contested — this is the flag.**
-- **Simple:** **fails as a terminal algorithm.** A 3-digit by 2-digit product means
-  drawing and tracking six cells before any adding starts, where the standard algorithm
-  carries a running partial product and needs no drawing at all. Moving parts grow as the
-  *product* of the digit counts rather than their sum. This is Doc's objection, and on the
-  terminal-algorithm reading it is straightforwardly correct.
+- **Role:** **bridge.** Ruled 2026-07-27 (`DECISIONS.md` #15).
+- **Simple:** fails as a terminal algorithm — *Doc's objection, and correct on that
+  reading.* A 3-digit by 2-digit product means drawing and tracking six cells before any
+  adding starts, where the standard algorithm carries a running partial product and needs
+  no drawing at all. Moving parts grow as the *product* of the digit counts rather than
+  their sum. Under #15 this is assessed leniently because the hand-off below is named; it
+  is also the precise reason the hand-off is not optional.
 - **Certain:** passes. Every cell is determined; nothing is estimated or chosen.
-- **Generalizable:** **passes, and this is the tension.** The box *is* the distributive
-  property drawn as a rectangle partition — the same structure `framework.md` § Design
-  Philosophy adopts for polynomials when it rejects FOIL. It extends to any number of
-  terms in either factor, which is exactly what FOIL cannot do.
+- **Generalizable:** passes. The box *is* the distributive property drawn as a rectangle
+  partition — the same structure `framework.md` § Design Philosophy adopts for polynomials
+  when it rejects FOIL. It extends to any number of terms in either factor, which is
+  exactly what FOIL cannot do.
 - **Longitudinal:** the curriculum already leans on this structure.
   `g3.area.area_as_multiplication` (6 direct uses / 128 downstream) is authored as the
   Grade 3 concrete anchor, and Grade 5 volume is noted in `skills.csv` as the same move
-  extended a dimension. Rejecting the area model wholesale would reject a bridge the
-  graph is already built on.
-- **The tension, stated plainly.** Read as a *bridge* — a drawing used once to establish
-  why the algorithm works, then set down — it is a genuine instance of the general
-  structure and clears Longitudinal Alignment's harder bar. Read as a *terminal
-  algorithm* — what the student computes with from then on — it fails simplicity for
-  exactly the reason Doc gave, and it never compresses as digit count grows. This catalog
-  does not resolve that: it turns on whether the simplicity criterion applies to concrete
-  bridges the same way it applies to terminal algorithms, which is doctrine and Doc's
-  call. Raised as `DECISIONS.md` #15.
-- **Alternative:** long multiplication as the terminal algorithm. The area model's
-  standing as a bridge is pending #15.
+  extended a dimension. The CCSS *Progressions* build the standard algorithm *out of* area
+  models and recorded partial products rather than alongside them, so the hand-off is a
+  compression of what the student already has, not a replacement of it. Nothing is
+  unlearned.
+- **Hand-off:** **Grade 5 → long multiplication (the standard algorithm).** CCSS 5.NBT.B.5
+  requires fluency with the standard algorithm by end of Grade 5, which is what "before or
+  during early middle school" means in grades. Per `framework.md` § Derived Principles this
+  is a general expectation, not a mandate — readiness is a property of the individual,
+  established by assessment.
+- **On the accuracy claim — recorded, and hedged deliberately.** Part of the case for the
+  box model is that it produces higher accuracy than the standard algorithm. That claim is
+  **contested and should not be repeated as settled.** The direct intervention studies are
+  small-n concrete-representational-abstract trials with students with disabilities; the
+  broader tradition behind it (Kamii, Hiebert, Carpenter on invented strategies) has been
+  challenged in print on methodological grounds, and Kamii's own position is
+  *anti*-algorithm, which goes considerably further than this ruling does. The
+  developmental and place-value case is well supported and does not depend on the accuracy
+  claim; the entry rests on the former. Flagged because `framework.md` prizes groundedness
+  over cleverness, and an overstated empirical claim in a doctrine-adjacent file is worse
+  than a hedged one.
 - **Graph:** no node for the method; the concept is
   `g4.mult.multi_digit_multiplication` (6 / 187), and the structure it draws on is
   `g3.area.area_as_multiplication` (6 / 128).
 
-#### Partial products  ·  **AMBIGUOUS (provisional)**
+#### Partial products  ·  **PASSES AS BRIDGE (provisional)**
 
 - **Commonly taught:** Grade 4 — Everyday Mathematics and most reform programs; the same
   decomposition as the box model, written as a list instead of a grid.
 - **Used for:** multi-digit multiplication.
-- **Role:** contested — bridge in some programs, terminal algorithm in others.
+- **Role:** **bridge.** Ruled 2026-07-27 (`DECISIONS.md` #15), together with the box model.
 - **Simple:** fails as a terminal algorithm, for the same reason as the box model and to
-  the same degree: 4-digit by 2-digit writes eight lines before totalling.
+  the same degree: 4-digit by 2-digit writes eight lines before totalling. Assessed
+  leniently as a bridge, with the hand-off named.
 - **Certain:** passes.
 - **Generalizable:** passes — it is distribution written out longhand.
-- **Longitudinal:** same shape as the box model. As a bridge it is what the standard
-  algorithm compresses, so nothing is unlearned; as a terminal method it never compresses.
-- **The tension:** identical to the box model's, and governed by the same open question.
-  See `DECISIONS.md` #15. Noted separately only because programs that reject the grid
-  often keep the list, so Doc may want to rule on them together or apart.
-- **Alternative:** long multiplication as the terminal algorithm; bridge standing
-  pending #15.
+- **Longitudinal:** same shape as the box model, and closer to the destination: the
+  standard algorithm is exactly this list with the partial products stacked and the
+  place-value zeros absorbed into column position. A student who has written the list has
+  already done the algorithm's arithmetic, and the hand-off is a change of notation.
+- **Hand-off:** **Grade 5 → long multiplication (the standard algorithm).** Same grade and
+  same terminal method as the box model; the two are surveyed separately only because
+  programs that drop the grid often keep the list.
 - **Graph:** no node; the concept is `g4.mult.multi_digit_multiplication` (6 / 187).
 
 #### Lattice multiplication  ·  **FAILS — simple, generalizable (provisional)**
@@ -555,8 +730,22 @@ question is escalated, not answered.*
   reasoning the diagonals hide is precisely what polynomial long division needs at
   Grade 11. It is the multiplication counterpart of synthetic division: certain, tidy,
   and terminal in the bad sense.
+- **Why this separates from the box model.** Doc's message grouped "box or lattice"
+  together, and the `DECISIONS.md` #15 ruling was **not** extended here. The entire case
+  for box is that it *builds a sense for place value*. Lattice does the opposite: the
+  diagonals encode place value **positionally**, so the student reads off a correct product
+  without ever handling tens and hundreds as quantities. A bridge under #15 must name what
+  it hands off to, and lattice has nothing to hand off — its structure is not a
+  less-compressed version of the standard algorithm, it is a different device that happens
+  to land on the same number. That is also why box and partial products appear throughout
+  the CCSS *Progressions* as the route into the standard algorithm and lattice appears
+  nowhere in them. Add the missing polynomial analogue and the two methods are not the same
+  case despite looking adjacent on a worksheet. **This is a disagreement with Doc's
+  grouping, flagged rather than applied silently** — see `DECISIONS.md` #15 for the line to
+  overturn if he wants lattice treated as a bridge as well.
 - **Alternative:** long multiplication, which `framework.md` already pairs with long
-  division as the filter's positive example.
+  division as the filter's positive example. As a concrete introduction, the box model —
+  which does hand off.
 - **Graph:** no node; it competes with `g4.mult.multi_digit_multiplication` (6 / 187).
 
 #### "Add a zero" for multiplying by ten  ·  **FAILS — generalizable (provisional)**
@@ -586,6 +775,8 @@ question is escalated, not answered.*
 - **Commonly taught:** Grade 3 — folk method, universal, no program claims it. Hold up
   ten fingers, fold down the *n*th, read tens and ones off either side.
 - **Used for:** recalling the nine times table.
+- **Role:** terminal — it is a retrieval device with nothing beyond it, which is the
+  problem.
 - **Simple:** passes.
 - **Certain:** passes, for 9 × 1 through 9 × 10.
 - **Generalizable:** **fails completely.** It covers one factor, over one range, and
@@ -651,55 +842,90 @@ catalog is readable on its own.*
 - **Graph:** `g4.div.multi_digit_division` (172 downstream); extends to
   `g11.poly.long_division`.
 
-#### Partial quotients division  ·  **FAILS — simple, certain (provisional)**
+#### Partial quotients division  ·  **PASSES AS BRIDGE (provisional)**
 
-*Doc named this one: "Division by partial quotients breaks simplicity and certainty."
-`framework.md` § Design Philosophy already carries it as the filter's "inefficient but
-not invalid" negative example. Restated here in full so the catalog reads on its own.*
+> ⚠️ **This entry conflicts with `framework.md:101` and the conflict is Doc's to resolve.**
+> `framework.md` § Design Philosophy carries partial quotients as the filter's worked
+> **negative example** — "inefficient but not invalid ... longer processes, bigger
+> intermediate numbers, and more guesswork." Doc's #15 ruling explicitly extended the box
+> argument to partial quotients, which reclassifies it here. Both cannot stand as written.
+> This file is the development layer and `framework.md` is the premise layer, so the fix
+> is **not** applied there unilaterally — amending the premise doc is a deliberate
+> promotion, not a side effect. Raised for Doc in `ROADMAP.md`'s Backlog.
+>
+> The cleanest resolution, if he wants one: `framework.md`'s negative example survives
+> intact if it is scoped to partial quotients **as a terminal algorithm**, which is what
+> the paragraph is actually arguing about. That is a clause, not a rewrite.
+
+*Doc's original objection — "Division by partial quotients breaks simplicity and
+certainty" — is preserved below, because under the ruling it remains true of the terminal
+reading.*
 
 - **Commonly taught:** Grade 4–5 — Everyday Mathematics, Investigations, and widely as
   the "friendly numbers" or "big seven" method. Subtract convenient multiples of the
   divisor repeatedly, then total the multipliers.
 - **Used for:** multi-digit division.
-- **Role:** terminal algorithm in the programs that teach it.
-- **Simple:** **fails.** The number of steps is not determined by the problem — it is
-  determined by how good the student's chosen multiples are. A student who subtracts
-  10 divisors at a time where 40 would do takes four times as many lines. `framework.md`
-  states it as "longer processes, bigger intermediate numbers."
-- **Certain:** **fails.** It works every time, but only in the sense that it terminates.
-  The student *chooses* each multiple, so there is real guesswork at every step, and two
-  correct workings of the same problem look nothing alike. `framework.md` defines certain
-  as "works every time, with no guesswork" — the second clause is the one that fails.
-- **Generalizable:** weak. It has no polynomial analogue: choosing a "friendly multiple"
-  has no meaning when the divisor is `x + 3`, and the Grade 11 skill that needs a
-  structural ancestor finds none here.
+- **Role:** **bridge.** Ruled 2026-07-27 (`DECISIONS.md` #15) — Doc extended the box-model
+  argument here in the same message. Terminal algorithm in the programs that teach it as
+  one, and assessed as one when the hand-off below is not honored.
+- **Simple:** fails as a terminal algorithm. The number of steps is not determined by the
+  problem — it is determined by how good the student's chosen multiples are. A student who
+  subtracts 10 divisors at a time where 40 would do takes four times as many lines.
+  Assessed leniently as a bridge, with the hand-off named.
+- **Certain:** **fails, and this is the sharpest thing in the entry.** The student *chooses*
+  each multiple, so there is real guesswork at every step and two correct workings of the
+  same problem look nothing alike. `framework.md` defines certain as "works every time,
+  with no guesswork"; the second clause fails. **The objection is not withdrawn** — it is
+  reclassified. Under #15 a bridge may be non-deterministic where a terminal algorithm may
+  not, because a bridge's job is to expose reasoning rather than to be executed for the
+  next eight years. The open-endedness that disqualifies it as a terminal method is
+  arguably the very thing that makes the place-value reasoning visible: a student choosing
+  "40 sevens" has to know what 40 sevens is worth, where a student following long division
+  can produce a digit without ever naming its magnitude. That reading is *plausible, not
+  demonstrated*, and it is the weakest link in this entry.
+- **Generalizable:** weak, and unchanged by the ruling. It has no polynomial analogue:
+  choosing a "friendly multiple" has no meaning when the divisor is `x + 3`. This is why
+  the hand-off matters more here than for the box model — the box at least reappears at
+  Grade 9 for polynomials, and partial quotients reappears nowhere.
 - **Longitudinal:** the idea it rests on — division as repeated subtraction — is true and
   worth having, and the graph already carries it as division's relationship to
-  multiplication. The *procedure* is the problem: it stops at Grade 5, where long
-  division continues to Grade 11.
-- **Alternative:** long division, whose quotient-digit estimation is bounded and
-  self-correcting where partial quotients' is open-ended, and which is the structural
-  ancestor of `g11.poly.long_division`.
+  multiplication. As a bridge it makes the quotient's place value explicit before long
+  division compresses it; as a terminal method it stops at Grade 5 where long division
+  continues to Grade 11.
+- **Hand-off:** **Grade 6 → long division.** CCSS 6.NS.B.2 requires fluency with the
+  standard division algorithm by end of Grade 6 — a grade later than multiplication's,
+  which matches Doc's "before or during early middle school" at its outer edge. Long
+  division's quotient-digit estimation is bounded and self-correcting where partial
+  quotients' is open-ended, and it is the structural ancestor of `g11.poly.long_division`.
 - **Graph:** no node; it competes with `g4.div.multi_digit_division` (172 downstream).
 
-#### Repeated subtraction  ·  **FAILS — simple (provisional)**
+#### Repeated subtraction  ·  **PASSES AS BRIDGE (provisional)**
+
+*Reclassified from FAILS — simple under `DECISIONS.md` #15. The entry already read
+"bridge, and legitimate as one" in its Role field while carrying a FAILS marker earned on
+the terminal reading; the ruling makes the marker agree with the field.*
 
 - **Commonly taught:** Grade 3–4 — universal as the *concept* of division; problematic
   only when it becomes the computation method.
 - **Used for:** introducing what division means; computing small quotients.
-- **Role:** bridge, and legitimate as one.
+- **Role:** **bridge**, and the least contested one in this strand — no program proposes
+  it as the method a Grade 6 student computes with.
 - **Simple:** fails as a terminal method. Steps grow with the size of the quotient rather
-  than with the number of digits — 847 ÷ 7 is 121 subtractions.
+  than with the number of digits — 847 ÷ 7 is 121 subtractions. Assessed leniently as a
+  bridge; the failure is severe enough that the hand-off is early.
 - **Certain:** passes. Nothing is chosen; it is partial quotients without the choosing,
   which is why it is certain and partial quotients is not.
 - **Generalizable:** passes as a concept, fails as a procedure. "How many of these fit
   into that" is the right idea and recurs everywhere; subtracting one at a time does not.
 - **Longitudinal:** the concept is called back constantly — it is what makes division the
   inverse of multiplication legible at Grade 3, and it is the intuition behind fraction
-  division at Grade 6. The procedure is abandoned at Grade 4, which is fine, because it
-  was never presented as a terminal method.
-- **Alternative:** long division for computation; repeated subtraction retained as the
-  concrete introduction it already is.
+  division at Grade 6. The procedure is abandoned early, which is fine, because it was
+  never presented as a terminal method.
+- **Hand-off:** **Grade 4 → long division.** Earlier than the other bridges in this strand,
+  because the step count blows up with quotient size rather than digit count — the method
+  becomes unusable before it becomes optional. The *concept* is not handed off at all; it
+  persists as `g3.mult.division_as_inverse` and is called back at Grade 6 for fraction
+  division.
 - **Graph:** no node; the concept is `g3.mult.division_as_inverse` (14 / 230).
 
 ### Fractions (Grade 3–6)
@@ -950,6 +1176,120 @@ decimals (G5) → percent (G6–G7) → scientific notation (G8).*
   `g7.prop.solve_proportion` (10 / 48), both of which the student needs anyway.
 - **Graph:** no node; it competes with `g6.ratio.ratio_concept` (6 / 124).
 
+### Measurement & data (Grade 1–Grade 4)
+
+*Chain: direct comparison (Pre-K) → nonstandard units (K) → standard length units (G1) →
+telling time (G1) → money (G2) → reading picture and bar graphs (G2) → unit conversion
+(G4) → dimensional analysis in science and in Grade 11 rates.*
+
+Placed here, after decimals, because two of its four topics depend on that placement:
+money is the first two-place decimal a student meets, and unit conversion is
+`g4.frac.equivalent_fractions` (11 / 196) applied to a labelled quantity. Both are usually
+taught as their own isolated topics, and both are cheaper and more durable when taught as
+the thing they actually are.
+
+#### Unit conversion by multiplying by a form of one  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 4–6, and again in every science course — though the Grade 4
+  presentation is usually "multiply to go to smaller units, divide to go to bigger," which
+  is a different method wearing the same name.
+- **Used for:** converting within a measurement system; later, any rate conversion.
+- **Role:** terminal, and permanent.
+- **Simple:** passes. One move: multiply by a fraction equal to 1, chosen so the unwanted
+  unit cancels.
+- **Certain:** passes, and this is its advantage over the multiply-or-divide rule. The
+  student never decides which operation to use — the units decide, and a wrong choice is
+  visible immediately because the unwanted label fails to cancel. The method carries its
+  own error check, which "multiply to go smaller" does not.
+- **Generalizable:** passes, unusually far. It is identical to dimensional analysis, to
+  rate conversion at Grade 7, and to the unit-circle arc-length conversions at Grade 11.
+- **Longitudinal:** the structure is already in the graph twice before it is needed here —
+  `g4.frac.equivalent_fractions` is multiplication by a form of one, and
+  `g4.meas.unit_conversion` names `g4.mult.multi_digit_multiplication` as a prerequisite.
+  Teaching it as a third, unrelated procedure spends a slot the curriculum has already paid
+  for.
+- **Graph:** `g4.meas.unit_conversion` (1 / 2), resting structurally on
+  `g4.frac.equivalent_fractions` (11 / 196).
+
+#### "Multiply to go to smaller units, divide to go to bigger"  ·  **FAILS — certain, generalizable (provisional)**
+
+- **Commonly taught:** Grade 4–5 — the default rule in most programs.
+- **Used for:** unit conversion within a system.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** **fails.** The student must first decide which unit is "smaller," and then
+  recall which operation pairs with that direction. Both are memory, and reversing them
+  produces a plausible-looking wrong answer with nothing in the work to flag it. Compare
+  the form-of-one method, where the error is visible on the page.
+- **Generalizable:** **fails.** It has no account of compound units at all. "Smaller" is
+  meaningless for miles per hour to feet per second, which is where conversion actually
+  gets hard and where Grade 7 rates and every science course live.
+- **Longitudinal:** stops at Grade 5. Nothing downstream calls it back, and the student
+  must be re-taught dimensional analysis from scratch in chemistry — a re-teach that
+  `framework.md`'s concrete-to-abstract pipeline is specifically meant to avoid.
+- **Alternative:** multiplying by a form of one, above.
+- **Graph:** no node; it competes with `g4.meas.unit_conversion` (1 / 2).
+
+#### The analog clock read as a circular double number line  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 1–3 — the clock face is universal; reading it as *two*
+  superimposed scales is not, and is the distinction that decides whether the topic is
+  arbitrary or structured.
+- **Used for:** telling time to the hour, half-hour, and five-minute mark.
+- **Role:** bridge in appearance, but the structure it teaches is permanent.
+- **Simple:** passes once the two scales are named. It fails when they are not — the same
+  twelve marks meaning both "3 o'clock" and "15 minutes" is genuinely confusing, and
+  presenting it as one scale to be memorized is what makes clock-reading hard.
+- **Certain:** passes.
+- **Generalizable:** passes further than expected. A circular scale where the hand's
+  *position* encodes a value is the unit circle with different labels, and the two
+  superimposed scales are the first double number line — the structure Grade 6 ratio work
+  uses directly.
+- **Longitudinal:** `g1.meas.tell_time` shows **0 direct uses / 0 downstream** in the
+  graph, and that is a finding rather than a formatting note: the curriculum currently
+  treats telling time as a leaf. If the double-number-line reading is right, that is an
+  under-connection worth raising — the structure recurs at Grade 6 and Grade 11, and the
+  graph does not currently say so. Flagged for Doc rather than fixed here, since adding
+  edges is a graph change.
+- **Graph:** `g1.meas.tell_time` (0 / 0) — a leaf, flagged above.
+
+#### Money taught as its own notation  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 2–4 — coin values and the dollar sign, taught as a self-
+  contained unit with its own rules for lining up the decimal point.
+- **Used for:** counting money, making change.
+- **Role:** terminal.
+- **Simple:** passes in isolation.
+- **Certain:** passes.
+- **Generalizable:** **fails.** `$4.27` is 4 ones, 2 tenths and 7 hundredths, and money is
+  the first place a student meets two-place decimal notation. Taught as its own system with
+  its own alignment rule, it teaches the decimal point as a formatting mark between
+  dollars and cents rather than as the boundary of the ones place — which is precisely the
+  misconception that produces "move the decimal point" errors at Grade 5.
+- **Longitudinal:** `g2.meas.money` carries **1 direct use / 168 downstream**, which is
+  substantial traffic for a topic usually treated as an aside. That figure is the argument:
+  the notation established here is the notation used for the next decade.
+- **Alternative:** money as the concrete instance of decimal place value — the coin work is
+  unchanged, but the alignment rule is *the same* place-value alignment used everywhere
+  else, not a separate rule about dollars and cents.
+- **Graph:** `g2.meas.money` (1 / 168).
+
+#### Reading picture and bar graphs  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 2–4 — universal.
+- **Used for:** extracting a value or a comparison from a display.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** passes. Reading a value off a labelled axis is what a student does at
+  every later grade, and the picture graph's one-symbol-equals-*n*-items key is a scale
+  factor before scale factors have a name.
+- **Longitudinal:** feeds `g6.stat.variability` and the Part 4 statistics strand.
+- **No competing method, stated explicitly.** There is no rival to reading a bar graph, and
+  this entry exists to say so rather than to leave the absence to be inferred — the point
+  of the coverage note is that a gap in the survey should never be read as clearance.
+- **Graph:** `g2.data.read_bar_graph` (2 / 14).
+
 ### Ratio & proportion (Grade 6–7)
 
 *Chain: ratio as multiplicative comparison (G6) → unit rate (G6) → constant of
@@ -1100,7 +1440,7 @@ including negatives (G7) → every algebraic manipulation thereafter.*
   addition, adding the opposite, which needs no sign rule at all.
 - **Graph:** no node; it competes with `g7.rat.operations_with_negatives`.
 
-#### Two-color counters and zero pairs  ·  **AMBIGUOUS (provisional)**
+#### Two-color counters and zero pairs  ·  **PASSES AS BRIDGE (provisional)**
 
 - **Commonly taught:** Grade 6–7 — standard manipulative in Eureka and most reform
   programs. Red and yellow chips; a red and a yellow cancel to zero.
@@ -1114,11 +1454,10 @@ including negatives (G7) → every algebraic manipulation thereafter.*
 - **Longitudinal:** the counters are set down but the additive inverse is not — it
   reappears as the reason equations can be solved by adding to both sides, and again in
   every later system with an identity and inverses.
-- **The tension:** same as ten frames and the box model. Assessed as a bridge it is
-  clean; assessed on all three criteria the simplicity failure is real. Governed by
-  `DECISIONS.md` #15.
-- **Alternative:** adding the opposite as the terminal method; the counters' standing as
-  a bridge pending #15.
+- **Hand-off:** **Grade 7 → subtraction as adding the opposite.** The counters must be set
+  down by the time signed *rationals* arrive (7.NS.A.1), because the model cannot represent
+  a non-integer at all — this is the one bridge in the class with a hard structural
+  expiry rather than a merely practical one, which makes its hand-off the least negotiable.
 - **Graph:** no node; it serves `g6.ns.negative_numbers` (10 / 155).
 
 ### Expressions, equations & functions (Grade 6–9)
@@ -1269,11 +1608,12 @@ does mean the filter applies to the *set* rather than to each in isolation.
 - **Graph:** `g8.sys.two_variable_systems` → `g9.sys.solve_by_substitution`,
   `g9.sys.solve_by_elimination` → `g9.sys.classify_solutions`.
 
-#### Solving a system by graphing  ·  **AMBIGUOUS (provisional)**
+#### Solving a system by graphing  ·  **PASSES AS BRIDGE (provisional)**
 
 - **Commonly taught:** Grade 8–9 — usually first, as the introduction.
 - **Used for:** finding the solution to a system.
-- **Role:** contested — bridge in intent, terminal in some courses.
+- **Role:** **bridge.** Ruled 2026-07-27 (`DECISIONS.md` #15); terminal in courses that
+  never hand off, and assessed as one there.
 - **Simple:** passes.
 - **Certain:** **fails as a solving method.** It reads an approximate answer off a
   picture, and it cannot produce a non-integer solution at all. A system whose solution is
@@ -1286,12 +1626,22 @@ does mean the filter applies to the *set* rather than to each in isolation.
 - **Longitudinal:** the graph is already authored with all three methods present, which is
   the curriculum taking the position that graphing earns its place. The question is what
   it earns it *as*.
-- **The tension:** graphing is the clearest case in the catalog of a method that is
-  indispensable as a bridge and unusable as a terminal algorithm — sharper even than
-  two-column proof, because here the terminal failure is a wrong answer rather than a
-  wrong format. Governed by `DECISIONS.md` #15.
-- **Alternative:** substitution or elimination for the answer; graphing retained for what
-  the answer means and for classifying the system.
+- **How the ruling reaches this one, since the failure is certainty and not simplicity.**
+  #15's stated leniency is about simplicity, so it does not cover graphing on its face. It
+  covers it through the same clause that covers partial quotients: a bridge is not judged
+  by the standard applied to the thing you compute with, because producing the answer is
+  not its job. Graphing's job is to establish *what a solution is* — the point both
+  equations satisfy — and at that job it is exact. The certainty failure is entirely a
+  failure of graphing **as a solving method**, and under the ruling a bridge is not one.
+  Worth stating explicitly because graphing is the harshest case in the class: partial
+  quotients reaches a correct answer by a non-unique route, whereas graphing can hand the
+  student a *wrong* answer, and (7/3, −1/5) is invisible to it. That is why the hand-off is
+  same-grade rather than a year or two out.
+- **Hand-off:** **Grade 9 → substitution and elimination**, within the same unit rather
+  than a later grade — graphing introduces what a solution is, and the algebraic methods
+  take over for finding one the moment non-integer solutions appear. Graphing is retained
+  permanently for *classifying* systems (`g9.sys.classify_solutions`), which is a different
+  job and one it does exactly.
 - **Graph:** `g9.sys.solve_by_graphing` → `g9.sys.classify_solutions`;
   `g9.ineq.graph_system`.
 
@@ -1306,6 +1656,9 @@ exponents (G9) → rational exponents (G11) → radicals (G11) → logarithms as
 - **Commonly taught:** Grade 8–9 — the derivation is standard in better programs; the
   memorized list below is more common in practice.
 - **Used for:** product, quotient, and power rules.
+- **Role:** both — the expanded form is a bridge, and the rules it produces are permanent.
+  No hand-off field is needed because nothing is set down: the expansion remains available
+  as the check a student runs when a rule is half-remembered.
 - **Simple:** passes. Write out the factors, count them.
 - **Certain:** passes.
 - **Generalizable:** passes. Counting factors gives every rule at once rather than three
@@ -1576,6 +1929,86 @@ ruling documented why.*
 
 ---
 
+### Sequences & series (Grade 11)
+
+*Chain: extend a repeating pattern (Pre-K) → name the rule (G1–G4) → function notation
+(G9) → identify a sequence type (G11) → explicit and recursive formulas (G11) → sum a
+finite series (G11) → infinite geometric series (G11) → sigma notation (G11) → limits
+(G12).*
+
+The strand the Pre-K pattern work was pointing at all along. `g11.seq.identify_type` names
+`pk.pattern.extend_repeating` as a direct prerequisite, and whether that edge is honest
+depends on whether the Pre-K work asked for the rule.
+
+#### Explicit and recursive formulas taught as two views of one sequence  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 11 — both forms are standard; teaching them as a *pair*,
+  derived from each other, is less so than teaching them as two formulas to memorize.
+- **Used for:** describing a sequence in closed form and in step form.
+- **Role:** terminal.
+- **Simple:** passes. Recursive says what the next term is; explicit says what the nth term
+  is; each is derivable from the other.
+- **Certain:** passes.
+- **Generalizable:** passes, and it is the strand's main structural payoff. The recursive
+  form is how a computation is actually specified — it is induction's shape, and the shape
+  of every iterative algorithm. The explicit form is a function of *n*, which is
+  `g9.fn.function_notation_in_context` with the domain restricted to the integers. Neither
+  is a new object.
+- **Longitudinal:** the explicit arithmetic formula is a linear function and the explicit
+  geometric formula is an exponential one, which the graph already encodes —
+  `g11.seq.explicit_arithmetic` names `g8.lin.slope_from_two_points` as a prerequisite, and
+  `g11.seq.explicit_geometric` names `g11.explog.evaluate_exponential`. The common
+  difference *is* slope; the common ratio *is* the base. A student who sees that has two
+  formulas fewer to remember.
+- **Graph:** `g11.seq.explicit_arithmetic`, `g11.seq.recursive_formula`,
+  `g11.seq.explicit_geometric`, resting on `g11.seq.identify_type` (3 / 11).
+
+#### The four sequence formulas as a memorized set  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 11 — the default in test-oriented courses. Four boxed
+  formulas: arithmetic nth term, geometric nth term, arithmetic sum, geometric sum.
+- **Used for:** answering sequence and series questions.
+- **Role:** terminal.
+- **Simple:** passes, in the shallow sense the filter is designed to catch — four formulas
+  is fewer moving parts than four derivations, right up until one is misremembered.
+- **Certain:** passes if recalled correctly, and there is nothing in the method to catch it
+  when it is not. The arithmetic and geometric sum formulas are similar enough to be
+  confused with each other, and a confused formula gives a plausible wrong number.
+- **Generalizable:** **fails.** The arithmetic sum formula *is* the pairing argument —
+  first plus last, times half the count — and the geometric sum formula *is* what falls out
+  of subtracting `r·S` from `S`. That second derivation is the whole content of the
+  infinite geometric case: the sum converges precisely because `r^n` vanishes, which is a
+  limit argument and the direct ancestor of `g12p.lim` work. Memorized, the formulas
+  produce answers and no route into Grade 12.
+- **Longitudinal:** a dead end at exactly the wrong moment. This is the same failure as the
+  quadratic formula memorized without completing the square, which `framework.md` already
+  ruled on — and the ruling there was that the derivation comes first, with the formula as
+  its general result. This strand is the same shape and has not been ruled.
+- **Alternative:** derive the sum formulas once each, keep them afterward. The pairing
+  argument is a single line and is famously memorable; the `S − rS` trick is two.
+- **Graph:** competes with `g11.seq.sum_finite_arithmetic` and
+  `g11.seq.sum_finite_geometric`; the convergence case is `g11.seq.infinite_geometric`.
+
+#### Sigma notation introduced with the sequence  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 11 — usually alongside series, sometimes deferred to
+  Precalculus.
+- **Used for:** writing a sum compactly.
+- **Role:** terminal, and a convention rather than a method.
+- **Simple:** passes. Three slots: index, bounds, expression.
+- **Certain:** passes.
+- **Generalizable:** passes. It is a bounded loop written in mathematical notation, and it
+  is the notation Grade 12 Riemann sums are stated in.
+- **Longitudinal:** `g11.seq.sigma_notation` currently shows **0 direct uses / 0
+  downstream**, which understates it — the integral strand uses this notation whether or
+  not the graph records the edge. Noted alongside `g1.meas.tell_time` as a second candidate
+  under-connection for Doc.
+- **Convention, per `math-curriculum.md`'s onset rule:** onset Grade 11, introduced with
+  finite series and used continuously thereafter. Not a method, so the filter's simplicity
+  criterion applies only to whether the notation is introduced with something to denote —
+  which it is, if the sequence comes first.
+- **Graph:** `g11.seq.sigma_notation` (0 / 0) — a leaf, flagged above.
+
 ## Part 2: Geometry
 
 ### Shape, spatial sense & measurement (Pre-K–Grade 4)
@@ -1792,6 +2225,61 @@ similarity (G8) → formal congruence and similarity criteria (G10) → CPCTC (G
   with SSA as the worked counterexample.
 - **Graph:** `g10.geo.congruence_criteria` → `g10.geo.cpctc`.
 
+### Circles (Grade 7–10)
+
+*Chain: name a circle (Pre-K) → circumference and area (G7) → central and inscribed angles
+(G10) → chord, tangent and secant relationships (G10) → arc length and sector area (G10) →
+the equation of a circle (G10) → radians and the unit circle (G11).*
+
+Surveyed until now only through the congruence and proof entries, which is a gap: the
+circle theorems are among the most commonly memorized objects in the Grade 10 course, and
+memorization-versus-derivation is exactly the contest this file exists to record.
+
+#### The circle theorems derived from the inscribed-angle theorem  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 10 — the derivation-first presentation is standard in stronger
+  courses and in most non-US curricula; the memorized-list presentation is more common in
+  US textbooks.
+- **Used for:** angle and length relationships in circles.
+- **Role:** terminal.
+- **Simple:** passes. One theorem — an inscribed angle is half the central angle on the
+  same arc — with the rest following from it plus the isosceles triangles that radii
+  create.
+- **Certain:** passes.
+- **Generalizable:** passes. The tangent-chord angle, the angle in a semicircle, and the
+  equal angles subtended by a common chord are all the inscribed-angle theorem in different
+  configurations, not separate facts. Reducing five statements to one plus a diagram is the
+  simplicity criterion working as intended.
+- **Longitudinal:** feeds `g11.trig.unit_circle_definition` directly. A student who
+  understands that a radius makes isosceles triangles wherever it lands has the reason the
+  unit circle's special angles come out the way they do, rather than a table of them.
+- **Graph:** `g10.geo.circle_angles` (1 / 1), `g10.geo.chord_tangent_secant`,
+  `g10.geo.arc_sector`.
+
+#### The circle theorems as a memorized list  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 10 — the default in US textbooks, typically five to eight
+  boxed statements with worked examples.
+- **Used for:** the same relationships.
+- **Role:** terminal.
+- **Simple:** **fails** on the criterion as `framework.md` states it. Eight independent
+  statements is eight things to hold, where one theorem plus a construction is two — and
+  the eight are mutually similar enough to be confused under time pressure.
+- **Certain:** passes when recalled correctly; nothing catches a misrecall.
+- **Generalizable:** **fails.** The statements are configuration-specific by construction,
+  so a configuration the list does not cover leaves the student with nothing. A student who
+  derived them has a method for the unseen case; a student who memorized them has a gap.
+- **Longitudinal:** a dead end that also breaks the connection to Grade 11 trigonometry
+  described above.
+- **Alternative:** the derivation-first presentation. This is the same rule-versus-reason
+  contest as the exponent and logarithm rules and the memorized area formulas — all of
+  which are currently AMBIGUOUS pending a doctrinal call on how hard the filter presses
+  against memorization. **This entry is marked FAILS rather than AMBIGUOUS** because the
+  simplicity failure here is arithmetical rather than interpretive: eight versus one is not
+  a matter of reading.
+- **Graph:** competes with `g10.geo.circle_angles` (1 / 1) and
+  `g10.geo.chord_tangent_secant`.
+
 ### Logic & proof (Grade 10)
 
 *Chain: conditionals (G10) → converse/inverse/contrapositive (G10) → detachment and
@@ -1805,12 +2293,14 @@ operational reasoning and, per the Vision, the point where reasoning the student
 doing instinctively is brought to conscious awareness. Method choice here bears directly
 on the framework's stated purpose rather than only on geometry.
 
-#### Two-column proof  ·  **PASSES (provisional)**
+#### Two-column proof  ·  **PASSES AS BRIDGE (provisional)**
 
 - **Commonly taught:** Grade 10 — the dominant US format; statements in the left column,
   reasons in the right.
 - **Used for:** writing formal geometric proofs.
-- **Role:** bridge, with an explicit hand-off named below.
+- **Role:** **bridge**, and the entry that showed the #15 ruling was already latent in the
+  survey — it was written with an explicit hand-off before there was a rule requiring one,
+  and the companion FAILS entry below is the same method with the hand-off removed.
 - **Simple:** passes. Two columns and one rule: every statement gets a reason.
 - **Certain:** passes. The format itself enforces the discipline — a statement with an
   empty reason cell is visibly incomplete, which is exactly the error beginners make.
@@ -1823,6 +2313,10 @@ on the framework's stated purpose rather than only on geometry.
   competing with it. Mathematics past Grade 10 is written in paragraphs, so a student who
   never makes that transition has learned a format rather than an argument. But the
   transition is a change of presentation, not of structure, so nothing is unlearned.
+- **Hand-off:** **Grade 10 → paragraph / flow proof**, within the same course. This is the
+  only hand-off in the catalog the graph itself already encodes:
+  `g10.logic.two_column_proof → g10.logic.paragraph_flow_proof` is an authored edge, so the
+  requirement #15 imposes is here a fact about the curriculum rather than a note about it.
 - **Graph:** `g10.logic.two_column_proof` → `g10.logic.paragraph_flow_proof`; rests on
   `g10.logic.justify_step` and `g10.logic.conditional_statements` (59 downstream).
 
@@ -2018,6 +2512,73 @@ for this downstream payoff.*
 - **Graph:** `g11.trig.pythag_identities`; rests on `g8.geo.pythagorean_theorem`
   (6 / 26) and `g11.trig.unit_circle_definition`.
 
+### Conic sections & polar coordinates (Grade 12 Precalculus)
+
+*Chain: plot a point (G5) → graph a parabola from vertex form (G9) → the equation of a
+circle (G10) → conics from focus and directrix (G12) → identify a conic from general form
+(G12) → polar coordinates (G12) → parametric and polar calculus.*
+
+#### Conics from the focus–directrix definition  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 12 Precalculus — the definitional approach is standard in
+  stronger courses; the four-standard-forms approach is more common.
+- **Used for:** deriving and recognizing the equations of parabolas, ellipses and
+  hyperbolas.
+- **Role:** terminal.
+- **Simple:** passes. One idea — a locus of points with a fixed distance relationship —
+  generating all four curves, where the alternative is four unrelated equation templates.
+- **Certain:** passes. The derivation is algebra with no choices in it.
+- **Generalizable:** passes, and this is the case for it. The definition explains why the
+  Grade 10 circle equation looks the way it does — it is the eccentricity-zero case of the
+  same construction — so the conics are an extension of something the student already has
+  rather than a new chapter. It also survives the rotated and translated cases, which
+  memorized standard forms do not.
+- **Longitudinal:** calls back `g10.coord.circle_equation` and the distance formula, and
+  forward to the polar form of a conic, where the focus–directrix definition is the *only*
+  workable one — the polar equation of a conic is stated in terms of eccentricity and
+  directrix distance, and has no expression in terms of the standard forms at all.
+- **Graph:** `g12p.conic.parabola_eq` (0 / 0),
+  `g12p.conic.ellipse_hyperbola_eq`, `g12p.conic.from_general_form`.
+
+#### The four standard forms memorized  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 12 Precalculus — the common presentation: four templates plus
+  rules for which variable carries the minus sign and which denominator is larger.
+- **Used for:** the same.
+- **Role:** terminal.
+- **Simple:** passes in appearance and fails in use — the templates are similar enough that
+  the ellipse/hyperbola sign rule and the "larger denominator gives the major axis" rule
+  are among the most reliably confused facts in the course.
+- **Certain:** **fails.** Recognizing which template applies requires a case split the
+  student performs from memory, with no check available. The definitional approach has one
+  path.
+- **Generalizable:** **fails.** The templates cover axis-aligned conics only. A rotated
+  conic — the general `Bxy` term — is outside them entirely, and the polar form has no
+  template at all.
+- **Longitudinal:** a dead end at the last stop before calculus.
+- **Alternative:** the focus–directrix definition, above.
+- **Graph:** competes with `g12p.conic.from_general_form`.
+
+#### Polar plotting as a genuine second coordinate system  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 12 Precalculus — universal in the course; the framing varies.
+- **Used for:** locating points and graphing curves by angle and radius.
+- **Role:** terminal.
+- **Simple:** passes. Two numbers, as with rectangular coordinates.
+- **Certain:** **passes with a real caveat, which is content rather than defect.** A polar
+  point has infinitely many representations — `(r, θ)`, `(r, θ + 2π)`, `(−r, θ + π)` — so
+  the coordinate-to-point map is not injective. This is a genuine and permanent property of
+  the system, and a presentation that hides it produces students who cannot say why a polar
+  curve traces twice.
+- **Generalizable:** passes. Angle-and-distance is how rotation, complex numbers in polar
+  form, and phase are all described.
+- **Longitudinal:** rests directly on the RESOLVED coordinate-plane ruling upstream —
+  the coordinate plane was confirmed as the general structure that graphing rests on, and
+  polar is the demonstration that "coordinate system" is a choice rather than a fact.
+  Encountering a second system is what makes the first one visible as a convention.
+- **Graph:** `g12p.polar.plot_point` (2 / 2), `g12p.polar.convert`,
+  `g12p.polar.graph_equation`, resting on `g5.coord.plot_point` (14 / 179).
+
 ### Limits & derivatives (Grade 12)
 
 *Chain: slope and rate of change (G8) → average versus instantaneous rate (G12) → the
@@ -2149,6 +2710,11 @@ two meet at the Fundamental Theorem.*
 - **Generalizable:** passes as far as it goes. It is the chain rule reversed, and stating
   it that way is what lets the student *predict* which substitutions might work rather
   than recognize which ones have worked before.
+- **Longitudinal:** the pattern-recognition framing stops at the integrals it was drilled
+  on. The chain-rule-reversed framing continues — integration by parts is the product rule
+  reversed, and partial fractions is the common-denominator step reversed, so
+  "reverse the differentiation rule" is the organizing idea of the whole strand and
+  u-substitution is the first instance of it, not a special case.
 - **The tension:** this is the catalog's one case where the certainty criterion may be
   asking for something the mathematics does not have. No method for integration is certain
   in the sense long division is; the search is irreducible. So either the criterion has a
@@ -2373,7 +2939,7 @@ framework's filter independently.
   the single unresolved reference is the deliberately cut synthetic-division node.
 - **2026-07-27** — Three questions surfaced that the filter had not previously had to
   answer, all left open rather than settled here. **(1) Bridges versus terminal
-  algorithms** — raised as `DECISIONS.md` #15, gating twelve AMBIGUOUS entries; two-column
+  algorithms** — raised as `DECISIONS.md` #15, gating six AMBIGUOUS entries; two-column
   proof is its sharpest case, passing as a bridge and failing as a terminal form with the
   hand-off as the only difference. **(2) Rule versus reason** — whether a correct,
   certain, generalizable procedure still fails when routinely taught without its
@@ -2382,3 +2948,42 @@ framework's filter independently.
   covering the class rather than four. **(3) The limits of the certainty criterion** —
   u-substitution is genuinely non-algorithmic, so either certainty has a scope limit at
   such content or a legitimate part of Grade 12 fails it.
+- **2026-07-27** — **`DECISIONS.md` #15 ruled: distinguish, but require an explicit
+  hand-off.** Doc researched the box-method question and returned a principle rather than a
+  single verdict — box is developmentally appropriate and builds place-value sense, but is
+  not terminal, and transitions to the standard algorithm before or during early middle
+  school; the same argument extends to partial quotients. Added a fifth verdict marker,
+  **PASSES AS BRIDGE**, and a mandatory **Hand-off** field naming the grade and the terminal
+  method. Nine entries now carry it: the six that were AMBIGUOUS on this question (ten
+  frames, partial sums, box/area model, partial products, two-color counters, solving a
+  system by graphing), plus partial quotients and repeated subtraction reclassified from
+  FAILS, plus two-column proof, which had been written with a hand-off before a rule
+  required one. AMBIGUOUS fell 13 → 7. Hand-off grades are the CCSS grades (5.NBT.B.5 for
+  multiplication, 6.NS.B.2 for division), which is "early middle school" stated in grades
+  and externally grounded rather than invented.
+- **2026-07-27** — Two things recorded against the ruling rather than smoothed over.
+  **Lattice was not converted**: Doc's message grouped "box or lattice," but the argument he
+  cites is that the method builds place-value sense, and lattice's diagonals encode place
+  value positionally — it has nothing to hand off and no polynomial analogue, so it stays
+  FAILS with the contrast stated in its entry. **The accuracy claim is hedged**: the direct
+  evidence is small-*n* CRA studies with students with disabilities, and the broader
+  invented-strategies tradition behind it has been challenged in print, so the box entry
+  rests on the developmental case and says the accuracy case is contested. The
+  developmental and hand-off-timing claims are well grounded; the accuracy one is not, and
+  `framework.md` prizes groundedness over cleverness.
+- **2026-07-27** — Flagged a conflict the ruling creates rather than resolving it
+  unilaterally: `framework.md:101` carries partial quotients as the filter's worked
+  *negative example*, which cannot stand beside a PASSES AS BRIDGE verdict for the same
+  method. `framework.md` is the premise layer and this file is the development layer, so
+  the premise doc is left untouched and the conflict is raised in `ROADMAP.md`'s Backlog.
+  The suggested fix is a clause, not a rewrite — scope the negative example to partial
+  quotients *as a terminal algorithm*, which is what that paragraph is arguing about.
+- **2026-07-27** — Closed the coverage gaps named in the first draft. Six strands added:
+  comparison and classification (Pre-K–K), patterns and early algebraic thinking
+  (Pre-K–G11), measurement and data (G1–G4), sequences and series (G11), circles (G7–G10),
+  and conic sections and polar coordinates (G12). 87 → 104 methods. Strands with no
+  competing methods now say so in a line rather than being omitted. Two under-connections
+  surfaced and are flagged for Doc rather than fixed, since adding edges is a graph change:
+  `g1.meas.tell_time` and `g11.seq.sigma_notation` are both graph leaves with real
+  downstream structure argued in their entries. § The list is now generated from the body
+  headings, so the index cannot drift from the entries again.
