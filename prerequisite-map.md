@@ -1201,11 +1201,12 @@
 **Multiply multi-digit numbers**  `g4.mult.multi_digit_multiplication`  · *Concrete Operational*
 - *Requires:* Recall multiplication facts (Grade 3); Understand place value to 1000 (Grade 2)
 - *Used by:* Multiply a monomial by a polynomial using the distributive property (Grade 9); Perform all four operations with decimals (Grade 5); Apply the order of operations (Grade 5); Understand volume as multiplication across three dimensions (Grade 5); Divide multi-digit numbers by long division (Grade 4); Convert units within a single system (Grade 4)
+- *Note:* TEACHING METHOD (doctrine ruled 2026-07-27, DECISIONS.md #15; method selection still pending Doc's pass): concrete bridges here - the box/area model and partial products - are assessed on generalizability and longitudinal fit, and leniently on simplicity, ONLY where the hand-off is named. Hand-off is G5 to long multiplication, per CCSS 5.NBT.B.5 and Doc's 'phased in before or during early middle school'. An unnamed hand-off means the bridge is functioning as a terminal algorithm and is assessed as one. Lattice is deliberately excluded from this treatment: its diagonals encode place value positionally, so it hides the very structure the bridge exists to expose, and it has nothing to hand off
 
 **Divide multi-digit numbers by long division**  `g4.div.multi_digit_division`  · *Concrete Operational*
 - *Requires:* Use the multiplication-division relationship (fact families) (Grade 3); Multiply multi-digit numbers (Grade 4); Understand place value to 1000 (Grade 2)
 - *Used by:* Divide polynomials by long division (Grade 11); Compute and interpret the mean (average) as a measure of center (Grade 6); Perform all four operations with decimals (Grade 5); Apply the order of operations (Grade 5)
-- *Note:* The framework's positive example of a simple, certain, generalizable method - and the structural ancestor of polynomial long division at G11
+- *Note:* The framework's positive example of a simple, certain, generalizable method - and the structural ancestor of polynomial long division at G11. TEACHING METHOD (doctrine ruled 2026-07-27, DECISIONS.md #15): partial quotients and repeated subtraction are bridges into this skill, not rivals to it - hand-off G6 to long division, per CCSS 6.NS.B.2. Under the ruling a bridge may be non-deterministic where a terminal algorithm may not, which is why partial quotients' open choice of multiples disqualifies it as a terminal method while leaving it usable as an introduction. NOTE A CONFLICT: framework.md carries partial quotients as the filter's worked negative example, which does not sit beside its new bridge verdict; premise-layer edit left to Doc, see ROADMAP.md Backlog
 
 #### Fractions
 
@@ -1330,7 +1331,7 @@
 **Add and subtract within 100 with regrouping**  `g2.add.within_100_regrouping`  · *Concrete Operational*
 - *Requires:* Add and subtract within 20 using mental strategies (Grade 1); Understand place value to 1000 (Grade 2)
 - *Used by:* Add and subtract within 1000 (Grade 2); Work with money (Grade 2); Understand multiplication as repeated addition of equal groups (Grade 2)
-- *Note:* Regrouping IS place value in action; it cannot precede the place-value understanding it manipulates
+- *Note:* Regrouping IS place value in action; it cannot precede the place-value understanding it manipulates. TEACHING METHOD (doctrine ruled 2026-07-27, DECISIONS.md #15): partial sums / expanded-form addition is a bridge into this skill, hand-off G4 to the standard algorithm with regrouping, per CCSS 4.NBT.B.4. Ten frames and rekenreks hand off to written place-value notation at G2 and feed the same structure
 
 **Add and subtract within 1000**  `g2.add.within_1000`  · *Concrete Operational*
 - *Requires:* Add and subtract within 100 with regrouping (Grade 2); Understand place value to 1000 (Grade 2)
