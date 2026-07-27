@@ -111,15 +111,361 @@ propagates further than anywhere else in the curriculum.*
 
 ### Counting & number sense (Pre-K–Grade 2)
 
-_(not yet surveyed)_
+*Chain: rote counting (Pre-K) → one-to-one correspondence (Pre-K) → cardinality (K) →
+place value (G1–G2) → every operation in the curriculum.*
+
+#### Counting physical objects while touching them  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Pre-K–Kindergarten — universal; manipulatives of any kind.
+- **Used for:** establishing one-to-one correspondence and, from it, cardinality.
+- **Role:** bridge — but see below, this is the bridge the whole framework is built on.
+- **Simple:** passes. One object, one number word, one touch.
+- **Certain:** passes. Nothing to choose and nothing to estimate.
+- **Generalizable:** passes. `framework.md` § Stage 2 names this exact case as the
+  archetype of the concrete-to-abstract pipeline: "counting physical objects while
+  touching them associates the number with the object. Later, the objects are removed —
+  the child conceptualizes, visualizes, or symbolizes the count without them physically
+  present."
+- **Longitudinal:** the pattern repeats and compounds across every operation — counting
+  with objects becomes counting without, adding with objects becomes adding without, and
+  the same movement continues through multiplication and division. Nothing is unlearned;
+  the objects are simply set down.
+- **Graph:** `pk.count.one_to_one` (1 direct use / 260 downstream) →
+  `k.count.cardinality` (5 / 257).
+
+#### Ten frames and rekenreks  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Kindergarten–Grade 2 — Eureka Math / EngageNY use both heavily;
+  ten frames are near-universal, rekenreks are Dutch in origin and less widespread.
+- **Used for:** subitizing, seeing five- and ten-structure, "make a ten."
+- **Role:** bridge.
+- **Simple:** passes as a bridge. One fixed frame, no procedure to remember.
+- **Certain:** passes. The structure is fixed, so nothing varies between uses.
+- **Generalizable:** passes in the direction that matters. Ten-structure is place value
+  made visible before place value has a name, so what it establishes is exactly what
+  Grade 2 formalizes.
+- **Longitudinal:** the tool is set down but what it teaches is not. Ten-structure carries
+  directly into regrouping, and regrouping into every multi-digit algorithm.
+- **The tension.** Assessed as a bridge it is unambiguous. It is listed AMBIGUOUS only
+  because whether the simplicity criterion applies to bridges at all is open — see
+  `DECISIONS.md` #15. If #15 rules that bridges are assessed on generalizability and
+  longitudinal fit, this becomes a clean PASSES.
+- **Alternative:** none needed; the question is the doctrinal one, not this method.
+- **Graph:** no node for the tool; it serves `pk.count.subitize_4` (1 / 258) and
+  `k.ops.add_subtract_within_10_objects` (1 / 250).
+
+#### Number bonds  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Kindergarten–Grade 2 — Singapore in origin, adopted wholesale by
+  Eureka Math / EngageNY; a circle holding a total with two branches holding its parts.
+- **Used for:** composing and decomposing numbers; later, the "make a ten" strategy.
+- **Role:** both — a drawing at Kindergarten, a way of thinking thereafter.
+- **Simple:** passes. Three quantities and one relationship.
+- **Certain:** passes. No guesswork; the third value is determined by the other two.
+- **Generalizable:** passes, and unusually well. A number bond *is* the part-part-whole
+  structure — the same structure that makes addition and subtraction inverses, that
+  Grade 3 meets again as fact families for multiplication and division, and that Grade 6
+  meets again as solving a one-step equation for a missing value.
+- **Longitudinal:** never unlearned. Decomposing 12 into 10 and 2 to subtract 9 is the
+  same move as decomposing 47 into 40 and 7 to add, which is the same move as
+  decomposing a quadratic's middle term to factor by grouping at Grade 9.
+- **Graph:** `k.compose.decompose_to_10_objects` (1 / 251).
 
 ### Addition & subtraction (Kindergarten–Grade 4)
 
-_(not yet surveyed)_
+*Chain: within 10 with objects (K) → within 20, objects → number line → mental (G1) →
+place value to 1000 (G2) → regrouping within 100 and 1000 (G2) → every later algorithm.*
+
+Regrouping is the first place a weak foundation becomes invisible but fatal, per
+`non-negotiable-skills.md` Track 1 — a student who never internalizes *why* carrying and
+borrowing work will fail multi-digit multiplication and long division later, with the
+failure untraceable back to here unless someone looks. Method choice matters more here
+than the modest grade level suggests.
+
+#### The standard algorithm with regrouping  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 2 (within 100), Grade 3–4 (within 1000 and beyond) — the
+  standard algorithm; named by the standards as the terminal expectation, though many
+  programs delay it in favor of the strategies below.
+- **Used for:** adding and subtracting multi-digit numbers.
+- **Role:** terminal algorithm.
+- **Simple:** passes. One column at a time, right to left, with a single carry or
+  borrow. Steps grow with the number of digits and with nothing else.
+- **Certain:** passes. No estimation, no choice, no case split.
+- **Generalizable:** passes. Identical on 3-digit and 30-digit numbers, extends to
+  decimals at Grade 5 by aligning the point, and its column-and-carry structure is the
+  same structure long multiplication uses to accumulate partial products.
+- **Longitudinal:** the place-value reasoning it depends on is called back constantly —
+  decimals (G5), scientific notation (G8), and polynomial arithmetic (G9), where "like
+  terms" is the same idea as "like places."
+- **Graph:** `g2.add.within_100_regrouping` (3 / 246) → `g2.add.within_1000`; rests on
+  `g2.pv.place_value_1000` (8 / 248).
+
+#### Counting on, make-a-ten, and doubles  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Kindergarten–Grade 2 — universal across programs; Eureka builds
+  "make a ten" explicitly out of number bonds and ten frames.
+- **Used for:** fluency within 20 without counting all.
+- **Role:** bridge, to fact fluency rather than to a written algorithm.
+- **Simple:** passes. Each is one move.
+- **Certain:** passes within its range.
+- **Generalizable:** passes. Make-a-ten is regrouping before it has a name — 8 + 5 as
+  8 + 2 + 3 is the same decomposition the standard algorithm performs mechanically.
+- **Longitudinal:** the strategies are outgrown, but not unlearned: they become the
+  reason the algorithm makes sense rather than a competing procedure.
+- **Graph:** `g1.add.within_20_mental` (1 / 247).
+
+#### Partial sums / expanded-form addition  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 2–4 — Everyday Mathematics and most reform programs, often
+  taught before and sometimes instead of the standard algorithm. Add the hundreds, add
+  the tens, add the ones, then total.
+- **Used for:** multi-digit addition.
+- **Role:** contested — bridge or terminal algorithm, depending on the program.
+- **Simple:** fails as a terminal algorithm. It produces one intermediate line per place
+  plus a final sum, so a 4-digit addition writes five lines where the standard algorithm
+  writes one. Moving parts grow with digits *and* with the bookkeeping of holding
+  several unfinished partial sums at once.
+- **Certain:** passes. Nothing is estimated.
+- **Generalizable:** passes. It is place-value decomposition written out, and it extends
+  to decimals and to polynomial addition without modification.
+- **Longitudinal:** as a bridge it is the same structure the standard algorithm compresses,
+  so nothing is unlearned. As a terminal algorithm it never compresses, and the student
+  carries the long form into contexts where the short one is expected.
+- **The tension.** This is the same shape as the box model, one operation earlier, and it
+  turns on the same question: whether simplicity is assessed against the bridge or the
+  algorithm it hands off to. See `DECISIONS.md` #15.
+- **Alternative:** the standard algorithm as the terminal method; partial sums' standing
+  as a bridge pending #15.
+- **Graph:** no node; the concept is `g2.add.within_100_regrouping` (3 / 246).
+
+#### Counting up / number-line jumps for subtraction  ·  **FAILS — certain (provisional)**
+
+- **Commonly taught:** Grade 2–4 — the "open number line," widespread in reform programs
+  and in the Dutch tradition they draw on. To compute 82 − 47, jump from 47 up to 50, to
+  80, to 82, and total the jumps.
+- **Used for:** multi-digit subtraction, especially mental subtraction.
+- **Role:** terminal algorithm in the programs that teach it.
+- **Simple:** fails. The number of jumps is not fixed — it depends on the numbers and on
+  the student's choices — so neither the step count nor the recording is predictable.
+- **Certain:** **fails.** The student chooses where to jump. Two students get different
+  correct workings for the same problem, and a student who chooses badly gets a longer
+  one. Choice is exactly what the certainty criterion excludes: `framework.md` defines
+  certain as "works every time, with no guesswork."
+- **Generalizable:** partially. The underlying idea — subtraction as difference, as
+  distance on a line — is genuinely general and worth having. The *procedure* is not: it
+  does not extend to decimals cleanly, and has no analogue past arithmetic.
+- **Longitudinal:** the idea survives (it reappears as distance on a number line at G6,
+  and as the definition of the definite integral's interval at G12); the procedure does
+  not. Under Longitudinal Alignment that split is the diagnosis — keep the idea, do not
+  make the procedure the method.
+- **Alternative:** the standard algorithm with regrouping as the terminal method, with
+  subtraction-as-difference retained as a *concept* introduced on the number line at
+  Grade 1, where the graph already places it.
+- **Graph:** no node for the procedure; the concept is `g1.add.within_20_number_line`
+  (2 / 248).
+
+#### Key-word strategy for word problems  ·  **FAILS — certain, generalizable (provisional)**
+
+- **Commonly taught:** Grades 1–6, and well past that — "altogether means add," "left
+  means subtract," "of means multiply," "per means divide." Not usually a program's
+  official position; near-universal as classroom and test-prep practice.
+- **Used for:** deciding which operation a word problem calls for.
+- **Role:** terminal — it is what the student actually does.
+- **Simple:** passes, which is precisely why it spreads.
+- **Certain:** **fails.** The mapping is not reliable and the counterexamples are
+  ordinary, not exotic. *"Sam has 3 marbles. He has 5 fewer than Kim. How many does Kim
+  have?"* — "fewer" says subtract; the problem is addition. The strategy produces
+  confident wrong answers, which is worse than producing none.
+- **Generalizable:** **fails.** It scales inversely with problem difficulty: the harder
+  the problem, the less the key word predicts. By multi-step problems, ratio, and
+  algebraic modelling it is not merely unhelpful but actively misleading, and the student
+  must unlearn the habit of scanning for words instead of reading for structure.
+- **Longitudinal:** fails retroactively at whichever grade it was introduced. It is not a
+  concrete instance of a general structure — it is a correlation that decays. Nothing
+  downstream can call it back, and the habit it builds is the opposite of the one Grade 6
+  algebraic modelling needs.
+- **Alternative:** model the situation before choosing an operation — bar models or a
+  part-whole number bond at Grades 1–5, an explicit expression at Grade 6 and after. This
+  is the same part-whole structure already adopted at `k.compose.decompose_to_10_objects`, and
+  it feeds directly into `g6.expr.write_expression` (8 direct uses / 189 downstream),
+  where reading for structure is the whole skill.
+- **Graph:** no node; it competes with the modelling that feeds
+  `g6.expr.write_expression` (8 / 189).
 
 ### Multiplication (Grade 2–4)
 
-_(not yet surveyed)_
+*Chain: repeated addition (G2) → arrays (G2) → multiplication facts (G3) → area as
+multiplication (G3) → multi-digit multiplication (G4) → decimals (G5) → volume (G5) →
+distributive property and polynomial multiplication (G9).*
+
+This is the densest cluster of competing methods in the curriculum, and the one where
+Doc's worked examples concentrate.
+
+#### Long multiplication (standard algorithm)  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 4 — the standard algorithm, named in the Linear Progression
+  as *multi-digit multiplication* and named by the standards as the terminal expectation.
+- **Used for:** multiplying multi-digit whole numbers; later, decimals.
+- **Role:** terminal algorithm.
+- **Simple:** passes. One partial product per digit of the multiplier, written in place
+  and summed. Steps grow with the *sum* of the digit counts, not their product, and place
+  value does the bookkeeping a drawn grid would otherwise have to hold explicitly.
+- **Certain:** passes. No estimation, no case split, no choice at any step. The procedure
+  is identical on 23 × 4 and on 4,096 × 875.
+- **Generalizable:** passes. Extends to decimals at Grade 5 without modification, and its
+  accumulate-and-shift structure is the structure the student meets again multiplying
+  polynomials at Grade 9, where "shift by a place" becomes "shift by a power."
+- **Longitudinal:** **this is Doc's stated case, and it is the strongest longitudinal
+  argument in elementary arithmetic.** Long multiplication and long division are
+  algorithmically similar — same vertical setup, same place-by-place march, same
+  accumulate-or-reduce rhythm — so teaching both reinforces that multiplication and
+  division undo each other. That is `g3.mult.division_as_inverse`, the widest branching
+  node in the graph at 14 direct uses. No other pairing of methods buys that for free.
+- **Graph:** `g4.mult.multi_digit_multiplication` (6 direct uses / 187 downstream).
+
+#### Repeated addition, equal groups, and arrays  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 2–3 — universal; the Linear Progression names both as
+  *early multiplication foundations*.
+- **Used for:** establishing what multiplication *is*, before any facts are fluent.
+- **Role:** bridge.
+- **Simple:** passes. Equal groups counted, or a rectangle of rows and columns.
+- **Certain:** passes.
+- **Generalizable:** passes. An array is commutativity made visible (turn it ninety
+  degrees and the product is unchanged), and it is the direct ancestor of area as
+  multiplication at Grade 3 — which the graph already treats as the same move, and which
+  Grade 5 volume extends to three dimensions with a note in `skills.csv` calling it "the
+  same move again."
+- **Longitudinal:** never unlearned. Repeated addition explains why the facts are what
+  they are; arrays explain why area is a product; both are still doing work at Grade 5
+  volume and Grade 9 when a rectangle's partition explains distribution.
+- **Graph:** `g2.mult.repeated_addition` (8 / 242) → `g2.mult.arrays` (3 / 240) →
+  `g3.mult.multiplication_facts` (10 / 239) and `g3.area.area_as_multiplication` (6 / 128).
+
+#### Box / area-model multiplication  ·  **AMBIGUOUS (provisional)**
+
+*Doc named this one: "Box method multiplication breaks simplicity." That objection is
+recorded here as stated. What follows is the countervailing fact, not a rebuttal — the
+question is escalated, not answered.*
+
+- **Commonly taught:** Grade 3–5 — a reform-curriculum staple, in Everyday Mathematics,
+  Investigations, and widely as a supplementary strategy elsewhere. A rectangle is
+  partitioned by place value, each cell filled with a partial product, and the cells
+  summed. Reappears at Grade 9 as the "box method" for multiplying polynomials.
+- **Used for:** multi-digit multiplication; later, polynomial multiplication.
+- **Role:** **contested — this is the flag.**
+- **Simple:** **fails as a terminal algorithm.** A 3-digit by 2-digit product means
+  drawing and tracking six cells before any adding starts, where the standard algorithm
+  carries a running partial product and needs no drawing at all. Moving parts grow as the
+  *product* of the digit counts rather than their sum. This is Doc's objection, and on the
+  terminal-algorithm reading it is straightforwardly correct.
+- **Certain:** passes. Every cell is determined; nothing is estimated or chosen.
+- **Generalizable:** **passes, and this is the tension.** The box *is* the distributive
+  property drawn as a rectangle partition — the same structure `framework.md` § Design
+  Philosophy adopts for polynomials when it rejects FOIL. It extends to any number of
+  terms in either factor, which is exactly what FOIL cannot do.
+- **Longitudinal:** the curriculum already leans on this structure.
+  `g3.area.area_as_multiplication` (6 direct uses / 128 downstream) is authored as the
+  Grade 3 concrete anchor, and Grade 5 volume is noted in `skills.csv` as the same move
+  extended a dimension. Rejecting the area model wholesale would reject a bridge the
+  graph is already built on.
+- **The tension, stated plainly.** Read as a *bridge* — a drawing used once to establish
+  why the algorithm works, then set down — it is a genuine instance of the general
+  structure and clears Longitudinal Alignment's harder bar. Read as a *terminal
+  algorithm* — what the student computes with from then on — it fails simplicity for
+  exactly the reason Doc gave, and it never compresses as digit count grows. This catalog
+  does not resolve that: it turns on whether the simplicity criterion applies to concrete
+  bridges the same way it applies to terminal algorithms, which is doctrine and Doc's
+  call. Raised as `DECISIONS.md` #15.
+- **Alternative:** long multiplication as the terminal algorithm. The area model's
+  standing as a bridge is pending #15.
+- **Graph:** no node for the method; the concept is
+  `g4.mult.multi_digit_multiplication` (6 / 187), and the structure it draws on is
+  `g3.area.area_as_multiplication` (6 / 128).
+
+#### Partial products  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 4 — Everyday Mathematics and most reform programs; the same
+  decomposition as the box model, written as a list instead of a grid.
+- **Used for:** multi-digit multiplication.
+- **Role:** contested — bridge in some programs, terminal algorithm in others.
+- **Simple:** fails as a terminal algorithm, for the same reason as the box model and to
+  the same degree: 4-digit by 2-digit writes eight lines before totalling.
+- **Certain:** passes.
+- **Generalizable:** passes — it is distribution written out longhand.
+- **Longitudinal:** same shape as the box model. As a bridge it is what the standard
+  algorithm compresses, so nothing is unlearned; as a terminal method it never compresses.
+- **The tension:** identical to the box model's, and governed by the same open question.
+  See `DECISIONS.md` #15. Noted separately only because programs that reject the grid
+  often keep the list, so Doc may want to rule on them together or apart.
+- **Alternative:** long multiplication as the terminal algorithm; bridge standing
+  pending #15.
+- **Graph:** no node; the concept is `g4.mult.multi_digit_multiplication` (6 / 187).
+
+#### Lattice multiplication  ·  **FAILS — simple, generalizable (provisional)**
+
+- **Commonly taught:** Grade 4–5 — carried as a named alternate algorithm in Everyday
+  Mathematics; circulates widely as a standalone worksheet strategy independent of any
+  program.
+- **Used for:** multiplying multi-digit whole numbers.
+- **Role:** terminal algorithm.
+- **Simple:** **fails.** A correctly sized grid must be drawn and diagonally split before
+  any arithmetic happens, and the diagonal-carry read-off is a second procedure layered
+  on top of the multiplication itself. The student must get the grid right to get the
+  product right, which adds a failure mode the arithmetic does not have.
+- **Certain:** passes. Executed correctly it works every time; there is no guesswork.
+- **Generalizable:** **fails.** The grid is dimensioned to the digit counts of two
+  specific whole numbers. It needs a separate bolted-on rule for the decimal point, and
+  it has no polynomial analogue — the diagonals encode place value positionally, and
+  polynomials have no fixed positions to encode.
+- **Longitudinal:** a dead end. Nothing downstream calls it back, and the place-value
+  reasoning the diagonals hide is precisely what polynomial long division needs at
+  Grade 11. It is the multiplication counterpart of synthetic division: certain, tidy,
+  and terminal in the bad sense.
+- **Alternative:** long multiplication, which `framework.md` already pairs with long
+  division as the filter's positive example.
+- **Graph:** no node; it competes with `g4.mult.multi_digit_multiplication` (6 / 187).
+
+#### "Add a zero" for multiplying by ten  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 3–5 — near-universal as classroom shorthand rather than
+  program doctrine. Named as a trick to eliminate in *Nix the Tricks*.
+- **Used for:** multiplying a whole number by 10, 100, 1000.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes on whole numbers, and only on whole numbers.
+- **Generalizable:** **fails, and fails destructively.** It is false the moment decimals
+  arrive at Grade 5: 4.5 × 10 is 45, not 4.50. The student who learned "add a zero" has
+  learned a rule that silently produces wrong answers a year later, and must not merely
+  extend it but discard it.
+- **Longitudinal:** fails retroactively at introduction. What is actually happening —
+  every digit shifts one place left — is a place-value fact that would have generalized to
+  decimals, to scientific notation at Grade 8, and to multiplying by powers of ten
+  anywhere. "Add a zero" describes the *appearance* of that fact in one special case and
+  hides the fact itself.
+- **Alternative:** "each digit shifts one place," taught from
+  `g2.pv.place_value_1000` (8 / 248), which the student already has.
+- **Graph:** no node; it competes with the place-value reasoning in
+  `g2.pv.place_value_1000` (8 / 248) and `g5.dec.four_operations` (9 / 166).
+
+#### The nines finger trick  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 3 — folk method, universal, no program claims it. Hold up
+  ten fingers, fold down the *n*th, read tens and ones off either side.
+- **Used for:** recalling the nine times table.
+- **Simple:** passes.
+- **Certain:** passes, for 9 × 1 through 9 × 10.
+- **Generalizable:** **fails completely.** It covers one factor, over one range, and
+  nothing else. There is no eights trick of the same shape, and no extension past 9 × 10.
+- **Longitudinal:** a dead end that displaces something better. The pattern it exploits —
+  that the digits of every multiple of nine sum to nine, and that 9n is 10n − n — is
+  genuinely general: it explains divisibility rules, it is the same "multiply by a
+  friendly number and adjust" move that makes mental arithmetic work, and *that* is worth
+  teaching. The fingers hide it.
+- **Alternative:** 9n as 10n − n, which rests on place value the student already has and
+  generalizes to 11n, 99n, and to the compensation strategies used throughout.
+- **Graph:** no node; it competes with `g3.mult.multiplication_facts` (10 / 239).
 
 ### Division (Grade 3–4)
 
@@ -173,13 +519,304 @@ catalog is readable on its own.*
 - **Graph:** `g4.div.multi_digit_division` (172 downstream); extends to
   `g11.poly.long_division`.
 
+#### Partial quotients division  ·  **FAILS — simple, certain (provisional)**
+
+*Doc named this one: "Division by partial quotients breaks simplicity and certainty."
+`framework.md` § Design Philosophy already carries it as the filter's "inefficient but
+not invalid" negative example. Restated here in full so the catalog reads on its own.*
+
+- **Commonly taught:** Grade 4–5 — Everyday Mathematics, Investigations, and widely as
+  the "friendly numbers" or "big seven" method. Subtract convenient multiples of the
+  divisor repeatedly, then total the multipliers.
+- **Used for:** multi-digit division.
+- **Role:** terminal algorithm in the programs that teach it.
+- **Simple:** **fails.** The number of steps is not determined by the problem — it is
+  determined by how good the student's chosen multiples are. A student who subtracts
+  10 divisors at a time where 40 would do takes four times as many lines. `framework.md`
+  states it as "longer processes, bigger intermediate numbers."
+- **Certain:** **fails.** It works every time, but only in the sense that it terminates.
+  The student *chooses* each multiple, so there is real guesswork at every step, and two
+  correct workings of the same problem look nothing alike. `framework.md` defines certain
+  as "works every time, with no guesswork" — the second clause is the one that fails.
+- **Generalizable:** weak. It has no polynomial analogue: choosing a "friendly multiple"
+  has no meaning when the divisor is `x + 3`, and the Grade 11 skill that needs a
+  structural ancestor finds none here.
+- **Longitudinal:** the idea it rests on — division as repeated subtraction — is true and
+  worth having, and the graph already carries it as division's relationship to
+  multiplication. The *procedure* is the problem: it stops at Grade 5, where long
+  division continues to Grade 11.
+- **Alternative:** long division, whose quotient-digit estimation is bounded and
+  self-correcting where partial quotients' is open-ended, and which is the structural
+  ancestor of `g11.poly.long_division`.
+- **Graph:** no node; it competes with `g4.div.multi_digit_division` (172 downstream).
+
+#### Repeated subtraction  ·  **FAILS — simple (provisional)**
+
+- **Commonly taught:** Grade 3–4 — universal as the *concept* of division; problematic
+  only when it becomes the computation method.
+- **Used for:** introducing what division means; computing small quotients.
+- **Role:** bridge, and legitimate as one.
+- **Simple:** fails as a terminal method. Steps grow with the size of the quotient rather
+  than with the number of digits — 847 ÷ 7 is 121 subtractions.
+- **Certain:** passes. Nothing is chosen; it is partial quotients without the choosing,
+  which is why it is certain and partial quotients is not.
+- **Generalizable:** passes as a concept, fails as a procedure. "How many of these fit
+  into that" is the right idea and recurs everywhere; subtracting one at a time does not.
+- **Longitudinal:** the concept is called back constantly — it is what makes division the
+  inverse of multiplication legible at Grade 3, and it is the intuition behind fraction
+  division at Grade 6. The procedure is abandoned at Grade 4, which is fine, because it
+  was never presented as a terminal method.
+- **Alternative:** long division for computation; repeated subtraction retained as the
+  concrete introduction it already is.
+- **Graph:** no node; the concept is `g3.mult.division_as_inverse` (14 / 230).
+
 ### Fractions (Grade 3–6)
 
-_(not yet surveyed)_
+*Chain: fraction as part of a whole (G3) → fraction on a number line (G3) → equivalent
+fractions (G4) → compare (G4) → add/subtract like then unlike denominators (G4–G5) →
+multiply (G5) → divide by a whole number (G5) → divide fraction by fraction (G6) → ratio
+and proportion (G6–G7) → rational expressions (G11).*
+
+Per `non-negotiable-skills.md` Track 1, a student who never gets equivalent fractions as
+a real concept "cannot do unlike-denominator addition honestly, and everything past that
+point becomes rote pattern-matching rather than math." That file already names the failure
+mode by name — *a memorized cross-multiply trick* — so the method choice here was flagged
+before this survey began.
+
+#### Equivalent fractions by multiplying by a form of one  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 4 — universal, though often stated as "whatever you do to
+  the top you do to the bottom," which is the same procedure with the reason removed.
+- **Used for:** generating equivalent fractions; common denominators; simplifying.
+- **Role:** terminal — and the load-bearing one. This is rank #3 in the direct-uses
+  ranking, the skill the per-skill pass was paused at.
+- **Simple:** passes. One multiplication, applied twice.
+- **Certain:** passes. No choice affects correctness; only efficiency.
+- **Generalizable:** passes, and very widely. Multiplying by a disguised 1 is the same
+  move as clearing a denominator at Grade 7, as rationalizing a denominator at Grade 11,
+  as converting units at Grade 4, and as multiplying a rational expression by a form of 1
+  at Grade 11. Stated as "multiply by a form of 1" it extends indefinitely; stated as "do
+  the same to the top and bottom" it is a procedure with no forward reach.
+- **Longitudinal:** the difference between the two statements is the whole longitudinal
+  case, and it costs nothing to say it the general way at Grade 4. Unit conversion,
+  proportion, and rational expressions all call it back; none of them calls back "do the
+  same thing to the top and the bottom."
+- **Graph:** `g4.frac.equivalent_fractions` (11 direct uses / 196 downstream).
+
+#### The fraction number line  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 3 — pushed hard by the Common Core *Progressions*, which
+  treat locating a fraction on a number line as the definitional move rather than a
+  supplementary representation. Present in Eureka and Illustrative Mathematics; thinner
+  in older programs, which lean on pie charts.
+- **Used for:** establishing that a fraction is a *number*, not a shape or a pair of
+  numbers.
+- **Role:** both.
+- **Simple:** passes. Partition the unit interval, count over.
+- **Certain:** passes.
+- **Generalizable:** passes, and it is the reason to prefer it over area models alone.
+  Pie charts and fraction bars represent fractions between 0 and 1 comfortably and
+  improper fractions awkwardly; the number line handles improper fractions, mixed numbers,
+  and negative fractions with no change at all, and it is already the representation
+  Grade 6 needs for integers and Grade 5 needs for the coordinate plane.
+- **Longitudinal:** a student who only ever sees fractions as parts of a pie has to
+  re-conceive what a fraction is when negatives arrive at Grade 6. A student who has
+  located fractions on a line does not — the line simply extends left.
+- **Graph:** `g3.frac.fraction_on_number_line`; alongside `g3.frac.fraction_of_whole`
+  (5 / 207).
+
+#### The butterfly method  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 4–5 — folk method, widespread, named as a trick to eliminate
+  in *Nix the Tricks* (also called the "Jesus fish"). Cross-multiply the two fractions to
+  get the numerators, multiply the denominators for the denominator.
+- **Used for:** adding and subtracting fractions with unlike denominators.
+- **Role:** terminal.
+- **Simple:** passes. Three multiplications and an addition, no thinking required — which
+  is the appeal and the problem.
+- **Certain:** passes. It always produces a correct, usually unsimplified, answer.
+- **Generalizable:** **fails.** It covers two fractions and stops. Three addends need a
+  different procedure, and the student who has only the butterfly has no idea what to do.
+  More seriously, it bypasses the common denominator entirely — so the student never
+  learns *why* unlike denominators must be reconciled, and arrives at rational expressions
+  in Grade 11 with a decorative memory instead of a method.
+- **Longitudinal:** fails retroactively at Grade 4. It is not a concrete instance of the
+  general structure; it is a shape drawn over a special case of it. Every downstream
+  consumer — unlike-denominator addition, rational expressions, partial fractions — needs
+  the common-denominator reasoning the butterfly exists to avoid.
+- **Alternative:** the common denominator, reached by equivalent fractions — which the
+  student already has from `g4.frac.equivalent_fractions` and which extends to any number
+  of addends and to algebraic denominators without modification.
+- **Graph:** no node; it competes with `g5.frac.add_unlike_denominators`.
+
+#### Cross-multiplication for comparing fractions  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 4–6 — folk method and test-prep staple. To compare 3/7 and
+  4/9, compare 3×9 against 4×7.
+- **Used for:** deciding which of two fractions is larger.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes on positive fractions — and silently fails on negative ones, where
+  the inequality reverses. Most students meet negatives at Grade 6, after this is
+  entrenched.
+- **Generalizable:** **fails.** Two fractions only; ordering three requires pairwise
+  comparison with no ranking coming out of it. It also produces no *sense* of the sizes
+  involved — the student learns which is bigger without learning by how much or why,
+  which is precisely the number sense Grade 6 ratio reasoning depends on.
+- **Longitudinal:** dead end. Grade 6 proportional reasoning needs the student to see a
+  fraction as a single quantity with a magnitude; this method treats it as two numbers to
+  be shuffled.
+- **Alternative:** common denominators (exact, and reuses equivalent fractions), or
+  benchmarking against 1/2 and 1 (fast, and builds the magnitude sense the ratio strand
+  needs). Both are already available from `g4.frac.equivalent_fractions`.
+- **Graph:** no node; it competes with `g4.frac.compare_fractions` (158 downstream).
+
+#### Keep-Change-Flip  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 5–6 — near-universal as a mnemonic; named in *Nix the
+  Tricks* alongside "flip and multiply" and "same-change-flip."
+- **Used for:** dividing fractions.
+- **Role:** terminal.
+- **Simple:** passes — three words.
+- **Certain:** passes mechanically, and this is what keeps it alive.
+- **Generalizable:** **fails as taught.** The *operation* it names is correct and does
+  generalize; the mnemonic does not, because it encodes no reason. A student holding only
+  "keep-change-flip" cannot say why, cannot recover it when it half-fades into
+  "change-keep-flip," and has nothing to apply when Grade 11 asks them to divide rational
+  expressions or Grade 12 asks what dividing by a function means. Worse, the mnemonic
+  collides head-on with "keep-change-change" for integer subtraction, learned in the same
+  window — two nearly identical phrases governing unrelated operations.
+- **Longitudinal:** the honest diagnosis is that the destination is right and the route is
+  wrong. Multiplying by the reciprocal *is* the general method. Rooted in division as the
+  inverse of multiplication — the student's own Grade 3 skill, and the widest node in the
+  graph — it is not a new rule at all: dividing by 2/3 asks how many two-thirds fit, and
+  the reciprocal is what answers that. Rooted in a rhyme, it is an unrelated fact.
+- **Alternative:** multiply by the reciprocal, derived from `g3.mult.division_as_inverse`
+  (14 / 230). Same computation, and the derivation is what carries to Grade 11.
+- **Graph:** no node; it competes with `g5.frac.divide_unit_fractions` (117 downstream)
+  and `g6.ns.divide_fraction_by_fraction` (116).
+
+#### Common-denominator fraction division  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 5–6 — a minority method, present in Investigations and
+  advocated in the reform literature. Give both fractions a common denominator, then
+  divide the numerators: 3/4 ÷ 2/4 = 3 ÷ 2.
+- **Used for:** dividing fractions.
+- **Role:** terminal in the programs that use it; more often a bridge to the reciprocal.
+- **Simple:** fails against the reciprocal method — it needs a common-denominator step
+  first, which the reciprocal method does not.
+- **Certain:** passes. Nothing is chosen.
+- **Generalizable:** passes arithmetically, and it makes the *meaning* of fraction
+  division visible in a way the reciprocal does not: it is transparently "how many of
+  these fit into that." But it does not extend to rational expressions as cleanly, where
+  the reciprocal is the operative move.
+- **Longitudinal:** a legitimate bridge to the reciprocal rather than a competitor to it —
+  it explains the answer the reciprocal computes.
+- **The tension:** it is the rare case where the more conceptually transparent method is
+  the less simple one, and where a method is worth teaching *because* it explains a
+  second method rather than because it is used. Whether that earns a place in a curriculum
+  that values simplicity is Doc's call; it is the same bridge-versus-terminal question as
+  `DECISIONS.md` #15, in an unusual form.
+- **Alternative:** multiplying by the reciprocal as the terminal method.
+- **Graph:** no node; the concept is `g6.ns.divide_fraction_by_fraction` (116 downstream).
 
 ### Decimals & percent (Grade 4–7)
 
-_(not yet surveyed)_
+*Chain: decimal notation as an extension of fraction notation (G4) → four operations with
+decimals (G5) → percent (G6–G7) → scientific notation (G8).*
+
+#### Decimal notation as extended place value  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 4 — the Linear Progression names it exactly this way,
+  *decimal notation as an extension of fraction notation*.
+- **Used for:** introducing decimals.
+- **Role:** terminal — it is the concept, not a procedure.
+- **Simple:** passes. The place-value table the student has had since Grade 2 continues
+  to the right.
+- **Certain:** passes.
+- **Generalizable:** passes. Every decimal operation then follows from place value rather
+  than from its own rule, and the same extension carries to scientific notation at
+  Grade 8 and to significant figures wherever they appear.
+- **Longitudinal:** the alternative — treating decimals as a new number type with their
+  own rules — forces a separate rule for each of the four operations, none of which
+  generalizes. Treating them as place value extended means the Grade 2 algorithms already
+  work, which is why `g5.dec.four_operations` sits at 9 direct uses without needing new
+  machinery.
+- **Graph:** `g4.dec.decimal_notation` → `g5.dec.four_operations` (9 / 166).
+
+#### "Move the decimal point"  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 5–8 — universal shorthand for multiplying and dividing by
+  powers of ten, and for converting between decimals and percents. Named in the
+  *Nix the Tricks* family of place-value tricks.
+- **Used for:** ×10, ÷10, ×100, decimal-to-percent conversion.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes, if the direction is remembered — and the direction is exactly what
+  students reverse, because the phrase gives no reason to anchor it to. "Move it left or
+  right?" is a question the method cannot answer from its own resources.
+- **Generalizable:** **fails.** The decimal point does not move; it marks the boundary
+  between whole and fractional place value and stays put while the *digits* shift. Taught
+  as a moving point, the student has a rule with no explanation, no way to recover the
+  direction, and nothing to bring to scientific notation at Grade 8 — where the whole
+  skill is tracking how many places the digits shifted and in which direction.
+- **Longitudinal:** the correct statement costs nothing extra at Grade 5 and pays at
+  Grade 8 and Grade 11. The incorrect one has to be quietly abandoned when a student asks
+  why, and it shares a root with "add a zero" — both describe the appearance of a
+  place-value shift rather than the shift itself.
+- **Alternative:** "each digit shifts one place per power of ten," from
+  `g2.pv.place_value_1000` (8 / 248), which the student already has and which carries
+  directly into `g8.exp.scientific_notation`.
+- **Graph:** no node; it competes with the reasoning in `g5.dec.four_operations`
+  (9 / 166).
+
+#### "Count the decimal places" for decimal multiplication  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 5 — universal. Multiply as whole numbers, then place the
+  point by totalling the decimal places in the factors.
+- **Used for:** multiplying decimals.
+- **Role:** terminal.
+- **Simple:** passes. One count, one placement.
+- **Certain:** passes.
+- **Generalizable:** passes as a procedure — it works on any two decimals — but it is a
+  rule the student cannot derive or check. It is correct precisely because it is fraction
+  multiplication in disguise: tenths times hundredths is thousandths, so three places.
+- **Longitudinal:** this is the whole question. Stated as a counting rule it is a dead
+  end that gives the student nothing when the result looks wrong. Stated as *tenths times
+  hundredths gives thousandths* it is `g4.dec.decimal_notation` doing exactly the work it
+  was introduced to do, and it self-checks against estimation.
+- **The tension:** unlike the butterfly or keep-change-flip, the procedure here is not
+  merely defensible but standard, and no one proposes replacing it. What is at stake is
+  whether a correct, certain, generalizable *procedure* still fails the filter when it is
+  routinely taught without its reason. That is a question about the filter's scope rather
+  than about this method, and it recurs — the quadratic formula and the exponent rules
+  raise it again. Flagged for Doc rather than answered.
+- **Alternative:** none as a procedure; the question is whether the derivation is required
+  alongside it.
+- **Graph:** no node; the concept is `g5.dec.four_operations` (9 / 166).
+
+#### "Of means multiply" for percent problems  ·  **FAILS — certain, generalizable (provisional)**
+
+- **Commonly taught:** Grade 6–7 — the percent branch of the key-word strategy;
+  ubiquitous in test prep.
+- **Used for:** translating percent problems into arithmetic.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** **fails.** It handles "what is 20% of 60" and breaks on "15 is what percent
+  of 60" and "20% of what is 12," which are the same relationship read from different
+  ends. Two of the three standard percent questions defeat it.
+- **Generalizable:** **fails.** It is word-matching, so it inherits the key-word
+  strategy's whole failure mode: it degrades exactly as problems get harder, and it
+  teaches scanning for words instead of reading for structure — the habit Grade 6
+  algebraic modelling has to undo.
+- **Longitudinal:** dead end. Percent is a ratio with a fixed denominator, and every
+  percent question is one proportion read from a different unknown. A student who sees
+  that has one method for all three question types and carries it into Grade 7
+  proportional reasoning intact.
+- **Alternative:** percent as a ratio out of 100, solved as a proportion — reusing
+  `g6.ratio.ratio_concept` (6 direct uses / 124 downstream) and
+  `g7.prop.solve_proportion` (10 / 48), both of which the student needs anyway.
+- **Graph:** no node; it competes with `g6.ratio.ratio_concept` (6 / 124).
 
 ### Ratio & proportion (Grade 6–7)
 
