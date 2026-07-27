@@ -464,6 +464,7 @@
 **Read and write sigma notation**  `g11.seq.sigma_notation`  · *Formal Operational*
 - *Requires:* Find the nth term of a sequence (Grade 11); Evaluate an algebraic expression (Grade 6)
 - *Used by:* nothing downstream in framework (terminal skill)
+- *Note:* CONVENTION with a Grade 11 onset - it has prerequisites of its own but no consumer edges, per the skills-become-conventions rule. Riemann sums (G12) express a definite integral as a sum conceptually but do not depend on sigma notation as a gate, per the output-form principle; the notation becomes a standing expectation for reading/writing sums from Grade 12 onward rather than a prerequisite
 
 #### Algebra II: Trigonometric Functions
 
@@ -1154,7 +1155,7 @@
 **Plot a point on the coordinate plane**  `g5.coord.plot_point`  · *Concrete Operational*
 - *Requires:* Locate a fraction on a number line (Grade 3); Use positional language: up/down, in/out, over/under (Pre-K)
 - *Used by:* Plot a point given (r, theta) (Grade 12); Graph exponential growth and decay including the asymptote (Grade 11); Sketch a polynomial graph from zeros and end behavior (Grade 11); Place an angle in standard position (Grade 11); Apply the distance formula (Grade 10); Apply the midpoint formula (Grade 10); Identify domain and range from a graph (Grade 9); Graph a line from slope-intercept form (Grade 9); Graph a parabola from standard or vertex form (Grade 9); Perform and describe a dilation and its scale factor (Grade 8); Perform and describe rigid motions: translation, reflection, rotation (Grade 8); Graph a linear function (Grade 8); Compute slope from two points (Grade 8); Work with negative numbers and integers (Grade 6)
-- *Note:* HIGH-TRAFFIC NODE. Two number lines crossed, read with positional language. The Pre-K edge is the honest one: over-and-up is what an ordered pair means
+- *Note:* HIGH-TRAFFIC NODE. Two number lines crossed, read with positional language. The Pre-K edge is the honest one: over-and-up is what an ordered pair means. TEACHING METHOD (evaluated under math-curriculum.md 's Method Selection: Longitudinal Alignment): two number lines crossed at an origin, located by reusing Pre-K positional language ('over and up') rather than introducing new vocabulary - a direct concrete-to-abstract call-back, not a new invention at G5. Called back and re-expressed at each consumer: located points become inputs to new operations (G6 negative numbers/quadrants, G8 slope, G10 distance/midpoint, G8 transformations/dilation), rule-generated points located the same way (G9 lines/parabolas, G11 exponentials/polynomials), and at G12 the structure itself generalizes - origin plus reference direction locates a point - reused as the frame for polar coordinates (r, theta) via G11 standard position as the explicit bridge. Passes simple/certain/generalizable at every stage; the G12 case generalizes the underlying structure rather than the literal procedure, which is a valid call-back, not a contradiction
 
 #### Fractions
 
@@ -1258,7 +1259,7 @@
 **Understand division as the inverse of multiplication**  `g3.mult.division_as_inverse`  · *Concrete Operational*
 - *Requires:* Recall multiplication facts (Grade 3); Represent multiplication with arrays (Grade 2)
 - *Used by:* Find an antiderivative (Grade 12); Convert between exponential and logarithmic form (Grade 11); Solve for an angle using an inverse trig function (Grade 10); Apply the quotient of powers rule (Grade 9); Apply integer exponent rules (Grade 8); Evaluate the square root of a perfect square (Grade 8); Solve a one-step equation (Grade 6); Write an algebraic expression (Grade 6); Divide a fraction by a fraction (Grade 6); Compute and interpret a unit rate (Grade 6); Compute and interpret the mean (average) as a measure of center (Grade 6); Divide fractions by whole numbers and whole numbers by fractions (Grade 5); Understand a fraction as part of a whole (Grade 3); Use the multiplication-division relationship (fact families) (Grade 3)
-- *Note:* HIGHEST-TRAFFIC NODE IN THE GRAPH. The inverse-operation root: square roots, logarithms, antiderivatives and inverse trig functions all resolve here
+- *Note:* HIGHEST-TRAFFIC NODE IN THE GRAPH. The inverse-operation root: square roots, logarithms, antiderivatives and inverse trig functions all resolve here. TEACHING METHOD (evaluated under math-curriculum.md 's Method Selection: Longitudinal Alignment): arrays / fact families / missing-factor model (e.g. 3x4=12, so 12/4=3) - a concrete instance of 'an operation and its inverse undo each other', not a disconnected trick, so it needs no unlearning later. Called back and re-expressed at each consumer as cognition matures: symbolic undo (G6 one-step equations, unit rate, fraction division), undo applied to a new operation (G8 square roots, integer exponents; G9 quotient of powers), undo generalized to functions (G10 inverse trig; G11 logs), undo generalized to operators (G12 antiderivatives). Passes simple/certain/generalizable at every stage in the chain
 
 **Use the multiplication-division relationship (fact families)**  `g3.mult.mult_div_relationship`  · *Concrete Operational*
 - *Requires:* Understand division as the inverse of multiplication (Grade 3); Recall multiplication facts (Grade 3)
@@ -15094,7 +15095,7 @@
 *Either genuinely terminal, or a signal the skill is orphaned and worth questioning on necessity grounds — which is the framework's stated goal of stripping out the non-essential.*
 
 - **Grade 12:** Verify a trigonometric identity; Apply half-angle and power-reducing identities; Define inverse trig functions with restricted domains; Solve a trig equation over all real numbers (general solution); Model periodic phenomena with a sinusoid; Convert between polar and rectangular coordinates; Graph a polar equation; Write the equation of a parabola from focus and directrix; Write the equation of an ellipse or hyperbola from foci and vertices; Identify a conic from general form and convert to standard form; Evaluate a limit by direct substitution; Apply the product and quotient rules; Differentiate trig, exponential, and logarithmic functions; Solve a related-rates problem; Solve an optimization problem; Sketch a curve using first and second derivatives; Compute area between two curves; Construct and interpret a confidence interval; Carry out a t-test for a mean; Interpret r and r-squared; Construct and read a residual plot; Recognize the limits of extrapolation
-- **Grade 11:** Apply the remainder and factor theorems; Count roots using the Fundamental Theorem of Algebra; Solve a rational equation and check for extraneous solutions; Convert between radical and rational-exponent form; Solve a radical equation and check for extraneous solutions; Identify growth versus decay from the base; Solve a logarithmic equation and check the domain; Model compound interest and half-life; Write a recursive formula; Evaluate an infinite geometric series when the ratio is less than one; Read and write sigma notation; Graph the tangent function; Apply the Law of Cosines
+- **Grade 11:** Apply the remainder and factor theorems; Count roots using the Fundamental Theorem of Algebra; Solve a rational equation and check for extraneous solutions; Convert between radical and rational-exponent form; Solve a radical equation and check for extraneous solutions; Identify growth versus decay from the base; Solve a logarithmic equation and check the domain; Model compound interest and half-life; Write a recursive formula; Evaluate an infinite geometric series when the ratio is less than one; Graph the tangent function; Apply the Law of Cosines
 - **Grade 10:** Distinguish inductive from deductive reasoning; Write a paragraph or flow proof; Apply CPCTC; Apply scale factor to length, area, and volume ratios; Apply the exterior angle theorem; Apply the triangle inequality; Identify centroid, incenter, circumcenter, and orthocenter; Apply properties of parallelograms, rectangles, rhombi, and trapezoids; Apply chord, tangent, and secant relationships; Compute arc length and sector area; Apply the converse of the Pythagorean theorem; Solve applied angle-of-elevation and depression problems; Write the equation of a circle from center and radius; Prove properties of figures using coordinates; Partition a segment in a given ratio; Compute surface area and volume of composite solids; Identify cross sections of solids
 - **Grade 9:** Find x- and y-intercepts algebraically; Solve a two-variable system by elimination; Classify a system as having one, none, or infinitely many solutions; Graph a system of linear inequalities; Apply zero and negative exponent rules; Factor a difference of squares; Compute and interpret the discriminant; Convert standard form to vertex form
 - **Grade 8:** Express and operate on numbers in scientific notation
@@ -15152,6 +15153,15 @@
 - **In force for:** 44 authored skills in later grades
 - **Audit:** clean — nothing depends on it in either phase
 - *Note:* REPRESENTATION REFINEMENT, not an answer gate. Converts sqrt(50) to 5*sqrt(2) - a simplified but still exact form. Nothing that merely produces a radical output depends on this
+
+### Read and write sigma notation
+
+- **Content at:** Grade 11 — taught here as a skill in its own right, resting on 2 prerequisite(s)
+- **Convention from:** Grade 12 onward
+- **Not expected of:** 184 authored skills in earlier grades
+- **In force for:** 44 authored skills in later grades
+- **Audit:** clean — nothing depends on it in either phase
+- *Note:* CONVENTION with a Grade 11 onset - it has prerequisites of its own but no consumer edges, per the skills-become-conventions rule. Riemann sums (G12) express a definite integral as a sum conceptually but do not depend on sigma notation as a gate, per the output-form principle; the notation becomes a standing expectation for reading/writing sums from Grade 12 onward rather than a prerequisite
 
 
 ### Ambiguous: convention or content?
