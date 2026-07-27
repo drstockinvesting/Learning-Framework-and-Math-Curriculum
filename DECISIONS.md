@@ -279,11 +279,11 @@ Only the third tier tells you about the individual in front of you; the first tw
 
 ---
 
-### 15. Does the filter apply to concrete bridges the same way it applies to terminal algorithms? (Grades 3–11)
+### 15. Does the filter apply to concrete bridges the same way it applies to terminal algorithms? (Grades 3–11)  ·  **DECIDED**
 
 **Question:** When a method is taught as a temporary concrete representation — used to establish *why* something works, then set down — rather than as the procedure the student will compute with from then on, is it evaluated against all three criteria equally, or primarily against generalizability and Longitudinal Alignment?
 
-**Why it matters:** This gates roughly a dozen entries in `teaching-methods.md` and cannot be settled silently by Claude, because it is doctrine rather than a single method call. The class includes arrays for multiplication, number lines for integer arithmetic, fraction bars, base-ten blocks for regrouping, algebra tiles for factoring, bar models, and the drawn unit circle — every one of them a genuine concrete instance of the general structure, and every one of them a poor thing to compute with forever. Until it is ruled, all of them are marked AMBIGUOUS with the tension stated, which is safe but leaves the catalog less decisive than it could be.
+**Why it matters:** This gates roughly a dozen entries in `teaching-methods.md` and cannot be settled silently by Claude, because it is doctrine rather than a single method call. The class includes arrays for multiplication, number lines for integer arithmetic, fraction bars, base-ten blocks for regrouping, algebra tiles for factoring, bar models, and the drawn unit circle — every one of them a genuine concrete instance of the general structure, and every one of them a poor thing to compute with forever. Until it is ruled, all of them are marked AMBIGUOUS with the tension stated, which is safe but leaves the catalog less decisive than it could be. *[Corrected 2026-07-27, after the survey completed: the completed survey marked six entries AMBIGUOUS on this question, not a dozen. Most of the bridges listed in this paragraph — arrays, number lines, fraction bars, base-ten blocks, algebra tiles, bar models, the drawn unit circle — surveyed as PASSES without hitting the tension, because their concrete form and their abstract form are the same structure rather than two competing procedures. The ruling below still reaches them, by requiring the hand-off to be named.]*
 
 **Context:** The box/area model is the sharp case, and it is sharp because the two readings give *opposite* verdicts. Doc's stated position is that box-method multiplication breaks simplicity — and as a terminal algorithm it plainly does: a 3-digit by 2-digit product means drawing and tracking six cells before any adding starts, and the moving parts grow as the *product* of the digit counts rather than their sum. But the box is the distributive property drawn as a rectangle partition, and `framework.md` § Design Philosophy *adopts* the distributive property as the generalizable root that replaces FOIL. The curriculum is already built on the same structure elsewhere: `g3.area.area_as_multiplication` (6 direct uses / 128 downstream) is authored as the Grade 3 concrete anchor, and volume-as-multiplication at Grade 5 is noted in `skills.csv` as "the same move again." Rejecting the area model wholesale would reject a bridge the graph already rests on. Meanwhile `framework.md`'s concrete-to-abstract pipeline *requires* concrete bridges, and Longitudinal Alignment's first constraint requires the first method taught to be developmentally reachable — which at Grade 3 usually means concrete, and concrete usually means more moving parts, not fewer.
 
@@ -294,5 +294,49 @@ Only the third tier tells you about the individual in front of you; the first tw
 - **Do not distinguish; a method taught is a method taught** — strictest reading, and defensible on the grounds that students do not reliably set a bridge down when the teacher intends them to. The area model taught in Grade 4 often *is* what the student still uses in Grade 7. If a bridge in practice becomes a terminal algorithm, evaluating it as one is the honest call.
 - **Distinguish, but require an explicit hand-off** — a bridge is evaluated leniently on simplicity *only if* the catalog names the grade at which it hands off and the terminal method it hands off to. An unnamed hand-off means it is being taught as a terminal algorithm, whatever the intent, and it gets evaluated as one.
 
-**Decision:** _(pending)_
-**Date:** _(pending)_
+**Decision:** **Distinguish, but require an explicit hand-off** — the fourth option.
+
+A method taught as a concrete bridge is assessed on generalizability and Longitudinal
+Alignment, and leniently on simplicity — **but only if its entry names the grade at which
+it hands off and the terminal method it hands off to.** An unnamed hand-off means the
+method is functioning as a terminal algorithm whatever the intent, and it is assessed as
+one.
+
+**Doc's reasoning, in his words:** the box method "is more developmentally appropriate and
+builds a sense for place value in multiplication and higher rates of accuracy among
+students, but it is not a terminal method. There is a transition to the standard algorithm
+(long multiplication) that is to be phased in before or during early middle school." He
+extended the same argument to partial quotients division.
+
+This reconciles the two positions that looked opposed in the Context above. Box breaks
+simplicity *as a terminal algorithm* — that reading stands. Box is developmentally right
+*as a bridge* — that reading also stands. The `Role` field was the missing distinction,
+and the hand-off requirement is what stops "it's just a bridge" from becoming the excuse
+the second option risked. The catalog's own evidence pointed here before the ruling did:
+two-column proof was surveyed twice, passing as a bridge and failing as a terminal form,
+and the only difference between the two entries is whether the hand-off happens.
+
+**Hand-off grades are set to the CCSS grades**, which is what "before or during early
+middle school" means concretely and is externally grounded rather than invented:
+5.NBT.B.5 requires fluency with the standard multiplication algorithm by end of Grade 5;
+6.NS.B.2 requires the standard division algorithm by end of Grade 6. Per `framework.md`
+§ Derived Principles, a named grade is a general expectation and readiness remains a
+property of the individual established by assessment — the entries name a target, not a
+mandate.
+
+**One place this ruling was not applied:** lattice multiplication. Doc's message grouped
+"box or lattice" together, but the argument he cites is that the method *builds a sense
+for place value*, and lattice does the opposite — its diagonals encode place value
+positionally, so the student reads off a correct answer without handling tens and hundreds
+as quantities. It has no structure to hand off and no polynomial analogue, where box has
+both. Lattice therefore stays FAILS. Flagged here rather than applied silently; if Doc
+wants lattice treated as a bridge too, this is the line to overturn.
+
+**Scope:** governs six AMBIGUOUS entries in `teaching-methods.md` (ten frames and
+rekenreks, partial sums, box/area model, partial products, two-color counters, solving a
+system by graphing), and on review also reclassifies partial quotients and repeated
+subtraction from FAILS, and adds the explicit hand-off to the two-column proof bridge
+entry. The remaining seven AMBIGUOUS entries are a different question — rule versus
+reason — and stay open.
+
+**Date:** 2026-07-27
