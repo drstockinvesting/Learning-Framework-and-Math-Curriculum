@@ -205,9 +205,95 @@ so "geometry" at the proof level is not actually separable from the algebra spin
 
 ---
 
+## Track 3: Trigonometry → Precalculus → Calculus
+
+*Curated 2026-07-27. Like Geometry, this track has two roots rather than one — right
+triangle trig ratios (Track 2's endpoint, `g10.trig.define_ratios`) and functions
+(Track 1's endpoint, `g9.fn.evaluate_function`) — which converge at the unit circle and
+at limits, respectively. Calculus itself then has its own two-root structure inside it:
+derivatives and integrals are built independently and converge a second time at the
+Fundamental Theorem of Calculus.*
+
+**Trigonometry (Grade 11)** — extends right-triangle trig to all angles
+- Convert between degrees and radians (20 downstream) → place an angle in standard
+  position (19, 3 direct uses) → define the trig functions on the unit circle (15, 4
+  direct uses)
+- The unit circle definition is the hinge: it requires `define_ratios` and the
+  Pythagorean theorem from Track 2 *and* standard position built on the coordinate plane
+  from Track 1 — everything from here treats trig as functions of a real number, not
+  just triangle-side ratios.
+- Evaluate special angles → use quadrant signs and reference angles → graph sine and
+  cosine (4 direct uses) — graphing is itself a call-back to Grade 8 transformations and
+  dilation (amplitude/period/phase shift *are* a vertical/horizontal stretch and shift,
+  not new concepts).
+- Pythagorean identities → sum/difference identities → double-angle identities. A
+  weak grip on the unit circle definition makes every identity here a memorized list
+  instead of a derived consequence — the single biggest place trig becomes "plug and
+  pray" if rushed.
+
+**Exponential & Logarithmic functions (Grade 11)** — the function-based generalization of exponents
+- Evaluate an exponential function (16 downstream, 3 direct uses) → convert between
+  exponential and logarithmic form (8 downstream, 3 direct uses) → evaluate a logarithm
+  → apply log properties → solve exponential/logarithmic equations
+- `convert_exp_log_form` is the actual "undo an operation" pattern from Track 1's
+  division-as-inverse spine, applied to exponentiation — logs are not a separate topic,
+  they're that same idea generalized one more time (see `ROADMAP.md` 2026-07-27 and
+  `skills.csv`'s note on this exact node).
+
+**Polynomial & rational functions (Grade 11)** — direct prerequisites of Limits
+- Classify by degree and leading coefficient → determine end behavior (23 downstream, 4
+  direct uses) → sketch a polynomial graph from zeros
+- Simplify a rational expression by factoring (25 downstream, 5 direct uses) → identify
+  domain restrictions (10) and asymptotes/holes (8)
+- These four skills — end behavior, simplify-by-factoring, domain restrictions,
+  asymptotes/holes — are named directly as prerequisites of Limits below. A student who
+  reaches Grade 12 without them doesn't struggle with calculus, they cannot start it.
+
+**Sequences & Series (Grade 11)** — feeds Riemann sums
+- Identify a sequence as arithmetic or geometric → explicit formulas → nth term → sum a
+  finite series → sigma notation
+- Lower-traffic than the rest of this track individually, but `sum_finite_arithmetic` is
+  a named prerequisite of Riemann sums (Grade 12) — the concrete "sum of many small
+  pieces" idea that a definite integral formalizes.
+
+**Limits (Grade 12 Precalculus)** — the actual gateway into Calculus
+- Estimate from a table/graph → evaluate by direct substitution → evaluate by factoring
+  and simplifying (12 downstream) → one-sided limits → limits at infinity → continuity →
+  distinguish average from instantaneous rate of change (13 downstream) → state the
+  limit definition of the derivative (11 downstream)
+- This entire chain rests on the Grade 11 polynomial/rational skills above, *plus* a
+  direct call-back to Grade 8's slope and rate-of-change (average rate of change over an
+  interval, shrunk to an instant, is literally slope generalized — not a new concept).
+  `derivative_definition` is the single node every one of Calculus's 20 downstream
+  skills passes through — there is no path into differentiation or integration that
+  skips it.
+
+**Derivatives (Grade 12 Calculus)**
+- Compute from the limit definition → apply the power rule (9 downstream, 5 direct
+  uses) → product/quotient rules → chain rule (2 direct uses) → differentiate
+  transcendental functions
+- Interpret a derivative as a rate in context → related rates, optimization, curve
+  sketching
+- The power rule is where calculus stops being "take this limit by hand" and becomes a
+  usable tool — every other differentiation rule and every application (related rates,
+  optimization, curve sketching) is downstream of it.
+
+**Integrals (Grade 12 Calculus)** — its own two-root convergence
+- Find an antiderivative (built on the power rule *and* a direct call-back to
+  division-as-inverse from Track 1 — antidifferentiation is "undo" applied to
+  derivatives, per the note already on that node)
+- Express a definite integral as a limit of Riemann sums (built on limits at infinity
+  *and* finite arithmetic series *and* Grade 3 area-as-multiplication — a sum of
+  rectangle areas, shrunk)
+- Apply the Fundamental Theorem of Calculus — the moment these two independently built
+  ideas (undoing a derivative, and summing infinitely many slices) are proven to be the
+  same operation. If either root is weak, FTC is memorized as a rule rather than
+  understood as the convergence it actually is.
+
+---
+
 ## Not yet curated
 
-- **Track 3: Trigonometry → Precalculus → Calculus.** Flagged as next.
 - **Track 4: Statistics & Probability**, if it warrants a separate spine — not yet
   discussed with Doc.
 
@@ -218,3 +304,7 @@ so "geometry" at the proof level is not actually separable from the algebra spin
 - **2026-07-27** — Created. Track 1 (Arithmetic → Algebra) and Track 2 (Geometry)
   curated from `skills.csv` traffic data, per Doc's request to identify skills where
   weak mastery causes structural, compounding damage rather than an isolated gap.
+- **2026-07-27** — Added Track 3 (Trigonometry → Precalculus → Calculus). Two-root
+  structure like Geometry: right-triangle trig ratios and functions converge at the
+  unit circle and at Limits, respectively; Calculus itself has a second convergence
+  inside it, derivatives and integrals meeting at the Fundamental Theorem of Calculus.
