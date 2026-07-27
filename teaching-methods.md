@@ -820,23 +820,571 @@ decimals (G5) → percent (G6–G7) → scientific notation (G8).*
 
 ### Ratio & proportion (Grade 6–7)
 
-_(not yet surveyed)_
+*Chain: ratio as multiplicative comparison (G6) → unit rate (G6) → constant of
+proportionality (G7) → solve a proportion (G7) → slope (G8) → similar figures (G10) →
+trigonometric ratios (G10).*
+
+#### Ratio tables and scaling to a unit rate  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 6–7 — standard in Eureka, Illustrative Mathematics, and the
+  Common Core *Progressions*, which treat the ratio table as the primary representation.
+- **Used for:** finding equivalent ratios and solving proportion problems.
+- **Simple:** passes. Multiply or divide both quantities by the same factor.
+- **Certain:** passes.
+- **Generalizable:** passes. It is `g4.frac.equivalent_fractions` applied to a pair of
+  quantities — the same "multiply by a form of 1" move, one grade later, on a new object.
+  Scaling to a unit rate then gives the constant of proportionality directly, which is
+  the slope of the corresponding line at Grade 8.
+- **Role:** both.
+- **Longitudinal:** the constant of proportionality, unit rate, and slope are the same
+  number under three names, and a student who reaches them by scaling sees that. The
+  method carries into similar figures at Grade 10 and into trigonometric ratios, which
+  are constants of proportionality for a given angle.
+- **Graph:** `g6.ratio.ratio_concept` (6 direct uses / 124 downstream) →
+  `g6.ratio.unit_rate` → `g7.prop.constant_of_proportionality` (6 / 117).
+
+#### Cross-multiplication for solving proportions  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 6–8 — near-universal, often as "cross multiply and divide."
+  Named separately from the fraction-comparison version in *Nix the Tricks*.
+- **Used for:** solving a/b = c/d for an unknown.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes mechanically.
+- **Generalizable:** **fails.** It is a single-purpose rule for a single equation shape.
+  It does not extend to a/b = c/d + e, it obscures that the actual operation is
+  multiplying both sides by both denominators — which *is* general — and it arrives just
+  as the student is learning that equations are solved by doing the same thing to both
+  sides, teaching a competing move at exactly the wrong moment.
+- **Longitudinal:** fails retroactively. Grade 9 rational equations and Grade 11 rational
+  expressions both need "multiply both sides by the denominators"; neither needs a cross.
+  The student who has the cross has to learn the general move anyway and has spent two
+  years building a habit that competes with it.
+- **Alternative:** multiply both sides by the denominators, from
+  `g7.eq.multi_step_equations` — the same balance reasoning used everywhere else, and
+  the move that actually generalizes. Scaling by a unit rate handles most Grade 6–7
+  proportion problems without any equation at all.
+- **Graph:** no node; it competes with `g7.prop.solve_proportion` (10 direct uses /
+  48 downstream).
+
+#### Tape diagrams / bar models  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 3–7 — Singapore in origin; adopted by Eureka and
+  Illustrative Mathematics, and the standard representation in the *Progressions*.
+- **Used for:** representing part-whole and multiplicative comparison relationships,
+  especially in word problems.
+- **Role:** bridge.
+- **Simple:** passes. Rectangles proportional to quantities; nothing to memorize.
+- **Certain:** passes — it is a representation, not a procedure, so there is nothing to
+  execute incorrectly.
+- **Generalizable:** passes. The same diagram serves addition and subtraction at Grade 3,
+  fractions at Grade 5, ratios at Grade 6, and the setup of a linear equation at Grade 7,
+  where the bar becomes the expression.
+- **Longitudinal:** this is the structural alternative to key-word matching, and it is
+  what makes the transition to algebraic modelling continuous rather than abrupt: the
+  student who has drawn the relationship can write it symbolically, because the diagram
+  already *is* the relationship.
+- **Graph:** no node; it serves `g6.expr.write_expression` (8 / 189) and
+  `g6.ratio.ratio_concept` (6 / 124).
 
 ### Negative numbers & the number system (Grade 6–7)
 
-_(not yet surveyed)_
+*Chain: negative numbers on the number line (G6) → operations with rational numbers
+including negatives (G7) → every algebraic manipulation thereafter.*
+
+#### The number line extended left  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 6 — universal.
+- **Used for:** introducing negative numbers and ordering them.
+- **Role:** both.
+- **Simple:** passes. The line the student has had since Grade 1 continues past zero.
+- **Certain:** passes.
+- **Generalizable:** passes. Ordering, absolute value as distance from zero, addition as
+  movement, and subtraction as difference all read directly off the line, and the same
+  line becomes an axis at Grade 5–6 and the real number line at Grade 8.
+- **Longitudinal:** this is why the fraction number line at Grade 3 mattered. A student
+  who already located fractions on a line extends it left with no re-conception; a
+  student who only ever saw fractions as parts of a pie has nothing to extend.
+- **Graph:** `g6.ns.negative_numbers` (10 direct uses / 155 downstream).
+
+#### Subtraction as adding the opposite  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 6–7 — standard, though frequently displaced by the mnemonic
+  below.
+- **Used for:** subtracting signed numbers.
+- **Role:** terminal.
+- **Simple:** passes. One restatement, then addition.
+- **Certain:** passes. No case split at all — which is the point, since the mnemonics
+  exist to manage case splits this method dissolves.
+- **Generalizable:** passes. It collapses subtraction into addition permanently, which is
+  what makes combining like terms, polynomial subtraction, and vector subtraction the
+  same operation as addition rather than a second one to learn.
+- **Longitudinal:** called back constantly and never modified. Grade 9 polynomial
+  subtraction is this rule applied term by term; Grade 12 antiderivatives rely on the
+  same additive-inverse structure.
+- **Graph:** `g7.rat.operations_with_negatives`.
+
+#### Keep-Change-Change / Same-Change-Change  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 6–7 — near-universal mnemonic for signed subtraction; named
+  in *Nix the Tricks*.
+- **Used for:** rewriting a − b as a + (−b).
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes mechanically, but it is one of a family of nearly identical rhymes
+  the student meets in the same two-year window — keep-change-flip for fraction division,
+  keep-change-change for integer subtraction — governing unrelated operations. The
+  collision is the practical failure mode, and it is predictable.
+- **Generalizable:** **fails.** The operation it names is correct and fully general; the
+  mnemonic carries none of the reason, so it cannot be recovered when misremembered and
+  transfers to nothing. It is the same diagnosis as keep-change-flip: right destination,
+  route with no map.
+- **Longitudinal:** what the rhyme encodes — that subtracting is adding the opposite — is
+  a permanent structural fact. Taught as the fact, it needs no mnemonic. Taught as a
+  mnemonic, the fact is never available.
+- **Alternative:** subtraction as adding the opposite, stated as such.
+- **Graph:** no node; it competes with `g7.rat.operations_with_negatives`.
+
+#### "Two negatives make a positive"  ·  **FAILS — certain (provisional)**
+
+- **Commonly taught:** Grade 6–7 — folk rule, universal, and stated without qualification
+  far more often than with one.
+- **Used for:** intended for multiplication and division of signed numbers.
+- **Role:** terminal.
+- **Simple:** passes — which is why it survives despite being false as stated.
+- **Certain:** **fails.** It is true for multiplication and division and false for
+  addition: −3 + −5 is −8, not 8. Students apply it to addition constantly, and it is the
+  rule that makes them do so, because as stated it names no operation. A method that
+  produces confident wrong answers on a neighbouring operation fails certainty in the
+  most damaging way available.
+- **Generalizable:** fails with it. Even restricted to multiplication it is a memorized
+  sign rule with no reason attached, so it gives the student nothing when they meet
+  (−x)(−y) symbolically at Grade 9.
+- **Longitudinal:** dead end, and an actively harmful one — it is unlearned rather than
+  extended, and the unlearning happens through wrong answers.
+- **Alternative:** state the operation. For multiplication, that a negative factor
+  reverses direction on the number line, so two reversals restore it — visible on
+  `g6.ns.negative_numbers` and consistent with multiplication as repeated addition. For
+  addition, adding the opposite, which needs no sign rule at all.
+- **Graph:** no node; it competes with `g7.rat.operations_with_negatives`.
+
+#### Two-color counters and zero pairs  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 6–7 — standard manipulative in Eureka and most reform
+  programs. Red and yellow chips; a red and a yellow cancel to zero.
+- **Used for:** introducing signed addition and subtraction concretely.
+- **Role:** bridge.
+- **Simple:** fails as a terminal method — building and cancelling piles does not scale
+  past small numbers and cannot represent non-integers at all.
+- **Certain:** passes.
+- **Generalizable:** passes as a concept. The zero pair *is* the additive inverse, which
+  is a permanent structural fact and exactly what "adding the opposite" formalizes.
+- **Longitudinal:** the counters are set down but the additive inverse is not — it
+  reappears as the reason equations can be solved by adding to both sides, and again in
+  every later system with an identity and inverses.
+- **The tension:** same as ten frames and the box model. Assessed as a bridge it is
+  clean; assessed on all three criteria the simplicity failure is real. Governed by
+  `DECISIONS.md` #15.
+- **Alternative:** adding the opposite as the terminal method; the counters' standing as
+  a bridge pending #15.
+- **Graph:** no node; it serves `g6.ns.negative_numbers` (10 / 155).
 
 ### Expressions, equations & functions (Grade 6–9)
 
-_(not yet surveyed)_
+*Chain: write an expression (G6) → one-step equations (G6) → multi-step (G7) →
+inequalities (G7) → variable on both sides (G9) → literal equations (G9) → function
+concept (G8) → function notation (G9) → every later solving task.*
+
+#### Doing the same thing to both sides  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 6–9 — universal in principle; frequently displaced in
+  practice by the shortcut below.
+- **Used for:** solving any equation.
+- **Role:** terminal.
+- **Simple:** passes. One operation, applied twice.
+- **Certain:** passes. No case split, no choice that affects correctness.
+- **Generalizable:** passes as widely as anything in the curriculum. It is the same move
+  on a one-step equation at Grade 6, a rational equation at Grade 11, a trigonometric
+  equation at Grade 11, and a differential equation past Grade 12. It is also what makes
+  extraneous solutions legible at Grade 11 — the student can see which step was not
+  reversible.
+- **Longitudinal:** rooted in division as the inverse of multiplication
+  (`g3.mult.division_as_inverse`, 14 direct uses), which is where the student first meets
+  "undo an operation." Solving is that idea applied to both sides at once, so Grade 6 is
+  a re-expression of Grade 3, not a new topic.
+- **Graph:** `g6.eq.one_step_equation` → `g7.eq.multi_step_equations` →
+  `g9.lin.solve_both_sides`.
+
+#### "Move it to the other side and change the sign"  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 7–9 — pervasive as classroom shorthand, rarely as program
+  doctrine.
+- **Used for:** isolating a variable.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes for additive terms and **fails** the moment the student generalizes
+  it, as they invariably do, to multiplicative ones — "move the 3 over and make it −3"
+  applied to 3x = 12. The rule gives no way to tell which case is which, because it never
+  named an operation.
+- **Generalizable:** **fails.** Terms do not move and signs do not spontaneously change;
+  the same quantity is being subtracted from both sides, and the appearance of movement
+  is the residue. Taught as movement, the student has nothing when the equation is
+  `2/(x+1) = 5`, and nothing to say about why squaring both sides can introduce a
+  solution but subtracting cannot.
+- **Longitudinal:** fails retroactively. Grade 11 extraneous solutions require knowing
+  *what operation was performed on both sides*; a student whose model is that terms
+  migrate cannot answer that question, and this is the specific place the shortcut's bill
+  comes due.
+- **Alternative:** do the same thing to both sides, stated as such. Identical keystrokes,
+  and it survives to Grade 12.
+- **Graph:** no node; it competes with `g7.eq.multi_step_equations` and
+  `g9.lin.solve_both_sides`.
+
+#### "Cancel"  ·  **FAILS — certain (provisional)**
+
+- **Commonly taught:** Grade 6–12 — the single most overloaded word in school
+  mathematics. Used for additive inverses, multiplicative inverses, and crossing out
+  matching symbols in a fraction.
+- **Used for:** anything that makes symbols disappear.
+- **Role:** terminal.
+- **Simple:** passes, catastrophically — one word covers operations that are not the same.
+- **Certain:** **fails.** "Cancel" licenses crossing the x's in (x + 3)/x, which is
+  false, by exactly the same verbal rule that licenses it in 3x/x, which is true. The
+  student cannot distinguish them because the word does not.
+- **Generalizable:** fails. It names no operation, so nothing can be derived from it and
+  no error can be caught by it. It is the reason simplifying rational expressions at
+  Grade 11 is a reliable failure point.
+- **Longitudinal:** a dead end that actively degrades. Its damage grows with the
+  complexity of the expressions it is applied to, which is the opposite of what a method
+  should do.
+- **Alternative:** name the operation — "adds to zero" or "divides to one." Both are
+  precise, both are already available from `g3.mult.division_as_inverse`, and the
+  distinction between them is exactly what prevents the (x + 3)/x error.
+- **Graph:** no node; it competes with `g11.rat.simplify_by_factoring`.
+
+#### PEMDAS as an ordered list  ·  **FAILS — certain (provisional)**
+
+- **Commonly taught:** Grade 5–9 — universal in the US as PEMDAS or "Please Excuse My
+  Dear Aunt Sally"; BIDMAS and BODMAS elsewhere. Named in *Nix the Tricks*.
+- **Used for:** order of operations.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** **fails as a list of six.** Multiplication and division share a level and
+  are performed left to right, as do addition and subtraction. Read as an ordered list —
+  which is how the acronym reads and how students use it — it gets 8 ÷ 2 × 4 wrong, and
+  the national variants disagree with each other about whether division or multiplication
+  comes "first," which is itself the evidence that neither does.
+- **Generalizable:** fails as stated. The actual structure is a hierarchy of three levels
+  reflecting how the operations were built — multiplication is repeated addition, so it
+  binds tighter; exponentiation is repeated multiplication, so it binds tighter still.
+  That reason generalizes to why exponent towers evaluate top-down and why function
+  composition binds as it does. Six letters in a row generalize to nothing.
+- **Longitudinal:** the repo already treats order of operations as a *convention* with a
+  Grade 5 onset rather than as content (`skills.csv` `onset=5`,
+  `prerequisite-map.md` §4b). That framing makes the failure sharper, not softer: a
+  convention taught with a false mnemonic is a convention the student cannot apply
+  correctly.
+- **Alternative:** the three-level hierarchy — grouping, then exponents, then
+  multiplication/division left to right, then addition/subtraction left to right — taught
+  as a consequence of how the operations are built on each other, which is
+  `g2.mult.repeated_addition` (8 / 242) doing work five grades later.
+- **Graph:** `g5.ooo.order_of_operations` (convention, Grade 5 onset).
+
+#### The function machine  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 6–9 — near-universal as the introduction to functions; input
+  goes in, output comes out, one output per input.
+- **Used for:** introducing the function concept.
+- **Role:** bridge.
+- **Simple:** passes. One box, one rule.
+- **Certain:** passes.
+- **Generalizable:** passes. The machine is the definition — a rule assigning exactly one
+  output to each input — so nothing about it is discarded when the formal definition
+  arrives at Grade 8. It also makes composition and inversion natural: machines in series,
+  and the machine run backwards.
+- **Longitudinal:** the "run it backwards" reading is the direct ancestor of inverse
+  functions at Grade 10–11, which is `g3.mult.division_as_inverse` generalized to
+  functions. The metaphor is set down, the structure is not.
+- **Graph:** `g8.fn.function_concept` → `g9.fn.evaluate_function` (6 / 37).
 
 ### Exponents, radicals & logarithms (Grade 8–11)
 
-_(not yet surveyed)_
+*Chain: perfect square roots (G8) → integer exponent rules (G8) → zero and negative
+exponents (G9) → rational exponents (G11) → radicals (G11) → logarithms as inverses
+(G11).*
+
+#### Exponent rules derived from expanded form  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 8–9 — the derivation is standard in better programs; the
+  memorized list below is more common in practice.
+- **Used for:** product, quotient, and power rules.
+- **Simple:** passes. Write out the factors, count them.
+- **Certain:** passes.
+- **Generalizable:** passes. Counting factors gives every rule at once rather than three
+  to memorize, and it makes the zero and negative cases *consequences* rather than new
+  facts: x³/x³ is 1 and also x⁰, so x⁰ is 1; x²/x³ leaves one factor in the denominator,
+  so x⁻¹ is 1/x. It extends to rational exponents at Grade 11 by the same argument.
+- **Longitudinal:** the derivation is what makes Grade 11 rational exponents and Grade 11
+  logarithm properties recognizable rather than novel — the log properties are the
+  exponent rules restated, and a student who derived one can derive the other.
+- **Graph:** `g8.exp.integer_exponent_rules` (6 direct uses / 87 downstream) →
+  `g9.exp.zero_negative_exponents` → `g11.rad.rational_exponents`.
+
+#### Exponent and logarithm rules as memorized lists  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 8–11 — the dominant classroom practice: three exponent rules
+  and three log properties presented as facts to know.
+- **Used for:** manipulating exponential and logarithmic expressions.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes — the rules as stated are correct.
+- **Generalizable:** the rules generalize; the *list* does not. A student holding six
+  unmotivated facts predictably invents a seventh — log(a + b) = log a + log b is the
+  standard casualty — because nothing in a list says which patterns are and are not
+  legitimate.
+- **Longitudinal:** this is the same question raised by "count the decimal places" in
+  Phase 1, now at higher stakes: whether a correct, certain, generalizable *procedure*
+  still fails the filter when it is routinely taught without its derivation. Here the
+  case is stronger than at decimals, because the log properties are literally the exponent
+  rules restated, so the derivation is available at no extra cost and buys the whole
+  second set free.
+- **The tension:** the filter as written evaluates methods, and this is arguably not a
+  method but a *manner of teaching* one. If the filter reaches it, a large class of
+  standard practice is in scope; if it does not, the filter cannot speak to the most
+  common way generalizable methods get taught non-generalizably. Doc's call.
+- **Alternative:** derivation from expanded form for exponents, and from the
+  exponential-logarithmic conversion for logs — both already in the graph.
+- **Graph:** `g11.explog.log_properties`; `g8.exp.integer_exponent_rules` (6 / 87).
+
+#### Logarithms as the inverse of exponentiation  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 11 — the Linear Progression names it exactly this way,
+  *exponential and logarithmic functions introduced as inverse operations*.
+- **Used for:** defining and evaluating logarithms.
+- **Role:** terminal.
+- **Simple:** passes. One conversion between two forms of the same statement.
+- **Certain:** passes.
+- **Generalizable:** passes. "What power gives this?" is the undo question, so the whole
+  topic is one instance of a structure the student has had since Grade 3.
+- **Longitudinal:** `skills.csv` already records this as a stage in the
+  division-as-inverse call-back chain — undo generalized to functions. A student who met
+  logs as a new species of object has to be told what they are for; a student who met
+  them as the exponential's undo already knows.
+- **Graph:** `g11.explog.convert_exp_log_form` → `g11.explog.evaluate_log` →
+  `g11.explog.graph_log_as_inverse`.
+
+#### Simplifying radicals and rationalizing denominators  ·  **PASSES (provisional)**
+
+*Noted for completeness rather than contest — both are already modelled as conventions
+with a Grade 11 onset (`skills.csv` `onset=11`), not as content, per the framework's
+"skills become conventions once taught" principle.*
+
+- **Commonly taught:** Grade 9–11 — universal.
+- **Used for:** putting a radical answer in conventionally preferred form.
+- **Role:** terminal.
+- **Simple:** passes.
+- **Certain:** passes.
+- **Generalizable:** passes, with the caveat the framework already records: rationalizing
+  is a *convention*, and the output-form principle means a skill producing a radical does
+  not depend on the skill that transforms it. The filter applies to the procedure, which
+  is fine; the question of whether the convention earns its place is separate and already
+  settled by the onset model.
+- **Longitudinal:** rationalizing is largely a pre-calculator convention whose practical
+  value has narrowed, but it remains genuinely useful where an exact form must be compared
+  or a limit evaluated — which is why Grade 11 onset, rather than removal, is the right
+  treatment and is what the repo already does.
+- **Graph:** `g11.rad.simplify_radical` and `g11.rad.rationalize_denominator`, both
+  conventions with Grade 11 onset.
 
 ### Polynomials, factoring & quadratics (Grade 9–11)
 
-_(not yet surveyed)_
+*Chain: distributive property (G6) → monomial × polynomial (G9) → polynomial × polynomial
+(G9) → factoring (G9) → quadratics (G9) → higher-degree polynomials and rational
+expressions (G11).*
+
+#### The distributive property, extended to multi-term quantities  ·  **PASSES (provisional)**
+
+*`framework.md` § Design Philosophy names this as the adopted route when it rejects FOIL.
+Restated here so the catalog reads on its own.*
+
+- **Commonly taught:** Grade 9 — universal as a topic; frequently displaced in practice by
+  FOIL for the binomial case specifically.
+- **Used for:** multiplying any two polynomials.
+- **Role:** terminal.
+- **Simple:** passes. One rule — every term times every term — with no case analysis and
+  nothing new to learn, since the student has had distribution since Grade 6.
+- **Certain:** passes. The number of products is determined by the factors, and there is
+  no ordering to remember.
+- **Generalizable:** passes indefinitely. Binomial by binomial, trinomial by binomial,
+  polynomial by polynomial of any size — the same rule, unmodified. `framework.md` states
+  it directly: the distributive property "generalizes indefinitely and never needs to be
+  'unlearned' later."
+- **Longitudinal:** `prerequisite-map.md` §5 quantifies the case — the distributive route
+  feeds a large share of the graph while FOIL feeds a dead end. Factoring is this rule
+  run backwards, so a student who has it has half of factoring already; rational
+  expressions at Grade 11 need it; and the limit-definition derivative at Grade 12
+  expands a binomial power the student must handle without a mnemonic.
+- **Graph:** `g9.poly.multiply_mono_poly` → `g9.poly.multiply_poly_poly` (6 direct uses /
+  53 downstream).
+
+#### FOIL  ·  **FAILS — generalizable (provisional)**
+
+*Doc named this one. `framework.md` § Design Philosophy already carries it as the filter's
+"does not generalize" negative example, and `skills.csv` records the rejection on two
+rows. Restated in full here.*
+
+- **Commonly taught:** Grade 9 — a mnemonic (First, Outer, Inner, Last), taught almost
+  everywhere alongside or instead of the distributive property.
+- **Used for:** multiplying two binomials.
+- **Role:** terminal algorithm — which is the whole problem. It is presented as *the*
+  method for the case, not as a picture of one.
+- **Simple:** passes. Four products and a mnemonic to order them.
+- **Certain:** passes. It works every time, on the one case it covers.
+- **Generalizable:** **fails.** It covers binomial × binomial and nothing else. The moment
+  a factor has three terms the mnemonic has no letters left, and the student needs a
+  different procedure — so the method must be discarded rather than extended.
+  `framework.md`: "completely useless the moment a polynomial has more terms."
+- **Longitudinal:** fails retroactively at Grade 9, per Method Selection: Longitudinal
+  Alignment. FOIL is not a concrete instance of the general structure — it is a
+  term-ordering rule that happens to produce the right answer in one case, so nothing
+  downstream can call it back. Every consumer of `g9.poly.multiply_poly_poly` — factoring,
+  quadratics, rational expressions, and the Grade 12 limit-definition derivative — needs
+  the general method the student would then have to learn from scratch.
+- **Alternative:** the distributive property extended to multi-term quantities, above. The
+  graph is already authored this way: `g9.poly.multiply_mono_poly` is noted "Distributive
+  property - the generalizable root the framework prefers over FOIL," and
+  `multiply_poly_poly` is noted "Framework explicitly rejects FOIL here."
+- **Graph:** no node; FOIL is not in the graph. It competes with
+  `g9.poly.multiply_poly_poly` (6 / 53).
+
+#### Synthetic division  ·  **RESOLVED 2026-07-26, cut.**
+
+*Doc's ruling (`DECISIONS.md` #1). The node `g11.poly.synthetic_division` was removed from
+`skills.csv` after confirming zero downstream connections; the graph went 280 → 279 nodes.
+Restated here because Doc named it, and because the catalog should record cut methods
+rather than let them silently vanish.*
+
+- **Commonly taught:** Grade 11 — standard in most Algebra II courses.
+- **Used for:** dividing a polynomial by a linear factor.
+- **Role:** terminal.
+- **Simple:** passes — markedly so; it is faster than long division on the case it covers.
+- **Certain:** passes.
+- **Generalizable:** **fails.** It works only when the divisor is linear. The moment the
+  divisor is quadratic, a separate procedure is needed — and that separate procedure is
+  polynomial long division, which covers the linear case too.
+- **Longitudinal:** same failure shape as FOIL, and Doc ruled it on those grounds:
+  polynomial long division covers every case including this one, and is a direct
+  structural extension of the Grade 4 numeric long division the framework already
+  endorses. Teaching both means teaching a shortcut that is subsumed by the method the
+  student needs anyway.
+- **Alternative:** polynomial long division, which carries the full load unchanged.
+- **Graph:** cut. Formerly `g11.poly.synthetic_division`; the load sits on
+  `g11.poly.long_division`.
+
+#### Polynomial long division  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 11 — universal.
+- **Used for:** dividing any polynomial by any polynomial.
+- **Role:** terminal.
+- **Simple:** passes. The same divide-multiply-subtract-bring-down cycle as numeric long
+  division.
+- **Certain:** passes. No estimation at all — the leading terms determine each quotient
+  term exactly, so it is *more* certain than its numeric ancestor.
+- **Generalizable:** passes. Any divisor of any degree, unmodified.
+- **Longitudinal:** the payoff of the Grade 4 choice. `skills.csv` notes it as a "direct
+  structural extension of numeric long division," which is what makes Grade 11 a
+  re-expression rather than a new topic — and which is exactly the efficiency Method
+  Selection: Longitudinal Alignment exists to capture. It feeds the remainder and factor
+  theorems.
+- **Graph:** `g11.poly.long_division` → `g11.poly.remainder_factor_theorem`.
+
+#### Factoring by grouping  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 9 — standard.
+- **Used for:** factoring four-term polynomials, and trinomials with leading coefficient
+  not 1 after splitting the middle term.
+- **Role:** terminal.
+- **Simple:** passes. Group, factor each group, factor the common binomial.
+- **Certain:** passes.
+- **Generalizable:** passes. It is distribution run backwards, applied twice, and it
+  extends to higher-degree polynomials at Grade 11 without modification.
+- **Longitudinal:** the general method for the a ≠ 1 case, which is where the shortcuts
+  below cluster. It also reuses `g9.poly.factor_gcf` (7 direct uses / 53 downstream)
+  rather than introducing new machinery.
+- **Graph:** `g9.poly.factor_by_grouping`; rests on `g9.poly.factor_gcf` (7 / 53).
+
+#### "Slide and divide" / "bottoms up" / the AC method  ·  **FAILS — generalizable (provisional)**
+
+- **Commonly taught:** Grade 9 — widespread for factoring a trinomial with leading
+  coefficient not 1. Multiply a by c, factor the easier trinomial, then divide the roots
+  by a and reduce.
+- **Used for:** factoring ax² + bx + c when a ≠ 1.
+- **Role:** terminal.
+- **Simple:** passes on the surface — and this is the trap. The steps are few, but one of
+  them is mathematically unjustified as presented: the student multiplies by a, factors a
+  *different* polynomial, then divides it back out, with nothing in the method explaining
+  why that is legitimate.
+- **Certain:** passes mechanically.
+- **Generalizable:** **fails.** It handles quadratic trinomials and nothing else. It does
+  not extend to cubics, to four-term polynomials, or to any expression the student meets
+  at Grade 11, and it produces no insight that transfers. Worse, it displaces factoring by
+  grouping, which handles this case *and* the others.
+- **Longitudinal:** fails retroactively. Grade 11's `zeros_by_factoring` and
+  `simplify_by_factoring` need a general factoring capability; a student whose only
+  a ≠ 1 method is slide-and-divide has a procedure that stops at quadratics.
+- **Alternative:** factoring by grouping after splitting the middle term — same
+  arithmetic, one fewer unexplained step, and it generalizes.
+- **Graph:** no node; it competes with `g9.poly.factor_trinomial_a_not_1` and
+  `g9.poly.factor_by_grouping`.
+
+#### Guess-and-check factoring  ·  **FAILS — certain (provisional)**
+
+- **Commonly taught:** Grade 9 — the default in many classrooms for trinomials; list
+  factor pairs and test until one works.
+- **Used for:** factoring quadratic trinomials.
+- **Role:** terminal.
+- **Simple:** fails. The step count is unbounded and depends on luck and on the size of
+  the coefficients.
+- **Certain:** **fails** on the framework's own definition — "works every time, with no
+  guesswork" — since guessing is the method. It also fails silently in the other
+  direction: a student who has not found a factorization cannot tell whether none exists
+  or they have not looked hard enough, which is a question the discriminant answers
+  immediately and guess-and-check never does.
+- **Generalizable:** fails. Testing pairs does not extend past small integer coefficients
+  and has no analogue for higher-degree polynomials.
+- **Longitudinal:** dead end. It also actively obscures the Grade 9 sequence Doc already
+  ruled on at `DECISIONS.md` #3 — where the *limits* of factoring are what motivate
+  completing the square and then the quadratic formula. A student who thinks factoring
+  fails because they guessed badly has not learned the lesson the sequence is built to
+  teach.
+- **Alternative:** splitting the middle term and factoring by grouping — deterministic,
+  and it tells you when no rational factorization exists.
+- **Graph:** no node; it competes with `g9.poly.factor_trinomial_a1` and
+  `g9.poly.factor_trinomial_a_not_1`.
+
+#### Completing the square, then the quadratic formula as its general result  ·  **RESOLVED 2026-07-26, order confirmed.**
+
+*Doc's ruling (`DECISIONS.md` #3). The ordering was already correct in `skills.csv`; the
+ruling documented why.*
+
+- **Commonly taught:** Grade 9 — both are universal; the ordering is not. Many courses
+  present the formula first as a fact to memorize.
+- **Used for:** solving any quadratic.
+- **Role:** terminal.
+- **Simple:** passes. The formula is one substitution.
+- **Certain:** passes. It works on every quadratic, including those with irrational and
+  complex roots, where factoring fails.
+- **Generalizable:** passes.
+- **Longitudinal:** the ordering is the whole point, and Doc's ruling laid out the
+  progression: linear methods fail on quadratics; factoring succeeds via the zero-product
+  property but only for factorable cases; completing the square generalizes further but is
+  slow and clunky; and completing the square on the *general* quadratic produces the
+  formula as the payoff of that method rather than an arbitrary artifact to memorize.
+  Taught in that order the formula is derived; taught first it is a fact with no
+  ancestry — the exponent-rules problem at a higher grade.
+- **Graph:** `g9.quad.complete_square` (7 direct uses / 14 downstream) →
+  `g9.quad.quadratic_formula`; edge noted in `skills.csv` as "Derived FROM completing the
+  square."
 
 ---
 
