@@ -104,6 +104,137 @@ says "no node," because a blank field is indistinguishable from an unchecked one
 
 ---
 
+## The list
+
+**87 methods surveyed: 39 PASSES, 30 FAILS, 13 AMBIGUOUS, 5 already RESOLVED.**
+
+This is the selection list. Every verdict below is provisional except the five marked
+RESOLVED — those carry Doc's dated rulings and are settled. Full reasoning for each entry
+is in the body of the document, under the same name.
+
+Nothing here is a recommendation to act. A FAILS verdict says the method broke a named
+criterion and that a method covering the same ground is named in its entry; it does not
+say the method has been removed from anything. That call is Doc's.
+
+**What this list does not yet cover.** The survey went where competing methods are, so
+coverage is deliberately uneven and a few Linear Progression strands are thin or absent.
+Named honestly rather than left to be discovered: **patterns** and **comparison and
+classification** (Pre-K); **measurement and data** as a strand — telling time, money, unit
+conversion, and picture and bar graphs (G1–G4); **sequences and series** (G11); **conic
+sections** and **polar coordinates** (G12 Precalculus); and the **circle theorems**
+(G10), which are surveyed only through the congruence and proof entries. Some of these
+are genuinely uncontested — there is no rival method for reading a bar graph — but that
+is a judgment this survey has not made explicitly for them, and it should not be assumed
+from their absence.
+
+**Part 1: Arithmetic → Algebra**
+
+| Method | Where | Verdict |
+|---|---|---|
+| Counting physical objects while touching them | PK–G2 | PASSES |
+| Ten frames and rekenreks | PK–G2 | AMBIGUOUS |
+| Number bonds | PK–G2 | PASSES |
+| The standard algorithm with regrouping | K–G4 | PASSES |
+| Counting on, make-a-ten, and doubles | K–G4 | PASSES |
+| Partial sums / expanded-form addition | K–G4 | AMBIGUOUS |
+| Counting up / number-line jumps for subtraction | K–G4 | FAILS — certain |
+| Key-word strategy for word problems | K–G4 | FAILS — certain, generalizable |
+| Long multiplication (standard algorithm) | G2–4 | PASSES |
+| Repeated addition, equal groups, and arrays | G2–4 | PASSES |
+| Box / area-model multiplication | G2–4 | AMBIGUOUS |
+| Partial products | G2–4 | AMBIGUOUS |
+| Lattice multiplication | G2–4 | FAILS — simple, generalizable |
+| "Add a zero" for multiplying by ten | G2–4 | FAILS — generalizable |
+| The nines finger trick | G2–4 | FAILS — generalizable |
+| Division as the inverse of multiplication — arrays, fact families, missing factor | G3–4 | RESOLVED 2026-07-27, confirmed as-is |
+| Long division | G3–4 | RESOLVED 2026-07-26, confirmed as-is |
+| Partial quotients division | G3–4 | FAILS — simple, certain |
+| Repeated subtraction | G3–4 | FAILS — simple |
+| Equivalent fractions by multiplying by a form of one | G3–6 | PASSES |
+| The fraction number line | G3–6 | PASSES |
+| The butterfly method | G3–6 | FAILS — generalizable |
+| Cross-multiplication for comparing fractions | G3–6 | FAILS — generalizable |
+| Keep-Change-Flip | G3–6 | FAILS — generalizable |
+| Common-denominator fraction division | G3–6 | AMBIGUOUS |
+| Decimal notation as extended place value | G4–7 | PASSES |
+| "Move the decimal point" | G4–7 | FAILS — generalizable |
+| "Count the decimal places" for decimal multiplication | G4–7 | AMBIGUOUS |
+| "Of means multiply" for percent problems | G4–7 | FAILS — certain, generalizable |
+| Ratio tables and scaling to a unit rate | G6–7 | PASSES |
+| Cross-multiplication for solving proportions | G6–7 | FAILS — generalizable |
+| Tape diagrams / bar models | G6–7 | PASSES |
+| The number line extended left | G6–7 | PASSES |
+| Subtraction as adding the opposite | G6–7 | PASSES |
+| Keep-Change-Change / Same-Change-Change | G6–7 | FAILS — generalizable |
+| "Two negatives make a positive" | G6–7 | FAILS — certain |
+| Two-color counters and zero pairs | G6–7 | AMBIGUOUS |
+| Doing the same thing to both sides | G6–9 | PASSES |
+| "Move it to the other side and change the sign" | G6–9 | FAILS — generalizable |
+| "Cancel" | G6–9 | FAILS — certain |
+| PEMDAS as an ordered list | G6–9 | FAILS — certain |
+| The function machine | G6–9 | PASSES |
+| Substitution and elimination taught as one idea | G8–9 | PASSES |
+| Solving a system by graphing | G8–9 | AMBIGUOUS |
+| Exponent rules derived from expanded form | G8–11 | PASSES |
+| Exponent and logarithm rules as memorized lists | G8–11 | AMBIGUOUS |
+| Logarithms as the inverse of exponentiation | G8–11 | PASSES |
+| Simplifying radicals and rationalizing denominators | G8–11 | PASSES |
+| The distributive property, extended to multi-term quantities | G9–11 | PASSES |
+| FOIL | G9–11 | FAILS — generalizable |
+| Synthetic division | G9–11 | RESOLVED 2026-07-26, cut |
+| Polynomial long division | G9–11 | PASSES |
+| Factoring by grouping | G9–11 | PASSES |
+| "Slide and divide" / "bottoms up" / the AC method | G9–11 | FAILS — generalizable |
+| Guess-and-check factoring | G9–11 | FAILS — certain |
+| Completing the square, then the quadratic formula as its general result | G9–11 | RESOLVED 2026-07-26, order confirmed |
+
+**Part 2: Geometry**
+
+| Method | Where | Verdict |
+|---|---|---|
+| Naming shapes by defining attributes rather than by appearance | PK–G4 | PASSES |
+| Composing and partitioning shapes | PK–G4 | PASSES |
+| Area as an extension of multiplication | G3–10 | PASSES |
+| Formula memorization without derivation | G3–10 | AMBIGUOUS |
+| Perimeter and area taught together as contrasting quantities | G3–10 | PASSES |
+| Two crossed number lines, located by positional language | G5–10 | RESOLVED 2026-07-27, confirmed as-is |
+| Congruence defined by rigid motions | G8–10 | PASSES |
+| "Same shape, same size" as the definition of congruence | G8–10 | FAILS — certain |
+| Mnemonic-only congruence criteria (SSS, SAS, ASA, AAS, HL) | G8–10 | AMBIGUOUS |
+| Two-column proof | G10 | PASSES |
+| Two-column proof taught as the terminal form | G10 | FAILS — generalizable |
+| The contrapositive taught alongside converse and inverse | G10 | PASSES |
+
+**Part 3: Trigonometry → Precalculus → Calculus**
+
+| Method | Where | Verdict |
+|---|---|---|
+| Trig ratios as constants determined by the angle | G10 | PASSES |
+| SOHCAHTOA | G10 | AMBIGUOUS |
+| The unit circle derived from special right triangles | G11 | PASSES |
+| The memorized unit-circle chart | G11 | FAILS — generalizable |
+| "All Students Take Calculus" (ASTC) | G11 | FAILS — generalizable |
+| Pythagorean identities derived from the unit circle | G11 | PASSES |
+| The derivative introduced as the limit of a difference quotient | G12 | PASSES |
+| The differentiation rules taught before the definition | G12 | FAILS — generalizable |
+| Related rates and optimization taught as problem templates | G12 | FAILS — generalizable |
+| The integral introduced as a limit of Riemann sums | G12 | PASSES |
+| The antiderivative as the undo of the derivative | G12 | PASSES |
+| u-substitution taught as pattern recognition | G12 | AMBIGUOUS |
+
+**Part 4: Statistics & Probability**
+
+| Method | Where | Verdict |
+|---|---|---|
+| The mean computed as fair-sharing, then as a balance point | G2–6 | PASSES |
+| Mean, median, and mode taught as a set of three to compute | G2–6 | FAILS — generalizable |
+| Probability from experiments before formulas | G7–12 | PASSES |
+| Sampling taught without bias as the organizing idea | G7–12 | FAILS — generalizable |
+| Hypothesis testing rooted in the contrapositive | G12 | PASSES |
+| Inference as a calculator procedure | G12 | FAILS — generalizable |
+| Correlation taught alongside residuals and the limits of extrapolation | G12 | PASSES |
+---
+
 ## Part 1: Arithmetic → Algebra
 
 *The trunk. Nearly every other track roots back into it, so a method choice here
@@ -1107,6 +1238,62 @@ concept (G8) → function notation (G9) → every later solving task.*
   functions at Grade 10–11, which is `g3.mult.division_as_inverse` generalized to
   functions. The metaphor is set down, the structure is not.
 - **Graph:** `g8.fn.function_concept` → `g9.fn.evaluate_function` (6 / 37).
+
+### Systems of equations & inequalities (Grade 8–9)
+
+*Chain: two-variable systems (G8) → graphing, substitution, and elimination (G9) →
+classifying solutions (G9) → systems of inequalities (G9) → matrix methods beyond G12.*
+
+Unusually, this is a topic where the curriculum deliberately teaches three methods for
+one task. That is not a filter failure — the three answer different questions — but it
+does mean the filter applies to the *set* rather than to each in isolation.
+
+#### Substitution and elimination taught as one idea  ·  **PASSES (provisional)**
+
+- **Commonly taught:** Grade 9 — both are universal; teaching them as related is not.
+- **Used for:** solving a two-variable linear system exactly.
+- **Role:** terminal.
+- **Simple:** passes. Each is a short, fixed procedure.
+- **Certain:** passes. Both work on every linear system, and both reveal a dependent or
+  inconsistent system by producing an identity or a contradiction rather than failing
+  silently.
+- **Generalizable:** passes. Both are the same move — reduce two unknowns to one by
+  replacing one equation with an equivalent statement — and both extend to three-variable
+  systems and to the matrix methods that follow. Elimination in particular is Gaussian
+  elimination in miniature.
+- **Longitudinal:** substitution generalizes further in one direction (it handles
+  non-linear systems, which elimination often cannot), elimination in another (it scales
+  to larger systems and to matrices). Taught as two unrelated recipes, the student picks
+  by habit; taught as one idea with two entry points, the choice becomes a judgment about
+  the system in front of them — which is the reasoning the framework is after.
+- **Graph:** `g8.sys.two_variable_systems` → `g9.sys.solve_by_substitution`,
+  `g9.sys.solve_by_elimination` → `g9.sys.classify_solutions`.
+
+#### Solving a system by graphing  ·  **AMBIGUOUS (provisional)**
+
+- **Commonly taught:** Grade 8–9 — usually first, as the introduction.
+- **Used for:** finding the solution to a system.
+- **Role:** contested — bridge in intent, terminal in some courses.
+- **Simple:** passes.
+- **Certain:** **fails as a solving method.** It reads an approximate answer off a
+  picture, and it cannot produce a non-integer solution at all. A system whose solution is
+  (7/3, −1/5) is invisible to it.
+- **Generalizable:** passes as a *concept* and fails as a procedure — the same split as
+  number-line subtraction at Grade 2. That a solution is where the graphs meet is the idea
+  that makes systems mean something, that explains what "no solution" and "infinitely many"
+  look like, and that carries to non-linear systems and to Grade 12 intersections. Reading
+  coordinates off graph paper carries nowhere.
+- **Longitudinal:** the graph is already authored with all three methods present, which is
+  the curriculum taking the position that graphing earns its place. The question is what
+  it earns it *as*.
+- **The tension:** graphing is the clearest case in the catalog of a method that is
+  indispensable as a bridge and unusable as a terminal algorithm — sharper even than
+  two-column proof, because here the terminal failure is a wrong answer rather than a
+  wrong format. Governed by `DECISIONS.md` #15.
+- **Alternative:** substitution or elimination for the answer; graphing retained for what
+  the answer means and for classifying the system.
+- **Graph:** `g9.sys.solve_by_graphing` → `g9.sys.classify_solutions`;
+  `g9.ineq.graph_system`.
 
 ### Exponents, radicals & logarithms (Grade 8–11)
 
@@ -2176,3 +2363,22 @@ framework's filter independently.
   and plotting a point on the coordinate plane (Grade 5) — migrated in as RESOLVED
   entries, giving the file worked precedent for the ruled form rather than opening with
   nothing but unratified assessments.
+- **2026-07-27** — Survey complete. 87 methods across all four tracks: 39 PASSES,
+  30 FAILS, 13 AMBIGUOUS, 5 already RESOLVED. Added **The list** — the scannable
+  selection index Doc picks from, with full reasoning held in the body below it. All four
+  of Doc's worked examples are written up (FOIL and synthetic division failing
+  generalizability, partial quotients failing simplicity and certainty, the box method
+  flagged, long multiplication and long division passing together on the
+  inverse-reinforcement argument). Every cited skill ID verified against `skills.csv`;
+  the single unresolved reference is the deliberately cut synthetic-division node.
+- **2026-07-27** — Three questions surfaced that the filter had not previously had to
+  answer, all left open rather than settled here. **(1) Bridges versus terminal
+  algorithms** — raised as `DECISIONS.md` #15, gating twelve AMBIGUOUS entries; two-column
+  proof is its sharpest case, passing as a bridge and failing as a terminal form with the
+  hand-off as the only difference. **(2) Rule versus reason** — whether a correct,
+  certain, generalizable procedure still fails when routinely taught without its
+  derivation. It appeared independently in four strands (decimal-place counting, exponent
+  and log rules, area and volume formulas, congruence criteria), which suggests one ruling
+  covering the class rather than four. **(3) The limits of the certainty criterion** —
+  u-substitution is genuinely non-algorithmic, so either certainty has a scope limit at
+  such content or a legitimate part of Grade 12 fails it.
